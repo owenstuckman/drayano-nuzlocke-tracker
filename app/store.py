@@ -10,6 +10,7 @@ import time
 
 from saveparse import Save, guess_hack, load_save, location_name, all_locations
 import gamedata
+import newrun
 
 APP_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke")
 DB_PATH = os.path.join(APP_DIR, "db.json")
@@ -63,11 +64,15 @@ class Store:
             sav = None
         with self.lock:
             if sav is None:
-                self.db["files"][path] = {"mtime": st.st_mtime, "size": st.st_size, "run": None}
+                self._set_file(path, st, None)
                 return None
             run_id = self._add_snapshot(path, st.st_mtime, sav)
-            self.db["files"][path] = {"mtime": st.st_mtime, "size": st.st_size, "run": run_id}
+            self._set_file(path, st, run_id)
             return run_id
+
+    def _set_file(self, path, st, run_id):
+        rec = self.db["files"].setdefault(path, {})
+        rec.update({"mtime": st.st_mtime, "size": st.st_size, "run": run_id})
 
     def _add_snapshot(self, path: str, mtime: float, sav: Save) -> str:
         mons = [m.to_dict() for m in sav.all_mons()]
@@ -75,6 +80,11 @@ class Store:
                                        [(m["key"], m["where"], m["box"], m["hp"], m["level"])
                                         for m in mons]]).encode()).hexdigest()[:16]
         snaps = self.db["snapshots"]
+        pin = self.db["files"].get(path, {}).get("pin")  # set by "New run" on the live save
+        if pin == "new":  # restored start save: always a fresh snapshot for a fresh run
+            sig = hashlib.sha1(f"{sig}-new-{time.time()}".encode()).hexdigest()[:16]
+        elif pin and sig in snaps and snaps[sig]["run"] != pin:
+            sig = hashlib.sha1(f"{sig}-{pin}".encode()).hexdigest()[:16]  # same save, pinned run
         if sig in snaps:
             snaps[sig]["paths"] = sorted(set(snaps[sig].get("paths", [])) | {path})
             return snaps[sig]["run"]
@@ -83,7 +93,15 @@ class Store:
                 "trainer": sav.trainer, "tid": sav.tid, "sid": sav.sid,
                 "playtime": sav.playtime, "badges": sav.badges,
                 "box_names": sav.box_names, "mons": mons}
-        run_id = self._assign_run(snap)
+        run_id = None
+        if pin == "new":
+            run_id = self._create_run(snap)
+            self.db["files"].setdefault(path, {})["pin"] = run_id
+        elif pin in self.db["runs"] and (self.db["runs"][pin]["game"], self.db["runs"][pin]["tid"]) == \
+                (snap["game"], snap["tid"]) and not self._conflicts(snap, None, self._run_union(pin)):
+            run_id = pin
+        if run_id is None:
+            run_id = self._assign_run(snap)
         snap["run"] = run_id
         snaps[sig] = snap
         run = self.db["runs"][run_id]
@@ -134,12 +152,7 @@ class Store:
         for run_id, run in self.db["runs"].items():
             if (run["game"], run["tid"], run["sid"]) != (snap["game"], snap["tid"], snap["sid"]):
                 continue
-            union = {}
-            for s in self.db["snapshots"].values():
-                if s["run"] == run_id:
-                    for loc, ks in self._loc_sets(s).items():
-                        union.setdefault(loc, set()).update(ks)
-            if self._conflicts(snap, None, union):
+            if self._conflicts(snap, None, self._run_union(run_id)):
                 continue
             overlap = len(keys & set(run.get("seen", {})))
             score = (overlap, run.get("updated", 0))
@@ -147,7 +160,18 @@ class Store:
                 best, best_score = run_id, score
         if best:
             return best
-        run_id = hashlib.sha1(f"{snap['tid']}-{snap['sid']}-{snap['id']}".encode()).hexdigest()[:10]
+        return self._create_run(snap)
+
+    def _run_union(self, run_id):
+        union = {}
+        for s in self.db["snapshots"].values():
+            if s["run"] == run_id:
+                for loc, ks in self._loc_sets(s).items():
+                    union.setdefault(loc, set()).update(ks)
+        return union
+
+    def _create_run(self, snap) -> str:
+        run_id = hashlib.sha1(f"{snap['tid']}-{snap['sid']}-{snap['id']}-{time.time()}".encode()).hexdigest()[:10]
         self.db["runs"][run_id] = {"id": run_id, "game": snap["game"], "gen": snap["gen"],
                                    "hack": snap["hack"], "tid": snap["tid"], "sid": snap["sid"],
                                    "trainer": snap["trainer"], "name": "", "created": time.time(),
@@ -180,7 +204,7 @@ class Store:
             except Exception:
                 continue
             if sav is None:
-                self.db["files"][p] = {"mtime": st.st_mtime, "size": st.st_size, "run": None}
+                self._set_file(p, st, None)
                 dirty = True
                 continue
             parsed.append((sav.playtime, p, st, sav))
@@ -188,10 +212,38 @@ class Store:
         with self.lock:
             for _, p, st, sav in parsed:
                 rid = self._add_snapshot(p, st.st_mtime, sav)
-                self.db["files"][p] = {"mtime": st.st_mtime, "size": st.st_size, "run": rid}
+                self._set_file(p, st, rid)
             if parsed or dirty:
                 self.save()
         return len(parsed)
+
+    # ------------------------------------------------------------ new run
+    def new_run_plan(self, run_id):
+        with self.lock:
+            v = self.run_view(run_id, light=True)
+        if not v or not v["live_file"]:
+            return {"error": "Only the current run (the save next to the ROM) can be restarted."}
+        return newrun.plan(v["live_file"], v["attempt"])
+
+    def new_run(self, run_id):
+        p = self.new_run_plan(run_id)
+        if "error" in p:
+            return p
+        with self.lock:
+            newrun.execute(p)
+            rec = self.db["files"].setdefault(p["live"], {})
+            rec.update({"mtime": 0, "size": 0, "run": None})
+            if p["start"]:
+                rec["pin"] = "new"  # the restored start save begins a brand-new run
+            else:
+                rec.pop("pin", None)  # a new game gets a new Trainer ID -> new run anyway
+            self.save()
+        if p["start"]:
+            self.ingest_file(p["live"], force=True)
+        self.ingest_many([p["archive"]])
+        with self.lock:
+            self.save()
+        return p
 
     # ------------------------------------------------------------ edits
     def set_override(self, run_id, mon_key, status):
@@ -244,31 +296,7 @@ class Store:
                 if v:
                     out.append(v)
             out.sort(key=lambda r: (r["active"], r["last_played"]), reverse=True)
-            attempts = self._attempts(out)
-            for r in out:
-                r.update(attempts.get(r["id"], {}))
             return out
-
-    @staticmethod
-    def _attempts(views):
-        """Number runs per hack in the order they were started: attempt 1, 2, 3..."""
-        by_hack = {}
-        for v in views:
-            by_hack.setdefault(v["hack"], []).append(v)
-        out = {}
-        for runs in by_hack.values():
-            runs = sorted(runs, key=lambda v: (v["started"] or "9999", v["last_played"]))
-            for i, v in enumerate(runs, 1):
-                out[v["id"]] = {"attempt": i, "attempts": len(runs)}
-        return out
-
-    def run_view_with_attempt(self, run_id):
-        with self.lock:
-            view = self.run_view(run_id)
-            if view:
-                lights = [v for r in self.db["runs"].values() if (v := self.run_view(r["id"], light=True))]
-                view.update(self._attempts(lights).get(run_id, {}))
-            return view
 
     def run_view(self, run_id, light=False):
         run = self.db["runs"].get(run_id)
@@ -385,9 +413,11 @@ class Store:
         played = busy or sorted(per_day)
         files = sorted({p for s in rs for p in s["paths"]})
         live_files = [p for p in files
-                      if self.db["files"].get(p, {}).get("run") == run_id and is_live_save(p)]
+                      if self.db["files"].get(p, {}).get("run") == run_id and os.path.exists(p)
+                      and is_live_save(p)]
         view = {
-            "id": run_id, "active": bool(live_files), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
+            "id": run_id, "active": bool(live_files),
+            "attempt": newrun.attempt_number(live_files[0]) if live_files else None, "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
             "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
             "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
             "badges": badges, "save_badges": latest["badges"], "playtime": latest["playtime"],

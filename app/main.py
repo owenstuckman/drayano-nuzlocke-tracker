@@ -97,7 +97,20 @@ class Api:
                 "settings": self._store.db["settings"], "status": self._watcher.status}
 
     def get_run(self, run_id):
-        return self._store.run_view_with_attempt(run_id)
+        with self._store.lock:
+            return self._store.run_view(run_id)
+
+    def new_run_plan(self, run_id):
+        return self._store.new_run_plan(run_id)
+
+    def new_run(self, run_id):
+        try:
+            res = self._store.new_run(run_id)
+        except Exception as e:  # surface file errors (e.g. save locked by the emulator)
+            return {"error": str(e)}
+        self._watcher.last_scan = 0
+        self._watcher.wake.set()
+        return res
 
     def set_status(self, run_id, mon_key, status):
         self._store.set_override(run_id, mon_key, status)

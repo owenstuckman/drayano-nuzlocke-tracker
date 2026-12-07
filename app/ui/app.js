@@ -74,7 +74,7 @@ function renderSidebar() {
     const live = Date.now() / 1000 - r.last_played < 900;
     return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : "failed"}" data-id="${r.id}">
       <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${!r.active ? '<span class="failed-tag">FAILED</span>' : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`}</div>
-      <div class="rc-name"><span class="attempt-tag ${r.active ? "cur" : ""}">#${r.attempt}</span>${esc(r.custom_name || "Attempt " + r.attempt + " · " + fmtDate(r.started))}</div>
+      <div class="rc-name">${r.attempt ? `<span class="attempt-tag cur">#${r.attempt}</span>` : ""}${esc(r.custom_name || (r.attempt ? "Attempt " + r.attempt : r.trainer) + " · " + fmtDate(r.started))}</div>
       <div class="rc-meta"><span>${fmtTime(r.playtime)}</span><span>${r.badges} badges</span>
         <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}
         ${r.next_cap && r.active ? `<span class="cap-mini">cap ${r.next_cap.level}</span>` : ""}</div>
@@ -87,12 +87,22 @@ function renderSidebar() {
     || '<div class="muted tiny" style="padding:10px">No runs found yet.</div>';
 }
 
-const defaultName = (run) => `${run.hack} — Attempt #${run.attempt || "?"}`;
+const fmtPct = (r) => (Math.round(r * 10) / 10) + "%";
+// chance of the caught species on its route (best over methods), for the encounter row
+const caughtRate = (e, m) => {
+  let best = null;
+  for (const p of e.possible || []) for (const sp of p.species)
+    if (sp.id === m.species && sp.rate != null && (best == null || sp.rate > best.rate)) best = { rate: sp.rate, method: p.method };
+  return best;
+};
+
+const defaultName = (run) => run.attempt ? `${run.hack} — Attempt ${run.attempt}` : `${run.hack} run — ${fmtDate(run.started)}`;
 
 function renderHeader(run) {
   $("#rhGame").innerHTML = `${esc(run.hack)}  ·  ${esc(run.trainer)}  ·  TID ${String(run.tid).padStart(5, "0")} `
     + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : '<span class="run-state bad">FAILED RUN</span>')
-    + (run.attempt ? `<span class="run-state att">ATTEMPT ${run.attempt} OF ${run.attempts}</span>` : "");
+    + (run.attempt ? `<span class="run-state att">ATTEMPT ${run.attempt}</span>` : "");
+  $("#btnNewRun").hidden = !run.active;
   const nameEl = $("#rhName");
   if (document.activeElement !== nameEl) nameEl.value = run.custom_name || defaultName(run);
   $("#rhMeta").innerHTML = `<span>Started ${fmtDate(run.started)}</span><span>Last catch ${fmtDate(run.last_date)}</span>
@@ -177,9 +187,15 @@ function renderEncounters(run) {
     const link = e.url ? ` <a class="info" href="${esc(e.url)}" target="_blank" title="Route info">ⓘ</a>` : "";
     const locCell = `<td class="locname">${esc(e.name || e.loc)}${link}</td>`;
     if (e.status === "none") {
-      const poss = (e.possible || []).map((p) => `<div class="poss"><span class="meth">${esc(p.method)}</span>${p.species.map((sp) =>
-        sp.id ? `<img src="${dexIcon(sp.id)}" title="${esc(sp.name)}">` : `<span class="sp-txt">${esc(sp.name)}</span>`).join("")}
-        ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}</div>`).join("") || '<span class="muted tiny">no encounter data</span>';
+      const poss = (e.possible || []).map((p) => `<div class="poss"><span class="meth">${esc(p.method)}</span>${[...p.species]
+        .sort((a, b) => (b.rate ?? -1) - (a.rate ?? -1)).map((sp) => {
+          const pct = sp.rate != null ? `<span class="pct">${fmtPct(sp.rate)}</span>` : "";
+          const tip = `${sp.name}${sp.rate != null ? " — " + fmtPct(sp.rate) : ""}`;
+          return sp.id ? `<span class="sp" title="${esc(tip)}"><img src="${dexIcon(sp.id)}">${pct}</span>`
+                       : `<span class="sp-txt" title="${esc(tip)}">${esc(sp.name)} ${pct}</span>`;
+        }).join("")}
+        ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}${p.rates_note ? `<span class="tiny"> · ${esc(p.rates_note)}</span>` : ""}</div>`).join("")
+        || '<span class="muted tiny">no encounter data</span>';
       return `<tr class="st-none"><td class="idx">${i + 1}</td>${locCell}
         <td colspan="3">${poss}</td>
         <td><select class="st-select none" data-route="${esc(e.loc)}">
@@ -208,7 +224,7 @@ function renderEncounters(run) {
         <div class="n">${esc(m.nickname)}${m.shiny ? ' <span style="color:var(--yellow)">★</span>' : ""}${where}</div>
         <div class="s">${esc(m.species_name)}${m.gender === "M" ? " ♂" : m.gender === "F" ? " ♀" : ""}</div></div></div></td>
       <td class="${cap && m.level > cap && e.status === "alive" ? "over-cap" : ""}" title="${cap && m.level > cap ? "Over level cap" : ""}">${m.level}</td>
-      <td class="caught">Lv${m.met_level || "egg"}<br>${fmtDate(m.met_date)}</td>
+      <td class="caught">Lv${m.met_level || "egg"}${(() => { const r = caughtRate(e, m); return r ? ` · <span class="pct" title="${esc(r.method)}">${fmtPct(r.rate)}</span>` : ""; })()}<br>${fmtDate(m.met_date)}</td>
       <td><select class="st-select ${e.status}" data-key="${m.key}">${opts}</select></td>
       <td><div class="extras">${extras}</div></td></tr>`;
   }).join("");
@@ -277,6 +293,30 @@ function bind() {
   $("#filesList").addEventListener("click", (ev) => {
     const a = ev.target.closest("a");
     if (a) api.open_folder(a.dataset.path);
+  });
+  $("#btnNewRun").addEventListener("click", async () => {
+    const p = await api.new_run_plan(state.current);
+    if (p.error) return alert(p.error);
+    const base = (f) => f.split(/[\/]/).slice(-2).join("\\");
+    let msg = `Start attempt ${(state.run.attempt || 0) + 1}?
+
+`
+      + `1. Move the current save to:
+   ${base(p.archive)}${p.creates_old_dir ? "  (new folder)" : ""}
+
+`
+      + (p.start ? `2. Copy the start save into place:
+   ${base(p.start)}
+` : `2. No start save found — the game will start a NEW GAME from scratch.
+`);
+    if (p.emulators.length) msg += `
+⚠ ${p.emulators.join(", ")} is running. Close the game first, or it may overwrite the new save when it saves/exits.
+`;
+    if (!confirm(msg)) return;
+    const res = await api.new_run(state.current);
+    if (res.error) return alert("New run failed: " + res.error);
+    state.current = null;  // jump to the new current run once it shows up
+    await refresh(true);
   });
   $("#btnHide").addEventListener("click", async () => {
     await api.update_run(state.current, { hidden: !state.run.hidden });

@@ -64,6 +64,10 @@ def route_loc_key(r: dict) -> str:
 def encounters_with_ids(r: dict) -> list[dict]:
     out = []
     for e in r.get("encounters", []):
-        out.append({"method": e.get("method", ""), "note": e.get("note", ""),
-                    "species": [{"name": s, "id": species_id(s)} for s in e.get("species", [])]})
+        rates = e.get("rates") or []
+        sp = e.get("species", [])
+        out.append({"method": e.get("method", ""), "note": e.get("note", ""), "rates_note": e.get("rates_note", ""),
+                    "species": [{"name": s, "id": species_id(s),
+                                 "rate": rates[i] if i < len(rates) and len(rates) == len(sp) else None}
+                                for i, s in enumerate(sp)]})
     return out
