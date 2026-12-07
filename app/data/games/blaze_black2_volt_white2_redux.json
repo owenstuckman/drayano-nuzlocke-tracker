@@ -250,6 +250,10 @@
           "species": [
             "Ducklett",
             "Surskit"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -258,6 +262,11 @@
             "Remoraid",
             "Surskit",
             "Feebas"
+          ],
+          "rates": [
+            60,
+            35,
+            5
           ]
         },
         {
@@ -267,6 +276,12 @@
             "Surskit",
             "Remoraid",
             "Feebas"
+          ],
+          "rates": [
+            60,
+            40,
+            60,
+            10
           ]
         }
       ]
@@ -289,12 +304,27 @@
             "Bidoof",
             "Ledyba",
             "Hoppip"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
           "method": "Shaking Grass",
           "species": [
             "Audino"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -302,6 +332,10 @@
           "species": [
             "Marill",
             "Surskit"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -310,6 +344,11 @@
             "Basculin",
             "Surskit",
             "Staryu"
+          ],
+          "rates": [
+            90,
+            5,
+            5
           ]
         },
         {
@@ -318,6 +357,11 @@
             "Surskit",
             "Azumarill",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30,
+            70
           ]
         }
       ]
@@ -360,7 +404,24 @@
             "Cherubi",
             "Swinub",
             "Vanillite"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            4,
+            4,
+            2,
+            5,
+            10,
+            5
+          ],
+          "rates_note": "Summer only (rate shown is for that season): Cherubi; Winter only (rate shown is for that season): Swinub, Vanillite"
         },
         {
           "method": "Dark Grass",
@@ -379,13 +440,34 @@
             "Cherubi",
             "Swinub",
             "Vanillite"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            4,
+            4,
+            2,
+            4,
+            10,
+            4
+          ],
+          "rates_note": "Summer only (rate shown is for that season): Cherubi; Winter only (rate shown is for that season): Swinub, Vanillite"
         },
         {
           "method": "Shaking Grass",
           "species": [
             "Audino",
             "Dunsparce"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -397,13 +479,26 @@
             "Dragonair",
             "Seel",
             "Dewgong"
-          ]
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            5,
+            5,
+            5
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Seel, Dewgong"
         },
         {
           "method": "Fishing",
           "species": [
             "Basculin",
             "Dratini"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -414,7 +509,15 @@
             "Dratini",
             "Basculin",
             "Seel"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            40,
+            60,
+            5
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Seel"
         }
       ]
     },
@@ -459,6 +562,18 @@
             "Taillow",
             "Poochyena",
             "Houndour"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -469,6 +584,13 @@
             "Teddiursa",
             "Happiny",
             "Togepi"
+          ],
+          "rates": [
+            40,
+            30,
+            20,
+            5,
+            5
           ]
         },
         {
@@ -476,6 +598,10 @@
           "species": [
             "Magikarp",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -483,6 +609,10 @@
           "species": [
             "Poliwag",
             "Goldeen"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -492,6 +622,12 @@
             "Basculin",
             "Goldeen",
             "Poliwag"
+          ],
+          "rates": [
+            70,
+            30,
+            60,
+            40
           ]
         },
         {
@@ -508,6 +644,19 @@
             "Houndour",
             "Miltank",
             "Tauros"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1.33,
+            1.33,
+            1.33,
+            0.25,
+            0.25,
+            0.25,
+            0.25
           ]
         }
       ]
@@ -533,6 +682,11 @@
             "Frillish",
             "Basculin",
             "Tentacool"
+          ],
+          "rates": [
+            70,
+            30,
+            30
           ]
         },
         {
@@ -542,6 +696,12 @@
             "Krabby",
             "Horsea",
             "Chinchou"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -554,6 +714,15 @@
             "Chinchou",
             "Horsea",
             "Finneon"
+          ],
+          "rates": [
+            70,
+            30,
+            30,
+            60,
+            30,
+            5,
+            5
           ]
         }
       ]
@@ -586,6 +755,28 @@
             "Wooper",
             "Pawniard",
             "Klink"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -601,6 +792,18 @@
             "Magnemite",
             "Slugma",
             "Pichu"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -611,6 +814,13 @@
             "Porygon",
             "Castform",
             "Beldum"
+          ],
+          "rates": [
+            100,
+            15,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -619,6 +829,11 @@
             "Frillish",
             "Basculin",
             "Tentacool"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -627,6 +842,11 @@
             "Finneon",
             "Qwilfish",
             "Corphish"
+          ],
+          "rates": [
+            60,
+            35,
+            5
           ]
         },
         {
@@ -638,6 +858,14 @@
             "Corphish",
             "Qwilfish",
             "Finneon"
+          ],
+          "rates": [
+            90,
+            5,
+            5,
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -674,6 +902,18 @@
             "Roselia",
             "Burmy",
             "Abra"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -689,12 +929,27 @@
             "Beedrill",
             "Jigglypuff",
             "Abra"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
           "method": "Shaking Grass",
           "species": [
             "Audino"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -738,6 +993,18 @@
             "Cacnea",
             "Elgyem",
             "Trapinch"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -745,6 +1012,10 @@
           "species": [
             "Tentacool",
             "Frillish"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -753,6 +1024,11 @@
             "Relicanth",
             "Luvdisc",
             "Clamperl"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -763,6 +1039,13 @@
             "Relicanth",
             "Luvdisc",
             "Clamperl"
+          ],
+          "rates": [
+            90,
+            10,
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -784,6 +1067,17 @@
             "Spinarak",
             "Gastly",
             "Slowpoke"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -792,6 +1086,11 @@
             "Grimer",
             "Stunfisk",
             "Palpitoad"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -799,6 +1098,10 @@
           "species": [
             "Grimer",
             "Stunfisk"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -809,6 +1112,13 @@
             "Seismitoad",
             "Muk",
             "Grimer"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5,
+            65
           ]
         }
       ]
@@ -843,6 +1153,30 @@
             "Gabite",
             "Pupitar",
             "Swoobat"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            20,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            5,
+            10,
+            5,
+            5,
+            4,
+            4,
+            2
           ]
         },
         {
@@ -855,6 +1189,15 @@
             "Drilbur",
             "Dugtrio",
             "Excadrill"
+          ],
+          "rates": [
+            40,
+            20,
+            20,
+            20,
+            50,
+            10,
+            50
           ]
         },
         {
@@ -863,12 +1206,20 @@
             "Shellos",
             "Basculin",
             "Gastrodon"
+          ],
+          "rates": [
+            70,
+            30,
+            10
           ]
         },
         {
           "method": "Fishing",
           "species": [
             "Barboach"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -878,6 +1229,12 @@
             "Basculin",
             "Barboach",
             "Whiscash"
+          ],
+          "rates": [
+            60,
+            30,
+            90,
+            10
           ]
         }
       ]
@@ -900,6 +1257,18 @@
             "Numel",
             "Trapinch",
             "Elgyem"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -915,6 +1284,18 @@
             "Skarmory",
             "Trapinch",
             "Skorupi"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         }
       ]
@@ -958,6 +1339,18 @@
             "Cubone",
             "Onix",
             "Litwick"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -979,6 +1372,24 @@
             "Aerodactyl",
             "Darmanitan",
             "Claydol"
+          ],
+          "rates": [
+            20,
+            20,
+            60,
+            5,
+            5,
+            5,
+            5,
+            20,
+            5,
+            5,
+            5,
+            5,
+            40,
+            5,
+            5,
+            40
           ]
         }
       ]
@@ -1017,6 +1428,18 @@
             "Tympole",
             "Minccino",
             "Pineco"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1032,6 +1455,18 @@
             "Noctowl",
             "Illumise",
             "Volbeat"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1041,6 +1476,12 @@
             "Emolga",
             "Cinccino",
             "Lickilicky"
+          ],
+          "rates": [
+            75,
+            10,
+            10,
+            5
           ]
         }
       ]
@@ -1063,6 +1504,18 @@
             "Murkrow",
             "Scyther",
             "Misdreavus"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1078,6 +1531,18 @@
             "Pinsir",
             "Scyther",
             "Breloom"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1092,6 +1557,17 @@
             "Nidorina",
             "Nidorino",
             "Roserade"
+          ],
+          "rates": [
+            40,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1099,6 +1575,10 @@
           "species": [
             "Buizel",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -1106,6 +1586,10 @@
           "species": [
             "Psyduck",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -1115,6 +1599,12 @@
             "Basculin",
             "Floatzel",
             "Psyduck"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            70
           ]
         },
         {
@@ -1131,6 +1621,19 @@
             "Bulbasaur",
             "Treecko",
             "Scyther"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33
           ]
         }
       ]
@@ -1153,6 +1656,18 @@
             "Minun",
             "Bouffalant",
             "Pachirisu"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1168,6 +1683,18 @@
             "Bouffalant",
             "Pikachu",
             "Smeargle"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1176,6 +1703,11 @@
             "Audino",
             "Emolga",
             "Stantler"
+          ],
+          "rates": [
+            75,
+            15,
+            10
           ]
         },
         {
@@ -1193,6 +1725,19 @@
             "Totodile",
             "Stantler"
           ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33
+          ],
           "note": "Stantler is a guaranteed grotto encounter during the Hidden Grotto demonstration"
         }
       ]
@@ -1208,6 +1753,11 @@
             "Ducklett",
             "Hoppip",
             "Swablu"
+          ],
+          "rates": [
+            50,
+            30,
+            20
           ]
         }
       ]
@@ -1256,7 +1806,22 @@
             "Mime Jr.",
             "Vanillite",
             "Snover"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Vanillite, Snover"
         },
         {
           "method": "Dark Grass",
@@ -1273,7 +1838,22 @@
             "Yanma",
             "Vanillite",
             "Snover"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Vanillite, Snover"
         },
         {
           "method": "Shaking Grass",
@@ -1285,6 +1865,15 @@
             "Castform",
             "Yanmega",
             "Azumarill"
+          ],
+          "rates": [
+            60,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1293,7 +1882,13 @@
             "Basculin",
             "Marill",
             "Seel"
-          ]
+          ],
+          "rates": [
+            70,
+            30,
+            30
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Seel"
         },
         {
           "method": "Fishing",
@@ -1301,6 +1896,11 @@
             "Chinchou",
             "Tentacool",
             "Barboach"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1312,7 +1912,16 @@
             "Chinchou",
             "Barboach",
             "Dewgong"
-          ]
+          ],
+          "rates": [
+            90,
+            10,
+            60,
+            30,
+            10,
+            10
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Dewgong"
         },
         {
           "method": "Hidden Grotto",
@@ -1339,6 +1948,30 @@
             "Gible",
             "Cyndaquil",
             "Torchic"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33,
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33
           ]
         }
       ]
@@ -1360,6 +1993,17 @@
             "Onix",
             "Azumarill",
             "Palpitoad"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -1368,6 +2012,11 @@
             "Sandslash",
             "Shuckle",
             "Onix"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1375,6 +2024,10 @@
           "species": [
             "Seel",
             "Feebas"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1382,6 +2035,10 @@
           "species": [
             "Seel",
             "Barboach"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -1390,6 +2047,11 @@
             "Seel",
             "Feebas",
             "Barboach"
+          ],
+          "rates": [
+            70,
+            35,
+            30
           ]
         }
       ]
@@ -1416,12 +2078,31 @@
             "Ursaring",
             "Shelgon",
             "Pupitar"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            10,
+            20,
+            10,
+            5,
+            5
           ]
         },
         {
           "method": "Dust Cloud",
           "species": [
             "Kangaskhan"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -1446,6 +2127,20 @@
             "Voltorb",
             "Magneton",
             "Electrode"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            6,
+            5,
+            5,
+            4,
+            10,
+            4
           ]
         },
         {
@@ -1457,6 +2152,14 @@
             "Graveler",
             "Dugtrio",
             "Probopass"
+          ],
+          "rates": [
+            50,
+            30,
+            20,
+            30,
+            20,
+            50
           ]
         }
       ]
@@ -1483,7 +2186,24 @@
             "Cubchoo",
             "Snorunt",
             "Sneasel"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            4,
+            4,
+            2,
+            20,
+            5,
+            5
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Cubchoo, Snorunt, Sneasel"
         },
         {
           "method": "Dark Grass",
@@ -1502,12 +2222,32 @@
             "Beartic",
             "Snorunt",
             "Sneasel"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            4,
+            4,
+            2,
+            20,
+            5,
+            5
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Beartic, Snorunt, Sneasel"
         },
         {
           "method": "Shaking Grass",
           "species": [
             "Audino"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -1524,6 +2264,19 @@
             "Sneasel",
             "Charmander",
             "Chimchar"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33
           ]
         }
       ]
@@ -1555,6 +2308,27 @@
             "Drifblim",
             "Beheeyem",
             "Bronzong"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            20,
+            10,
+            5,
+            5,
+            10,
+            5,
+            10,
+            10,
+            5,
+            20,
+            10,
+            10,
+            10,
+            5
           ]
         }
       ]
@@ -1577,6 +2351,18 @@
             "Gligar",
             "Trapinch",
             "Skarmory"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1589,6 +2375,15 @@
             "Rhydon",
             "Skarmory",
             "Cacturne"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -1596,6 +2391,10 @@
           "species": [
             "Audino",
             "Cacturne"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -1614,12 +2413,30 @@
             "Grumpig",
             "Camerupt",
             "Golduck"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            20,
+            10,
+            5,
+            5,
+            5,
+            10,
+            10,
+            5
           ]
         },
         {
           "method": "Dust Cloud",
           "species": [
             "Grumpig"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -1644,6 +2461,20 @@
             "Banette",
             "Dusclops",
             "Hypno"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20,
+            10,
+            10
           ]
         }
       ]
@@ -1659,6 +2490,11 @@
             "Frillish",
             "Basculin",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1667,6 +2503,11 @@
             "Remoraid",
             "Tentacool",
             "Luvdisc"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1678,6 +2519,14 @@
             "Tentacool",
             "Luvdisc",
             "Cloyster"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -1700,7 +2549,14 @@
             "Mantyke",
             "Wailmer",
             "Spheal"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            30
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Spheal"
         },
         {
           "method": "Fishing",
@@ -1708,6 +2564,11 @@
             "Remoraid",
             "Chinchou",
             "Horsea"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1720,7 +2581,17 @@
             "Octillery",
             "Lanturn",
             "Sealeo"
-          ]
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            60,
+            30,
+            10,
+            65
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Sealeo"
         }
       ]
     },
@@ -1741,6 +2612,17 @@
             "Jigglypuff",
             "Altaria",
             "Chansey"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1753,6 +2635,15 @@
             "Mienfoo",
             "Tropius",
             "Jigglypuff"
+          ],
+          "rates": [
+            20,
+            25,
+            15,
+            15,
+            10,
+            10,
+            5
           ]
         },
         {
@@ -1762,6 +2653,12 @@
             "Emolga",
             "Wigglytuff",
             "Altaria"
+          ],
+          "rates": [
+            80,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -1770,6 +2667,11 @@
             "Basculin",
             "Buizel",
             "Floatzel"
+          ],
+          "rates": [
+            70,
+            30,
+            10
           ]
         },
         {
@@ -1777,6 +2679,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1786,6 +2692,12 @@
             "Basculin",
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            60,
+            30,
+            60,
+            40
           ]
         }
       ]
@@ -1808,6 +2720,18 @@
             "Eevee",
             "Vulpix",
             "Slowpoke"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1821,6 +2745,16 @@
             "Gloom",
             "Pineco",
             "Eevee"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -1833,6 +2767,15 @@
             "Bellossom",
             "Ninetales",
             "Emolga"
+          ],
+          "rates": [
+            60,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1841,6 +2784,11 @@
             "Goldeen",
             "Qwilfish",
             "Slowpoke"
+          ],
+          "rates": [
+            65,
+            30,
+            5
           ]
         },
         {
@@ -1849,6 +2797,11 @@
             "Corphish",
             "Basculin",
             "Crawdaunt"
+          ],
+          "rates": [
+            70,
+            30,
+            10
           ]
         },
         {
@@ -1858,6 +2811,12 @@
             "Qwilfish",
             "Corphish",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30,
+            60,
+            30
           ]
         },
         {
@@ -1880,6 +2839,25 @@
             "Carvanha",
             "Dratini",
             "Poliwag"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            7.5,
+            1,
+            1,
+            1,
+            1,
+            0.25,
+            0.25,
+            0.25,
+            0.25,
+            7.5,
+            1,
+            1,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -1906,6 +2884,16 @@
             "Hoppip",
             "Wingull",
             "Linoone"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -1918,6 +2906,15 @@
             "Solrock",
             "Skiploom",
             "Linoone"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -1928,6 +2925,13 @@
             "Jumpluff",
             "Crobat",
             "Tangrowth"
+          ],
+          "rates": [
+            75,
+            10,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -1936,6 +2940,11 @@
             "Luvdisc",
             "Frillish",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1945,6 +2954,12 @@
             "Staryu",
             "Luvdisc",
             "Starmie"
+          ],
+          "rates": [
+            60,
+            35,
+            5,
+            5
           ]
         },
         {
@@ -1955,6 +2970,13 @@
             "Staryu",
             "Kingler",
             "Luvdisc"
+          ],
+          "rates": [
+            65,
+            35,
+            60,
+            30,
+            5
           ]
         },
         {
@@ -1982,6 +3004,30 @@
             "Drifloon",
             "Togepi",
             "Happiny"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.33,
+            0.33,
+            0.33,
+            3.75,
+            3.75,
+            7.5,
+            1,
+            1,
+            1,
+            1,
+            0.25,
+            0.25,
+            0.25,
+            0.25
           ]
         }
       ]
@@ -2004,6 +3050,18 @@
             "Pinsir",
             "Doduo",
             "Staravia"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2019,6 +3077,18 @@
             "Pinsir",
             "Dodrio",
             "Staravia"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2028,6 +3098,12 @@
             "Emolga",
             "Dunsparce",
             "Staraptor"
+          ],
+          "rates": [
+            75,
+            10,
+            10,
+            5
           ]
         }
       ]
@@ -2056,6 +3132,17 @@
             "Illumise",
             "Farfetch’d",
             "Chatot"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2070,6 +3157,17 @@
             "Illumise",
             "Farfetch’d",
             "Chatot"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2080,6 +3178,13 @@
             "Dunsparce",
             "Exeggutor",
             "Azumarill"
+          ],
+          "rates": [
+            70,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2088,6 +3193,11 @@
             "Marill",
             "Basculin",
             "Lapras"
+          ],
+          "rates": [
+            70,
+            30,
+            5
           ]
         },
         {
@@ -2095,6 +3205,10 @@
           "species": [
             "Carvanha",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2106,6 +3220,14 @@
             "Basculin",
             "Carvanha",
             "Sharpedo"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -2133,6 +3255,17 @@
             "Marill",
             "Amoonguss",
             "Gligar"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2146,6 +3279,16 @@
             "Seviper",
             "Marill",
             "Amoonguss"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2154,6 +3297,11 @@
             "Audino",
             "Emolga",
             "Azumarill"
+          ],
+          "rates": [
+            80,
+            10,
+            10
           ]
         },
         {
@@ -2162,6 +3310,11 @@
             "Buizel",
             "Basculin",
             "Floatzel"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2169,6 +3322,10 @@
           "species": [
             "Finneon",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2179,6 +3336,13 @@
             "Floatzel",
             "Finneon",
             "Lumineon"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            10
           ]
         }
       ]
@@ -2201,6 +3365,18 @@
             "Weepinbell",
             "Kirlia",
             "Munchlax"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2214,6 +3390,16 @@
             "Swalot",
             "Kirlia",
             "Victreebel"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2223,6 +3409,12 @@
             "Emolga",
             "Gothitelle",
             "Reuniclus"
+          ],
+          "rates": [
+            70,
+            20,
+            5,
+            5
           ]
         },
         {
@@ -2240,6 +3432,20 @@
             "Magnemite",
             "Golett",
             "Munchlax"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.25,
+            0.25,
+            0.25,
+            0.25
           ]
         }
       ]
@@ -2286,12 +3492,31 @@
             "Dewgong",
             "Crustle",
             "Sealeo"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
           "method": "Dust Cloud",
           "species": [
             "Stunfisk"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2299,6 +3524,10 @@
           "species": [
             "Frillish",
             "Seel"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2307,6 +3536,11 @@
             "Luvdisc",
             "Shellder",
             "Cloyster"
+          ],
+          "rates": [
+            70,
+            30,
+            5
           ]
         },
         {
@@ -2317,6 +3551,13 @@
             "Dewgong",
             "Shellder",
             "Luvdisc"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            35
           ]
         }
       ]
@@ -2332,6 +3573,11 @@
             "Shellder",
             "Staryu",
             "Basculin"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2340,6 +3586,11 @@
             "Shellder",
             "Staryu",
             "Cloyster"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2349,6 +3600,12 @@
             "Basculin",
             "Cloyster",
             "Relicanth"
+          ],
+          "rates": [
+            60,
+            30,
+            70,
+            30
           ]
         }
       ]
@@ -2377,6 +3634,18 @@
             "Ariados",
             "Parasect",
             "Delibird"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2392,6 +3661,18 @@
             "Ariados",
             "Parasect",
             "Delibird"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2403,6 +3684,14 @@
             "Victreebel",
             "Bellossom",
             "Mamoswine"
+          ],
+          "rates": [
+            70,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2410,6 +3699,10 @@
           "species": [
             "Lotad",
             "Surskit"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2418,6 +3711,11 @@
             "Goldeen",
             "Basculin",
             "Seaking"
+          ],
+          "rates": [
+            70,
+            30,
+            10
           ]
         },
         {
@@ -2427,6 +3725,12 @@
             "Masquerain",
             "Goldeen",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30,
+            60,
+            30
           ]
         },
         {
@@ -2440,6 +3744,16 @@
             "Herdier",
             "Dunsparce",
             "Kricketune"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -2455,6 +3769,11 @@
             "Clamperl",
             "Tentacool",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2464,6 +3783,12 @@
             "Clamperl",
             "Huntail",
             "Gorebyss"
+          ],
+          "rates": [
+            70,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2473,6 +3798,12 @@
             "Tentacruel",
             "Clamperl",
             "Luvdisc"
+          ],
+          "rates": [
+            90,
+            10,
+            60,
+            30
           ]
         }
       ]
@@ -2504,6 +3835,21 @@
             "Snorunt",
             "Delibird",
             "Snover"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            20,
+            5,
+            30,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2522,6 +3868,21 @@
             "Abomasnow",
             "Delibird",
             "Snover"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            20,
+            5,
+            30,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2532,6 +3893,13 @@
             "Mamoswine",
             "Clefable",
             "Crobat"
+          ],
+          "rates": [
+            90,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2547,6 +3915,18 @@
             "Sneasel",
             "Solrock",
             "Lunatone"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2554,6 +3934,10 @@
           "species": [
             "Lunatone",
             "Solrock"
+          ],
+          "rates": [
+            50,
+            50
           ]
         },
         {
@@ -2562,6 +3946,11 @@
             "Shellos",
             "Seel",
             "Dewgong"
+          ],
+          "rates": [
+            70,
+            30,
+            10
           ]
         },
         {
@@ -2569,6 +3958,10 @@
           "species": [
             "Shellder",
             "Shellos"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2577,6 +3970,11 @@
             "Seel",
             "Gastrodon",
             "Cloyster"
+          ],
+          "rates": [
+            70,
+            30,
+            90
           ]
         },
         {
@@ -2594,6 +3992,20 @@
             "Beldum",
             "Ditto",
             "Roggenrola"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            1,
+            1,
+            1,
+            1,
+            0.25,
+            0.25,
+            0.25,
+            0.25
           ]
         }
       ]
@@ -2616,6 +4028,18 @@
             "Amoonguss",
             "Gligar",
             "Tauros"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2629,6 +4053,16 @@
             "Braviary",
             "Tropius",
             "Amoonguss"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2636,6 +4070,10 @@
           "species": [
             "Audino",
             "Emolga"
+          ],
+          "rates": [
+            85,
+            15
           ]
         },
         {
@@ -2645,6 +4083,12 @@
             "Shellos",
             "Gastrodon",
             "Quagsire"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2653,6 +4097,11 @@
             "Krabby",
             "Basculin",
             "Kingler"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2664,6 +4113,14 @@
             "Krabby",
             "Basculin",
             "Kingler"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2677,6 +4134,16 @@
             "Herdier",
             "Dunsparce",
             "Kricketune"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -2718,6 +4185,37 @@
             "Primeape",
             "Heatmor",
             "Riolu"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2752,6 +4250,37 @@
             "Primeape",
             "Heatmor",
             "Riolu"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2770,6 +4299,21 @@
             "Nidoqueen",
             "Nidoking",
             "Lucario"
+          ],
+          "rates": [
+            85,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2815,6 +4359,48 @@
             "Hariyama",
             "Loudred",
             "Bisharp"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20,
+            5,
+            5,
+            5,
+            40,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2832,6 +4418,20 @@
             "Electabuzz",
             "Swoobat",
             "Hariyama"
+          ],
+          "rates": [
+            60,
+            20,
+            20,
+            60,
+            40,
+            40,
+            20,
+            20,
+            10,
+            10,
+            60,
+            40
           ]
         },
         {
@@ -2842,6 +4442,13 @@
             "Azumarill",
             "Buizel",
             "Floatzel"
+          ],
+          "rates": [
+            70,
+            30,
+            10,
+            60,
+            10
           ]
         },
         {
@@ -2849,6 +4456,10 @@
           "species": [
             "Frillish",
             "Basculin"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -2859,6 +4470,13 @@
             "Frillish",
             "Buizel",
             "Floatzel"
+          ],
+          "rates": [
+            60,
+            30,
+            70,
+            60,
+            10
           ]
         }
       ]
@@ -2885,6 +4503,22 @@
             "Beartic",
             "Glalie",
             "Vanillish"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            40,
+            15,
+            20,
+            10
           ]
         },
         {
@@ -2892,6 +4526,10 @@
           "species": [
             "Excadrill",
             "Steelix"
+          ],
+          "rates": [
+            100,
+            100
           ]
         }
       ]
@@ -2907,6 +4545,11 @@
             "Palpitoad",
             "Quagsire",
             "Gastrodon"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -2914,6 +4557,10 @@
           "species": [
             "Stunfisk",
             "Gastrodon"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -2922,6 +4569,11 @@
             "Barboach",
             "Stunfisk",
             "Whiscash"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2932,6 +4584,13 @@
             "Seismitoad",
             "Barboach",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            30,
+            10,
+            60,
+            10
           ]
         }
       ]
@@ -2952,6 +4611,15 @@
             "Toxicroak",
             "Gastrodon"
           ],
+          "rates": [
+            40,
+            10,
+            10,
+            15,
+            15,
+            5,
+            5
+          ],
           "note": "Wiki lists Route 8 and Moor of Icirrus together"
         },
         {
@@ -2959,6 +4627,10 @@
           "species": [
             "Stunfisk",
             "Gastrodon"
+          ],
+          "rates": [
+            91,
+            9
           ]
         },
         {
@@ -2967,6 +4639,11 @@
             "Barboach",
             "Stunfisk",
             "Whiscash"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2977,6 +4654,13 @@
             "Seismitoad",
             "Barboach",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            60,
+            10
           ]
         }
       ]
@@ -2997,6 +4681,15 @@
             "Toxicroak",
             "Gastrodon"
           ],
+          "rates": [
+            40,
+            10,
+            10,
+            15,
+            15,
+            5,
+            5
+          ],
           "note": "Wiki lists Route 8 and Moor of Icirrus together"
         },
         {
@@ -3004,6 +4697,10 @@
           "species": [
             "Stunfisk",
             "Gastrodon"
+          ],
+          "rates": [
+            91,
+            9
           ]
         },
         {
@@ -3012,6 +4709,11 @@
             "Barboach",
             "Stunfisk",
             "Whiscash"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3022,6 +4724,13 @@
             "Seismitoad",
             "Barboach",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            60,
+            10
           ]
         }
       ]
@@ -3050,7 +4759,18 @@
             "Altaria",
             "Vanillish",
             "Beartic"
-          ]
+          ],
+          "rates": [
+            40,
+            20,
+            20,
+            10,
+            5,
+            5,
+            40,
+            10
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Vanillish, Beartic"
         },
         {
           "method": "Dark Grass",
@@ -3063,7 +4783,18 @@
             "Altaria",
             "Vanillish",
             "Beartic"
-          ]
+          ],
+          "rates": [
+            40,
+            20,
+            20,
+            10,
+            5,
+            5,
+            40,
+            10
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Vanillish, Beartic"
         },
         {
           "method": "Shaking Grass",
@@ -3073,7 +4804,15 @@
             "Alakazam",
             "Unfezant",
             "Vanilluxe"
-          ]
+          ],
+          "rates": [
+            80,
+            10,
+            5,
+            5,
+            5
+          ],
+          "rates_note": "Winter only (rate shown is for that season): Vanilluxe"
         },
         {
           "method": "Cave",
@@ -3083,6 +4822,13 @@
             "Druddigon",
             "Mienshao",
             "Bronzong"
+          ],
+          "rates": [
+            40,
+            40,
+            20,
+            20,
+            20
           ]
         },
         {
@@ -3090,6 +4836,10 @@
           "species": [
             "Basculin",
             "Lapras"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -3098,6 +4848,11 @@
             "Dratini",
             "Basculin",
             "Dragonair"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3107,6 +4862,12 @@
             "Lapras",
             "Dragonair",
             "Dragonite"
+          ],
+          "rates": [
+            66,
+            30,
+            65,
+            5
           ]
         }
       ]
@@ -3129,6 +4890,18 @@
             "Solrock",
             "Claydol",
             "Dusclops"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            5
           ]
         },
         {
@@ -3137,6 +4910,11 @@
             "Excadrill",
             "Onix",
             "Steelix"
+          ],
+          "rates": [
+            75,
+            20,
+            5
           ]
         }
       ]
@@ -3156,6 +4934,15 @@
             "Pidgeotto",
             "Farfetch’d",
             "Chatot"
+          ],
+          "rates": [
+            41,
+            11,
+            10,
+            10,
+            10,
+            9,
+            9
           ]
         }
       ]
@@ -3178,6 +4965,18 @@
             "Fearow",
             "Primeape",
             "Munchlax"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3193,6 +4992,18 @@
             "Fearow",
             "Primeape",
             "Munchlax"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3203,6 +5014,13 @@
             "Snorlax",
             "Tyranitar",
             "Gliscor"
+          ],
+          "rates": [
+            75,
+            10,
+            5,
+            5,
+            5
           ]
         }
       ]
@@ -3235,6 +5053,28 @@
             "Roselia",
             "Vigoroth",
             "Pikachu"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3260,6 +5100,28 @@
             "Misdreavus",
             "Vigoroth",
             "Venomoth"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3275,6 +5137,18 @@
             "Slaking",
             "Raichu",
             "Scolipede"
+          ],
+          "rates": [
+            90,
+            5,
+            5,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3283,6 +5157,11 @@
             "Marill",
             "Basculin",
             "Azumarill"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3291,6 +5170,11 @@
             "Goldeen",
             "Basculin",
             "Seaking"
+          ],
+          "rates": [
+            65,
+            30,
+            5
           ]
         },
         {
@@ -3301,6 +5185,13 @@
             "Azumarill",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            10
           ]
         },
         {
@@ -3322,6 +5213,24 @@
             "Butterfree",
             "Breloom",
             "Scolipede"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5,
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -3344,6 +5253,18 @@
             "Growlithe",
             "Nuzleaf",
             "Lombre"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3359,6 +5280,18 @@
             "Growlithe",
             "Nuzleaf",
             "Lombre"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3369,6 +5302,13 @@
             "Ludicolo",
             "Shiftry",
             "Arcanine"
+          ],
+          "rates": [
+            80,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3377,6 +5317,11 @@
             "Lotad",
             "Basculin",
             "Lombre"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3385,6 +5330,11 @@
             "Corphish",
             "Basculin",
             "Crawdaunt"
+          ],
+          "rates": [
+            65,
+            30,
+            5
           ]
         },
         {
@@ -3395,6 +5345,13 @@
             "Lombre",
             "Corphish",
             "Crawdaunt"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            10
           ]
         },
         {
@@ -3415,6 +5372,23 @@
             "Lanturn",
             "Flaaffy",
             "Mightyena"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            0.5,
+            0.5,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -3431,6 +5405,12 @@
             "Swoobat",
             "Golbat",
             "Loudred"
+          ],
+          "rates": [
+            40,
+            40,
+            10,
+            10
           ]
         },
         {
@@ -3439,6 +5419,11 @@
             "Dugtrio",
             "Excadrill",
             "Onix"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3447,6 +5432,11 @@
             "Wooper",
             "Basculin",
             "Quagsire"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3455,6 +5445,11 @@
             "Barboach",
             "Shellder",
             "Whiscash"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3466,6 +5461,14 @@
             "Shellder",
             "Whiscash",
             "Cloyster"
+          ],
+          "rates": [
+            60,
+            35,
+            5,
+            60,
+            35,
+            5
           ]
         }
       ]
@@ -3480,6 +5483,10 @@
           "species": [
             "Basculin",
             "Corphish"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -3487,6 +5494,10 @@
           "species": [
             "Goldeen",
             "Psyduck"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -3496,6 +5507,12 @@
             "Crawdaunt",
             "Psyduck",
             "Seaking"
+          ],
+          "rates": [
+            90,
+            10,
+            70,
+            30
           ]
         }
       ]
@@ -3522,6 +5539,22 @@
             "Persian",
             "Lunatone",
             "Solrock"
+          ],
+          "rates": [
+            20,
+            25,
+            10,
+            20,
+            10,
+            10,
+            5,
+            5,
+            10,
+            20,
+            10,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3540,6 +5573,21 @@
             "Dunsparce",
             "Wigglytuff",
             "Musharna"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            80,
+            10,
+            5,
+            5
           ]
         }
       ]
@@ -3561,6 +5609,17 @@
             "Dustox",
             "Butterfree",
             "Beedrill"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3569,6 +5628,11 @@
             "Audino",
             "Dunsparce",
             "Stoutland"
+          ],
+          "rates": [
+            85,
+            10,
+            5
           ]
         },
         {
@@ -3582,6 +5646,16 @@
             "Herdier",
             "Dunsparce",
             "Kricketune"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -3603,6 +5677,17 @@
             "Starly",
             "Hoothoot",
             "Jigglypuff"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -3617,6 +5702,17 @@
             "Staravia",
             "Noctowl",
             "Scrafty"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -3628,12 +5724,23 @@
             "Stoutland",
             "Staraptor",
             "Wigglytuff"
+          ],
+          "rates": [
+            70,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
           "method": "Surf",
           "species": [
             "Basculin"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3641,6 +5748,10 @@
           "species": [
             "Basculin",
             "Feebas"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -3649,6 +5760,11 @@
             "Basculin",
             "Feebas",
             "Milotic"
+          ],
+          "rates": [
+            96,
+            65,
+            5
           ]
         }
       ]
@@ -3664,6 +5780,11 @@
             "Frillish",
             "Mantyke",
             "Phione"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3673,6 +5794,12 @@
             "Seadra",
             "Lumineon",
             "Kingdra"
+          ],
+          "rates": [
+            70,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -3683,6 +5810,13 @@
             "Jellicent",
             "Seadra",
             "Qwilfish"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            60,
+            30
           ]
         }
       ]
@@ -3703,6 +5837,16 @@
             "Kangaskhan",
             "Carnivine",
             "Tropius"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -3716,6 +5860,16 @@
             "Kangaskhan",
             "Carnivine",
             "Tropius"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -3723,6 +5877,10 @@
           "species": [
             "Audino",
             "Dunsparce"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -3731,6 +5889,11 @@
             "Frillish",
             "Tentacool",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3740,6 +5903,12 @@
             "Chinchou",
             "Seadra",
             "Lanturn"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -3751,6 +5920,14 @@
             "Lumineon",
             "Qwilfish",
             "Kingdra"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3764,6 +5941,16 @@
             "Crustle",
             "Galvantula",
             "Maractus"
+          ],
+          "rates": [
+            3.75,
+            3.75,
+            3.75,
+            3.75,
+            2,
+            2,
+            0.5,
+            0.5
           ]
         }
       ]
@@ -3785,6 +5972,17 @@
             "Electrode",
             "Klink",
             "Magnemite"
+          ],
+          "rates": [
+            22,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            4,
+            4
           ]
         },
         {
@@ -3796,6 +5994,14 @@
             "Magnezone",
             "Stoutland",
             "Porygon2"
+          ],
+          "rates": [
+            70,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3804,6 +6010,11 @@
             "Frillish",
             "Tentacool",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3813,6 +6024,12 @@
             "Chinchou",
             "Seadra",
             "Lanturn"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -3824,6 +6041,14 @@
             "Lumineon",
             "Qwilfish",
             "Kingdra"
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -3850,6 +6075,16 @@
             "Kecleon",
             "Girafarig",
             "Nuzleaf"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            20,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3863,6 +6098,16 @@
             "Umbreon",
             "Espeon",
             "Glaceon"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -3874,6 +6119,14 @@
             "Samurott",
             "Emboar",
             "Blissey"
+          ],
+          "rates": [
+            70,
+            10,
+            5,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3882,6 +6135,11 @@
             "Psyduck",
             "Dratini",
             "Golduck"
+          ],
+          "rates": [
+            65,
+            30,
+            5
           ]
         },
         {
@@ -3891,6 +6149,12 @@
             "Feebas",
             "Gyarados",
             "Milotic"
+          ],
+          "rates": [
+            95,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -3901,6 +6165,13 @@
             "Dragonite",
             "Magikarp",
             "Feebas"
+          ],
+          "rates": [
+            65,
+            30,
+            5,
+            60,
+            30
           ]
         }
       ]
