@@ -19,15 +19,19 @@ Windows' built-in Edge WebView2 for the window.
 
 ## Run it
 
-Create a desktop shortcut (one time), then launch from the **Nuzlocke Tracker** icon:
+Build the app and create the **Nuzlocke Tracker** desktop shortcut:
 
 ```powershell
-.\make_shortcut.ps1
+.\build_exe.ps1
 ```
 
-Or run `.\start.bat`.
+This uses PyInstaller to bundle everything into `dist\NuzlockeTracker\NuzlockeTracker.exe`.
+A real `.exe` is needed for the taskbar to show the app's own icon; Microsoft Store Python
+would otherwise show the Python logo. Re-run the script after changing the code, and use
+`NuzlockeTracker.exe --selftest` to check that a build renders your runs.
 
-(installs `pywebview` the first time). Or run `python app/main.py`.
+For development, run from source with `.\start.bat` (installs `pywebview` the first time)
+or `python app/main.py`.
 Browser mode (no native window): `python app/devserver.py`, then open http://127.0.0.1:8765.
 
 ## How it works
