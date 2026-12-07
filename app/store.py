@@ -17,8 +17,11 @@ GRAVE_RE = re.compile(r"dead|grave|rip|fallen|ded\b|morgue|cemetery|heaven|faint
 
 
 def _default_db():
-    docs = os.path.join(os.path.expanduser("~"), "Documents")
-    return {"version": 1, "settings": {"watch_dirs": [docs]}, "files": {},
+    docs = os.path.normpath(os.path.join(os.path.expanduser("~"), "Documents"))
+    # watch each "Pokemon - ..." game folder explicitly, plus Documents to catch new ones
+    games = sorted(os.path.join(docs, d) for d in os.listdir(docs)
+                   if d.lower().startswith("pok") and os.path.isdir(os.path.join(docs, d))) if os.path.isdir(docs) else []
+    return {"version": 1, "settings": {"watch_dirs": games + [docs], "grave_box": 18}, "files": {},
             "snapshots": {}, "runs": {}}
 
 

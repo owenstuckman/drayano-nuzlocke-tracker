@@ -19,16 +19,21 @@ Windows' built-in Edge WebView2 for the window.
 
 ## Run it
 
+Create a desktop shortcut (one time), then launch from the **Nuzlocke Tracker** icon:
+
 ```powershell
-.\start.bat
+.\make_shortcut.ps1
 ```
+
+Or run `.\start.bat`.
 
 (installs `pywebview` the first time). Or run `python app/main.py`.
 Browser mode (no native window): `python app/devserver.py`, then open http://127.0.0.1:8765.
 
 ## How it works
 
-- **Auto-import:** scans `Documents` (and any extra folders you add) for `.sav` / `.dsv`
+- **Auto-import:** watches each `Documents\Pokemon - ...` game folder, plus `Documents` itself
+  so new games are picked up (the `GitHub` folder is skipped). It scans these for `.sav` / `.dsv`
   files every 30 s, then polls those files every 2 s. When the emulator saves, the UI updates.
 - **Save parsing** (`app/saveparse.py`): picks the newest valid save block (CRC-checked),
   then decrypts the party and PC boxes. For each Pokémon it reads species, nickname, level,

@@ -13,7 +13,7 @@ import webview  # noqa: E402
 from store import Store  # noqa: E402
 
 SAVE_EXT = (".sav", ".dsv")
-SKIP_DIRS = {"node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
+SKIP_DIRS = {"GitHub", "node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
              "My Music", "My Pictures", "My Videos", "WindowsPowerShell"}
 UI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "index.html")
 
@@ -42,7 +42,7 @@ class Watcher(threading.Thread):
                 for fn in filenames:
                     if fn.lower().endswith(SAVE_EXT):
                         found.append(os.path.join(dirpath, fn))
-        return found
+        return sorted(set(found))
 
     def run(self):
         while True:
