@@ -726,7 +726,7 @@
           "note": "Blaze Black 2 only: Mandibuzz; Volt White 2 only: Braviary"
         },
         {
-          "method": "Cave",
+          "method": "Grass",
           "species": [
             "Dwebble",
             "Darumaka",
@@ -946,7 +946,7 @@
           "note": "Gift Pokémon doc places the Volcarona encounter in the Relic Passage back chambers; wild-area page lists it here"
         },
         {
-          "method": "Cave",
+          "method": "Grass",
           "species": [
             "Baltoy",
             "Yamask",
@@ -957,8 +957,14 @@
             "Chingling",
             "Cubone",
             "Onix",
-            "Litwick",
+            "Litwick"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
             "Krokorok",
+            "Yamask",
             "Unown",
             "Lileep",
             "Anorith",
@@ -969,6 +975,7 @@
             "Shieldon",
             "Tirtouga",
             "Archen",
+            "Baltoy",
             "Aerodactyl",
             "Darmanitan",
             "Claydol"
