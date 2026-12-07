@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*.sav
+*.dsv
+.claude/settings.local.json
+.claude/worktrees/

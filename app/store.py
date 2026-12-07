@@ -1,0 +1,351 @@
+"""Run database: groups save snapshots into runs and derives the encounter view."""
+from __future__ import annotations
+
+import hashlib
+import json
+import os
+import re
+import threading
+import time
+
+from saveparse import Save, guess_hack, load_save, location_name, all_locations
+
+APP_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke")
+DB_PATH = os.path.join(APP_DIR, "db.json")
+GRAVE_RE = re.compile(r"dead|grave|rip|fallen|ded\b|morgue|cemetery|heaven|faint", re.I)
+
+
+def _default_db():
+    docs = os.path.join(os.path.expanduser("~"), "Documents")
+    return {"version": 1, "settings": {"watch_dirs": [docs]}, "files": {},
+            "snapshots": {}, "runs": {}}
+
+
+class Store:
+    def __init__(self, path: str = DB_PATH):
+        self.path = path
+        self.lock = threading.RLock()
+        self.rev = 0
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                self.db = json.load(f)
+        else:
+            self.db = _default_db()
+
+    # ------------------------------------------------------------ persist
+    def save(self):
+        with self.lock:
+            tmp = self.path + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
+                json.dump(self.db, f)
+            os.replace(tmp, self.path)
+            self.rev += 1
+
+    # ------------------------------------------------------------ ingest
+    def ingest_file(self, path: str, force: bool = False) -> str | None:
+        """Parse a save file and attach it to a run. Returns run id or None."""
+        path = os.path.abspath(path)
+        try:
+            st = os.stat(path)
+        except OSError:
+            return None
+        rec = self.db["files"].get(path)
+        if rec and not force and rec.get("mtime") == st.st_mtime and rec.get("size") == st.st_size:
+            return rec.get("run")
+        try:
+            sav = load_save(path)
+        except Exception:
+            sav = None
+        with self.lock:
+            if sav is None:
+                self.db["files"][path] = {"mtime": st.st_mtime, "size": st.st_size, "run": None}
+                return None
+            run_id = self._add_snapshot(path, st.st_mtime, sav)
+            self.db["files"][path] = {"mtime": st.st_mtime, "size": st.st_size, "run": run_id}
+            return run_id
+
+    def _add_snapshot(self, path: str, mtime: float, sav: Save) -> str:
+        mons = [m.to_dict() for m in sav.all_mons()]
+        sig = hashlib.sha1(json.dumps([sav.run_key, sav.playtime, sorted(m["key"] for m in mons),
+                                       [(m["key"], m["where"], m["box"], m["hp"], m["level"])
+                                        for m in mons]]).encode()).hexdigest()[:16]
+        snaps = self.db["snapshots"]
+        if sig in snaps:
+            snaps[sig]["paths"] = sorted(set(snaps[sig].get("paths", [])) | {path})
+            return snaps[sig]["run"]
+        snap = {"id": sig, "run": None, "paths": [path], "mtime": mtime, "added": time.time(),
+                "gen": sav.gen, "game": sav.game, "hack": guess_hack(path, sav),
+                "trainer": sav.trainer, "tid": sav.tid, "sid": sav.sid,
+                "playtime": sav.playtime, "badges": sav.badges,
+                "box_names": sav.box_names, "mons": mons}
+        run_id = self._assign_run(snap)
+        snap["run"] = run_id
+        snaps[sig] = snap
+        run = self.db["runs"][run_id]
+        seen = run.setdefault("seen", {})
+        for m in mons:
+            if m["key"] not in seen or sav.playtime < seen[m["key"]]:
+                seen[m["key"]] = sav.playtime
+        if snap["hack"] and run.get("hack") in (None, "", "HeartGold", "SoulSilver", "Platinum") \
+                and snap["hack"] not in ("HeartGold", "SoulSilver", "Platinum"):
+            run["hack"] = snap["hack"]
+        run["updated"] = time.time()
+        self._prune(run_id)
+        return run_id
+
+    @staticmethod
+    def _loc_sets(snap):
+        out = {}
+        for m in snap["mons"]:
+            if m["is_egg"]:
+                continue
+            out.setdefault(_loc_key(m, snap["gen"]), set()).add(m["key"])
+        return out
+
+    def _conflicts(self, a, b, lb=None) -> bool:
+        """Different runs if routes mostly gave different Pokémon.
+
+        Restarts usually load the same base save (same TID, same starter/gifts), so a
+        handful of matching routes is normal across runs; one-off mismatches happen
+        within a run (release + recatch), so we compare matches against conflicts.
+        """
+        la = self._loc_sets(a)
+        lb = lb if lb is not None else self._loc_sets(b)
+        match = conf = 0
+        for loc, ka in la.items():
+            kb = lb.get(loc)
+            if kb:
+                if ka & kb:
+                    match += 1
+                else:
+                    conf += 1
+        if conf == 0:
+            return False
+        return not (match >= 4 and match >= 3 * conf)
+
+    def _assign_run(self, snap) -> str:
+        keys = {m["key"] for m in snap["mons"]}
+        best, best_score = None, -1
+        for run_id, run in self.db["runs"].items():
+            if (run["game"], run["tid"], run["sid"]) != (snap["game"], snap["tid"], snap["sid"]):
+                continue
+            union = {}
+            for s in self.db["snapshots"].values():
+                if s["run"] == run_id:
+                    for loc, ks in self._loc_sets(s).items():
+                        union.setdefault(loc, set()).update(ks)
+            if self._conflicts(snap, None, union):
+                continue
+            overlap = len(keys & set(run.get("seen", {})))
+            score = (overlap, run.get("updated", 0))
+            if best is None or score > best_score:
+                best, best_score = run_id, score
+        if best:
+            return best
+        run_id = hashlib.sha1(f"{snap['tid']}-{snap['sid']}-{snap['id']}".encode()).hexdigest()[:10]
+        self.db["runs"][run_id] = {"id": run_id, "game": snap["game"], "gen": snap["gen"],
+                                   "hack": snap["hack"], "tid": snap["tid"], "sid": snap["sid"],
+                                   "trainer": snap["trainer"], "name": "", "created": time.time(),
+                                   "updated": time.time(), "hidden": False, "seen": {},
+                                   "overrides": {}, "primary": {}, "manual": []}
+        return run_id
+
+    def _prune(self, run_id):
+        """Drop snapshots fully contained in a later snapshot of the same run (keeps db small)."""
+        rs = sorted((s for s in self.db["snapshots"].values() if s["run"] == run_id),
+                    key=lambda s: s["playtime"])
+        later = set()
+        for i, s in enumerate(reversed(rs)):
+            keys = {m["key"] for m in s["mons"]}
+            if 0 < i < len(rs) - 1 and keys <= later:
+                del self.db["snapshots"][s["id"]]
+            later |= keys
+
+    def ingest_many(self, paths) -> int:
+        """Parse many files, then add them oldest-playtime first so runs cluster cleanly."""
+        parsed, dirty = [], False
+        for p in paths:
+            p = os.path.abspath(p)
+            try:
+                st = os.stat(p)
+                rec = self.db["files"].get(p)
+                if rec and rec.get("mtime") == st.st_mtime and rec.get("size") == st.st_size:
+                    continue
+                sav = load_save(p)
+            except Exception:
+                continue
+            if sav is None:
+                self.db["files"][p] = {"mtime": st.st_mtime, "size": st.st_size, "run": None}
+                dirty = True
+                continue
+            parsed.append((sav.playtime, p, st, sav))
+        parsed.sort(key=lambda t: t[0])
+        with self.lock:
+            for _, p, st, sav in parsed:
+                rid = self._add_snapshot(p, st.st_mtime, sav)
+                self.db["files"][p] = {"mtime": st.st_mtime, "size": st.st_size, "run": rid}
+            if parsed or dirty:
+                self.save()
+        return len(parsed)
+
+    # ------------------------------------------------------------ edits
+    def set_override(self, run_id, mon_key, status):
+        with self.lock:
+            ov = self.db["runs"][run_id]["overrides"]
+            if status in (None, "", "auto"):
+                ov.pop(mon_key, None)
+            else:
+                ov[mon_key] = status
+            self.save()
+
+    def set_primary(self, run_id, loc, mon_key):
+        with self.lock:
+            self.db["runs"][run_id]["primary"][loc] = mon_key
+            self.save()
+
+    def add_manual(self, run_id, loc, status, note=""):
+        with self.lock:
+            run = self.db["runs"][run_id]
+            latest = self._latest(run_id)
+            run["manual"].append({"id": hashlib.sha1(f"{loc}{time.time()}".encode()).hexdigest()[:8],
+                                  "loc": loc, "status": status, "note": note,
+                                  "playtime": latest["playtime"] if latest else 0})
+            self.save()
+
+    def remove_manual(self, run_id, mid):
+        with self.lock:
+            run = self.db["runs"][run_id]
+            run["manual"] = [m for m in run["manual"] if m["id"] != mid]
+            self.save()
+
+    def update_run(self, run_id, **fields):
+        with self.lock:
+            run = self.db["runs"][run_id]
+            for k in ("name", "hack", "hidden"):
+                if k in fields:
+                    run[k] = fields[k]
+            self.save()
+
+    # ------------------------------------------------------------ views
+    def _latest(self, run_id):
+        rs = [s for s in self.db["snapshots"].values() if s["run"] == run_id]
+        return max(rs, key=lambda s: (s["playtime"], s["mtime"])) if rs else None
+
+    def summary(self):
+        with self.lock:
+            out = []
+            for run in self.db["runs"].values():
+                v = self.run_view(run["id"], light=True)
+                if v:
+                    out.append(v)
+            out.sort(key=lambda r: (r["active"], r["last_played"]), reverse=True)
+            return out
+
+    def run_view(self, run_id, light=False):
+        run = self.db["runs"].get(run_id)
+        if not run:
+            return None
+        rs = sorted((s for s in self.db["snapshots"].values() if s["run"] == run_id),
+                    key=lambda s: (s["playtime"], s["mtime"]))
+        if not rs:
+            return None
+        latest = rs[-1]
+        gen = run["gen"]
+        mons = {}
+        for s in rs:
+            for m in s["mons"]:
+                mons[m["key"]] = dict(m)
+        cur = {m["key"]: m for m in latest["mons"]}
+        seen = run.get("seen", {})
+        for k, m in mons.items():
+            c = cur.get(k)
+            if c:
+                m.update(c)
+                if c["where"] == "party":
+                    auto = "dead" if c["hp"] == 0 else "team"
+                else:
+                    auto = "dead" if GRAVE_RE.search(c.get("box_name") or "") else "boxed"
+            else:
+                auto = "gone"
+                m["where"] = "gone"
+            m["auto"] = auto
+            m["status"] = run["overrides"].get(k, auto)
+            m["first_seen"] = seen.get(k, 0)
+            m["loc"] = _loc_key(m, gen)
+            m["is_trade"] = bool(m["ot_name"]) and m["ot_name"] != run["trainer"]
+        # encounters: one primary mon per location
+        groups = {}
+        for m in mons.values():
+            if m["is_egg"] or m["status"] == "ignored":
+                continue
+            groups.setdefault(m["loc"], []).append(m)
+        encounters = []
+        for loc, ms in groups.items():
+            ms.sort(key=lambda m: (m["first_seen"], m["met_date"], m["box"] if m["box"] is not None else -1,
+                                   m["slot"] or 0))
+            prim_key = run["primary"].get(loc)
+            prim = next((m for m in ms if m["key"] == prim_key), ms[0])
+            encounters.append({"loc": loc, "mon": prim, "extras": [m for m in ms if m is not prim],
+                               "order": prim["first_seen"], "manual": None,
+                               "status": _enc_status(prim["status"])})
+        for man in run["manual"]:
+            encounters.append({"loc": man["loc"], "mon": None, "extras": [], "order": man["playtime"],
+                               "manual": man, "status": man["status"]})
+        encounters.sort(key=lambda e: e["order"])
+        alive = [e for e in encounters if e["status"] == "alive"]
+        dead = [e for e in encounters if e["status"] == "dead"]
+        dates = sorted(m["met_date"] for m in mons.values() if m["met_date"])
+        # start date: first day with 3+ catches (the base save often carries older-dated gifts)
+        from collections import Counter
+        per_day = Counter(m["met_date"] for m in mons.values() if m["met_date"] and not m["is_egg"])
+        busy = sorted(d for d, n in per_day.items() if n >= 3)
+        played = busy or sorted(per_day)
+        files = sorted({p for s in rs for p in s["paths"]})
+        live_files = [p for p in files
+                      if self.db["files"].get(p, {}).get("run") == run_id and is_live_save(p)]
+        view = {
+            "id": run_id, "active": bool(live_files), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
+            "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
+            "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
+            "badges": latest["badges"], "playtime": latest["playtime"],
+            "started": played[0] if played else "", "last_date": dates[-1] if dates else "",
+            "last_played": max(s["mtime"] for s in rs),
+            "encounters_count": len(encounters), "alive_count": len(alive), "dead_count": len(dead),
+            "snapshots": len(rs), "files": files,
+            "team": sorted([m for m in mons.values() if m["where"] == "party"], key=lambda m: m["slot"]),
+        }
+        if light:
+            view.pop("files")
+            return view
+        view.update({
+            "encounters": encounters,
+            "box": [e["mon"] for e in alive if e["mon"] and e["mon"]["where"] != "party"],
+            "grave": [e for e in dead],
+            "locations": all_locations(gen),
+            "box_names": latest["box_names"],
+        })
+        return view
+
+
+def is_live_save(path: str) -> bool:
+    """A save is the 'live' one if it sits next to a ROM (.nds) - that's what the emulator writes."""
+    folder, name = os.path.split(path)
+    stem = os.path.splitext(name)[0]
+    if os.path.exists(os.path.join(folder, stem + ".nds")):
+        return True
+    try:
+        return any(f.lower().endswith(".nds") for f in os.listdir(folder))
+    except OSError:
+        return False
+
+
+def _enc_status(s):
+    return {"team": "alive", "boxed": "alive", "alive": "alive", "dead": "dead",
+            "gone": "dead"}.get(s, s)
+
+
+def _loc_key(m, gen) -> str:
+    if m.get("egg_location"):
+        return f"{location_name(gen, m['egg_location'])} (Egg)"
+    return m["met_location_name"]

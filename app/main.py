@@ -1,0 +1,185 @@
+"""Drayano Nuzlocke Tracker - desktop app (pywebview / native WebView2 window)."""
+from __future__ import annotations
+
+import os
+import sys
+import threading
+import time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+import webview  # noqa: E402
+
+from store import Store  # noqa: E402
+
+SAVE_EXT = (".sav", ".dsv")
+SKIP_DIRS = {"node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
+             "My Music", "My Pictures", "My Videos", "WindowsPowerShell"}
+UI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "index.html")
+
+
+class Watcher(threading.Thread):
+    """Rescans watched folders every 30s and polls known saves every 2s."""
+
+    def __init__(self, store: Store):
+        super().__init__(daemon=True)
+        self.store = store
+        self.known: dict[str, float] = {}
+        self.last_scan = 0.0
+        self.status = "starting"
+        self.wake = threading.Event()
+
+    def find_saves(self):
+        found = []
+        for root in self.store.db["settings"]["watch_dirs"]:
+            if not os.path.isdir(root):
+                continue
+            base_depth = root.rstrip("\\/").count(os.sep)
+            for dirpath, dirnames, filenames in os.walk(root):
+                dirnames[:] = [d for d in dirnames if d not in SKIP_DIRS and not d.startswith(".")]
+                if dirpath.count(os.sep) - base_depth >= 7:
+                    dirnames[:] = []
+                for fn in filenames:
+                    if fn.lower().endswith(SAVE_EXT):
+                        found.append(os.path.join(dirpath, fn))
+        return found
+
+    def run(self):
+        while True:
+            try:
+                now = time.time()
+                if now - self.last_scan > 30 or not self.known:
+                    self.status = "scanning"
+                    paths = self.find_saves()
+                    self.known = {p: self.known.get(p, 0) for p in paths}
+                    self.last_scan = now
+                    if self.store.ingest_many(paths):
+                        pass
+                    for p in paths:
+                        try:
+                            self.known[p] = os.stat(p).st_mtime
+                        except OSError:
+                            pass
+                changed = []
+                for p, mt in list(self.known.items()):
+                    try:
+                        cur = os.stat(p).st_mtime
+                    except OSError:
+                        continue
+                    if cur != mt:
+                        changed.append(p)
+                if changed:
+                    time.sleep(0.5)  # let the emulator finish writing
+                    with self.store.lock:
+                        self.store.ingest_many(changed)
+                    for p in changed:
+                        self.known[p] = os.stat(p).st_mtime
+                self.status = f"watching {len(self.known)} save files"
+            except Exception as e:  # keep the watcher alive no matter what
+                self.status = f"error: {e}"
+            self.wake.wait(2)
+            self.wake.clear()
+
+
+class Api:
+    def __init__(self, store: Store, watcher: Watcher):
+        self._store = store
+        self._watcher = watcher
+
+    def get_rev(self):
+        return {"rev": self._store.rev, "status": self._watcher.status}
+
+    def get_runs(self):
+        return {"rev": self._store.rev, "runs": self._store.summary(),
+                "settings": self._store.db["settings"], "status": self._watcher.status}
+
+    def get_run(self, run_id):
+        with self._store.lock:
+            return self._store.run_view(run_id)
+
+    def set_status(self, run_id, mon_key, status):
+        self._store.set_override(run_id, mon_key, status)
+        return True
+
+    def set_primary(self, run_id, loc, mon_key):
+        self._store.set_primary(run_id, loc, mon_key)
+        return True
+
+    def add_manual(self, run_id, loc, status, note=""):
+        self._store.add_manual(run_id, loc, status, note)
+        return True
+
+    def remove_manual(self, run_id, mid):
+        self._store.remove_manual(run_id, mid)
+        return True
+
+    def update_run(self, run_id, fields):
+        self._store.update_run(run_id, **fields)
+        return True
+
+    def import_files(self):
+        win = webview.windows[0]
+        paths = win.create_file_dialog(webview.OPEN_DIALOG, allow_multiple=True,
+                                       file_types=("Save files (*.sav;*.dsv)", "All files (*.*)"))
+        if not paths:
+            return 0
+        return self._store.ingest_many(list(paths))
+
+    def import_folder(self):
+        win = webview.windows[0]
+        res = win.create_file_dialog(webview.FOLDER_DIALOG)
+        if not res:
+            return 0
+        folder = res[0] if isinstance(res, (list, tuple)) else res
+        paths = []
+        for dp, _, fns in os.walk(folder):
+            paths += [os.path.join(dp, f) for f in fns if f.lower().endswith(SAVE_EXT)]
+        return self._store.ingest_many(paths)
+
+    def add_watch_dir(self):
+        win = webview.windows[0]
+        res = win.create_file_dialog(webview.FOLDER_DIALOG)
+        if not res:
+            return False
+        folder = res[0] if isinstance(res, (list, tuple)) else res
+        with self._store.lock:
+            dirs = self._store.db["settings"]["watch_dirs"]
+            if folder not in dirs:
+                dirs.append(folder)
+            self._store.save()
+        self._watcher.last_scan = 0
+        self._watcher.wake.set()
+        return True
+
+    def remove_watch_dir(self, folder):
+        with self._store.lock:
+            dirs = self._store.db["settings"]["watch_dirs"]
+            if folder in dirs:
+                dirs.remove(folder)
+            self._store.save()
+        return True
+
+    def rescan(self):
+        self._watcher.last_scan = 0
+        self._watcher.wake.set()
+        return True
+
+    def open_folder(self, path):
+        folder = path if os.path.isdir(path) else os.path.dirname(path)
+        if os.path.isdir(folder):
+            os.startfile(folder)
+        return True
+
+
+def main():
+    store = Store()
+    watcher = Watcher(store)
+    watcher.start()
+    api = Api(store, watcher)
+    webview.create_window("Drayano Nuzlocke Tracker", UI, js_api=api,
+                          width=1360, height=880, min_size=(980, 640), background_color="#1d1d1f")
+    webview.start(debug="--debug" in sys.argv)
+
+
+if __name__ == "__main__":
+    main()

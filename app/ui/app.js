@@ -1,0 +1,263 @@
+"use strict";
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const SPR = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/";
+
+let api = null;
+let state = { rev: -1, runs: [], current: null, run: null, tab: "encounters", showHidden: false, filter: "" };
+
+function spriteUrl(m, game) {
+  const dir = { HGSS: "versions/generation-iv/heartgold-soulsilver/", Pt: "versions/generation-iv/platinum/",
+    DP: "versions/generation-iv/diamond-pearl/", BW: "versions/generation-v/black-white/",
+    B2W2: "versions/generation-v/black-white/" }[game] || "";
+  return SPR + dir + (m.shiny ? "shiny/" : "") + m.species + ".png";
+}
+const iconUrl = (m) => SPR + "versions/generation-viii/icons/" + m.species + ".png";
+const fallback = (m) => `onerror="this.onerror=null;this.src='${SPR}${m.species}.png'"`;
+const fmtTime = (s) => `${Math.floor(s / 3600)}h ${String(Math.floor(s / 60) % 60).padStart(2, "0")}m`;
+const fmtDate = (d) => {
+  if (!d) return "";
+  const dt = new Date(d + "T00:00:00");
+  return isNaN(dt) ? d : dt.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+};
+const ago = (t) => {
+  const s = Date.now() / 1000 - t;
+  if (s < 90) return "just now";
+  if (s < 3600) return Math.round(s / 60) + "m ago";
+  if (s < 86400) return Math.round(s / 3600) + "h ago";
+  return Math.round(s / 86400) + "d ago";
+};
+const maxBadges = (g) => (g === "HGSS" ? 16 : 8);
+const STATUS_LABEL = { team: "Team", boxed: "Boxed", dead: "Dead", gone: "Gone (released?)", alive: "Alive" };
+
+// ------------------------------------------------------------------ data
+async function refresh(force) {
+  const r = await api.get_rev();
+  $("#status").textContent = r.status;
+  if (!force && r.rev === state.rev) return;
+  const data = await api.get_runs();
+  state.rev = data.rev;
+  state.runs = data.runs;
+  state.settings = data.settings;
+  if (!state.current || !state.runs.find((x) => x.id === state.current)) {
+    const vis = state.runs.filter((x) => !x.hidden);
+    state.current = vis.length ? vis[0].id : null;
+  }
+  state.run = state.current ? await api.get_run(state.current) : null;
+  render();
+}
+
+async function selectRun(id) {
+  state.current = id;
+  state.run = await api.get_run(id);
+  render();
+}
+
+// ------------------------------------------------------------------ render
+function render() {
+  renderSidebar();
+  const run = state.run;
+  $("#empty").hidden = !!run;
+  $("#run").hidden = !run;
+  if (!run) return;
+  renderHeader(run);
+  renderTeam(run);
+  renderTab(run);
+}
+
+function renderSidebar() {
+  const runs = state.runs.filter((r) => state.showHidden || !r.hidden);
+  const card = (r) => {
+    const live = Date.now() / 1000 - r.last_played < 900;
+    return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : "failed"}" data-id="${r.id}">
+      <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${!r.active ? '<span class="failed-tag">FAILED</span>' : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`}</div>
+      <div class="rc-name">${esc(r.custom_name || r.trainer + " · " + fmtDate(r.started))}</div>
+      <div class="rc-meta"><span>${fmtTime(r.playtime)}</span><span>${r.badges} badges</span>
+        <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}</div>
+      <div class="rc-icons">${r.team.map((m) => `<img src="${iconUrl(m)}" ${fallback(m)} title="${esc(m.nickname)}">`).join("")}</div>
+    </div>`;
+  };
+  const cur = runs.filter((r) => r.active), failed = runs.filter((r) => !r.active);
+  $("#runList").innerHTML = (cur.length ? `<div class="group-h">Current runs</div>` + cur.map(card).join("") : "")
+    + (failed.length ? `<div class="group-h">Failed runs (${failed.length})</div>` + failed.map(card).join("") : "")
+    || '<div class="muted tiny" style="padding:10px">No runs found yet.</div>';
+}
+
+function renderHeader(run) {
+  $("#rhGame").innerHTML = `${esc(run.hack)}  ·  ${esc(run.trainer)}  ·  TID ${String(run.tid).padStart(5, "0")} `
+    + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : '<span class="run-state bad">FAILED RUN</span>');
+  const nameEl = $("#rhName");
+  if (document.activeElement !== nameEl) nameEl.value = run.custom_name || `${run.hack} run — ${fmtDate(run.started)}`;
+  $("#rhMeta").innerHTML = `<span>Started ${fmtDate(run.started)}</span><span>Last catch ${fmtDate(run.last_date)}</span>
+    <span>Saved ${ago(run.last_played)}</span><span>${run.snapshots} snapshot${run.snapshots === 1 ? "" : "s"}</span>`;
+  const pips = Array.from({ length: maxBadges(run.game) }, (_, i) => `<i class="badge-pip ${i < run.badges ? "on" : ""}"></i>`).join("");
+  $("#rhStats").innerHTML = `
+    <div class="stat"><b>${run.encounters_count}</b><span>Encounters</span></div>
+    <div class="stat"><b class="alive-n">${run.alive_count}</b><span>Alive</span></div>
+    <div class="stat"><b class="dead-n">${run.dead_count}</b><span>Dead</span></div>
+    <div class="stat"><b>${fmtTime(run.playtime)}</b><span>Played</span></div>
+    <div class="stat"><b>${run.badges}</b><span class="badges">${pips}</span></div>`;
+  $("#liveBadge").hidden = !run.active || Date.now() / 1000 - run.last_played > 900;
+}
+
+function monCard(m, game, extra = "") {
+  const pct = m.max_hp ? Math.round((m.hp / m.max_hp) * 100) : null;
+  const hpCls = pct === null ? "" : pct <= 20 ? "low" : pct <= 50 ? "mid" : "";
+  return `<div class="mon-card ${extra} ${m.hp === 0 ? "fainted" : ""}">
+    <span class="lvl">Lv${m.level}</span>${m.shiny ? '<span class="shiny">★</span>' : ""}
+    <img class="sprite" src="${spriteUrl(m, game)}" ${fallback(m)}>
+    <div class="nick">${esc(m.nickname)}</div>
+    <div class="spec">${esc(m.species_name)}</div>
+    ${pct !== null ? `<div class="hp ${hpCls}" title="${m.hp}/${m.max_hp} HP"><i style="width:${pct}%"></i></div>` : ""}
+    <div class="loc">${esc(m.loc)}</div>
+  </div>`;
+}
+
+function renderTeam(run) {
+  const cards = run.team.map((m) => monCard(m, run.game));
+  while (cards.length < 6) cards.push('<div class="mon-card empty-slot"></div>');
+  $("#team").innerHTML = cards.join("");
+}
+
+function renderTab(run) {
+  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === state.tab));
+  document.querySelectorAll(".tab").forEach((t) => (t.hidden = t.id !== "tab-" + state.tab));
+  if (state.tab === "encounters") renderEncounters(run);
+  if (state.tab === "box") {
+    $("#boxGrid").innerHTML = run.box.map((m) => monCard(m, run.game)).join("") || '<div class="grid-empty">Box is empty.</div>';
+  }
+  if (state.tab === "grave") {
+    $("#graveGrid").innerHTML = run.grave.map((e) => e.mon ? monCard(e.mon, run.game, "dead")
+      : `<div class="mon-card dead"><div class="nick" style="margin-top:30px">${esc(e.loc)}</div><div class="spec">${esc(e.manual.note || "Dead")}</div></div>`).join("")
+      || '<div class="grid-empty">You have no Pokémon in the graveyard. Congratulations!</div>';
+  }
+  if (state.tab === "files") {
+    $("#filesList").innerHTML = run.files.map((f) => `<a data-path="${esc(f)}">${esc(f)}</a>`).join("");
+    $("#btnHide").textContent = run.hidden ? "Unhide this run" : "Hide this run";
+  }
+}
+
+function renderEncounters(run) {
+  const sel = $("#addLoc");
+  if (sel.dataset.run !== run.id) {
+    sel.dataset.run = run.id;
+    sel.innerHTML = run.locations.map((l) => `<option>${esc(l)}</option>`).join("");
+  }
+  const f = state.filter.toLowerCase();
+  const rows = run.encounters.map((e, i) => {
+    const m = e.mon;
+    const hay = (e.loc + " " + (m ? m.nickname + " " + m.species_name : e.status)).toLowerCase();
+    if (f && !hay.includes(f)) return "";
+    if (!m) {
+      return `<tr class="st-${e.status}"><td class="idx">${i + 1}</td><td class="locname">${esc(e.loc)}</td>
+        <td class="muted">—</td><td></td><td></td>
+        <td><span class="chip ${e.status}">${esc(e.status.toUpperCase())}</span></td>
+        <td><button class="x" data-rm="${e.manual.id}" title="Remove">✕</button></td></tr>`;
+    }
+    const where = m.where === "party" ? `<span class="where party">TEAM</span>`
+      : m.where === "gone" ? `<span class="where gone">GONE</span>`
+      : `<span class="where">${esc(m.box_name)}</span>`;
+    const autoLbl = STATUS_LABEL[m.auto] || m.auto;
+    const ov = m.status !== m.auto ? m.status : "auto";
+    const opts = [["auto", `Auto: ${autoLbl}`], ["alive", "Alive"], ["dead", "Dead"], ["ignored", "Ignore (not an encounter)"]]
+      .map(([v, l]) => `<option value="${v}" ${v === ov ? "selected" : ""}>${l}</option>`).join("");
+    const extras = e.extras.map((x) => `<img src="${iconUrl(x)}" ${fallback(x)} data-loc="${esc(e.loc)}" data-key="${x.key}"
+      title="${esc(x.nickname)} (${esc(x.species_name)}) — click to make this the encounter">`).join("");
+    return `<tr class="st-${e.status}">
+      <td class="idx">${i + 1}</td>
+      <td class="locname">${esc(e.loc)}${m.is_trade ? ' <span class="where">TRADE</span>' : ""}</td>
+      <td><div class="pk"><img src="${spriteUrl(m, run.game)}" ${fallback(m)}><div>
+        <div class="n">${esc(m.nickname)}${m.shiny ? ' <span style="color:var(--yellow)">★</span>' : ""}${where}</div>
+        <div class="s">${esc(m.species_name)}${m.gender === "M" ? " ♂" : m.gender === "F" ? " ♀" : ""}</div></div></div></td>
+      <td>${m.level}</td>
+      <td class="caught">Lv${m.met_level || "egg"}<br>${fmtDate(m.met_date)}</td>
+      <td><select class="st-select ${e.status}" data-key="${m.key}">${opts}</select></td>
+      <td><div class="extras">${extras}</div></td></tr>`;
+  }).join("");
+  $("#encBody").innerHTML = rows || '<tr><td colspan="7" class="grid-empty">No encounters yet.</td></tr>';
+}
+
+// ------------------------------------------------------------------ events
+function bind() {
+  $("#runList").addEventListener("click", (ev) => {
+    const card = ev.target.closest(".run-card");
+    if (card) selectRun(card.dataset.id);
+  });
+  $("#tabs").addEventListener("click", (ev) => {
+    const b = ev.target.closest("button");
+    if (!b) return;
+    state.tab = b.dataset.tab;
+    renderTab(state.run);
+  });
+  $("#showHidden").addEventListener("change", (ev) => { state.showHidden = ev.target.checked; renderSidebar(); });
+  $("#filter").addEventListener("input", (ev) => { state.filter = ev.target.value; renderEncounters(state.run); });
+  $("#encBody").addEventListener("change", async (ev) => {
+    const s = ev.target.closest(".st-select");
+    if (!s) return;
+    await api.set_status(state.current, s.dataset.key, s.value);
+    refresh(true);
+  });
+  $("#encBody").addEventListener("click", async (ev) => {
+    const img = ev.target.closest(".extras img");
+    if (img) { await api.set_primary(state.current, img.dataset.loc, img.dataset.key); return refresh(true); }
+    const rm = ev.target.closest("[data-rm]");
+    if (rm) { await api.remove_manual(state.current, rm.dataset.rm); return refresh(true); }
+  });
+  $("#btnAdd").addEventListener("click", async () => {
+    await api.add_manual(state.current, $("#addLoc").value, $("#addStatus").value, "");
+    refresh(true);
+  });
+  const nameEl = $("#rhName");
+  const saveName = async () => {
+    if (!state.run) return;
+    const def = `${state.run.hack} run — ${fmtDate(state.run.started)}`;
+    const v = nameEl.value.trim();
+    await api.update_run(state.current, { name: v === def ? "" : v });
+    refresh(true);
+  };
+  nameEl.addEventListener("change", saveName);
+  nameEl.addEventListener("keydown", (e) => { if (e.key === "Enter") nameEl.blur(); });
+  $("#filesList").addEventListener("click", (ev) => {
+    const a = ev.target.closest("a");
+    if (a) api.open_folder(a.dataset.path);
+  });
+  $("#btnHide").addEventListener("click", async () => {
+    await api.update_run(state.current, { hidden: !state.run.hidden });
+    refresh(true);
+  });
+  $("#btnImportFiles").addEventListener("click", async () => { await api.import_files(); refresh(true); });
+  $("#btnImportFolder").addEventListener("click", async () => { await api.import_folder(); refresh(true); });
+  $("#btnSettings").addEventListener("click", () => { renderWatch(); $("#modal").hidden = false; });
+  $("#btnClose").addEventListener("click", () => ($("#modal").hidden = true));
+  $("#btnAddWatch").addEventListener("click", async () => { await api.add_watch_dir(); await refresh(true); renderWatch(); });
+  $("#btnRescan").addEventListener("click", () => api.rescan());
+  $("#watchList").addEventListener("click", async (ev) => {
+    const b = ev.target.closest("[data-dir]");
+    if (!b) return;
+    await api.remove_watch_dir(b.dataset.dir);
+    await refresh(true);
+    renderWatch();
+  });
+}
+
+function renderWatch() {
+  $("#watchList").innerHTML = (state.settings?.watch_dirs || []).map((d) =>
+    `<div class="watch-row"><span>${esc(d)}</span><button class="x" data-dir="${esc(d)}">✕</button></div>`).join("")
+    || '<div class="muted">No folders watched.</div>';
+}
+
+let started = false;
+async function start(apiImpl) {
+  if (started) return;
+  started = true;
+  api = apiImpl;
+  bind();
+  await refresh(true);
+  setInterval(() => refresh(false).catch(() => {}), 1500);
+}
+window.addEventListener("pywebviewready", () => start(window.pywebview.api));
+// Browser mode (app/devserver.py): proxy API calls over HTTP
+if (location.protocol.startsWith("http")) {
+  start(new Proxy({}, { get: (_, name) => (...args) =>
+    fetch("/api/" + name, { method: "POST", body: JSON.stringify(args) }).then((r) => r.json()) }));
+}
