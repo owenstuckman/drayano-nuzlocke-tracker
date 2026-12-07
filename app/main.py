@@ -97,8 +97,7 @@ class Api:
                 "settings": self._store.db["settings"], "status": self._watcher.status}
 
     def get_run(self, run_id):
-        with self._store.lock:
-            return self._store.run_view(run_id)
+        return self._store.run_view_with_attempt(run_id)
 
     def set_status(self, run_id, mon_key, status):
         self._store.set_override(run_id, mon_key, status)

@@ -244,7 +244,31 @@ class Store:
                 if v:
                     out.append(v)
             out.sort(key=lambda r: (r["active"], r["last_played"]), reverse=True)
+            attempts = self._attempts(out)
+            for r in out:
+                r.update(attempts.get(r["id"], {}))
             return out
+
+    @staticmethod
+    def _attempts(views):
+        """Number runs per hack in the order they were started: attempt 1, 2, 3..."""
+        by_hack = {}
+        for v in views:
+            by_hack.setdefault(v["hack"], []).append(v)
+        out = {}
+        for runs in by_hack.values():
+            runs = sorted(runs, key=lambda v: (v["started"] or "9999", v["last_played"]))
+            for i, v in enumerate(runs, 1):
+                out[v["id"]] = {"attempt": i, "attempts": len(runs)}
+        return out
+
+    def run_view_with_attempt(self, run_id):
+        with self.lock:
+            view = self.run_view(run_id)
+            if view:
+                lights = [v for r in self.db["runs"].values() if (v := self.run_view(r["id"], light=True))]
+                view.update(self._attempts(lights).get(run_id, {}))
+            return view
 
     def run_view(self, run_id, light=False):
         run = self.db["runs"].get(run_id)
@@ -348,7 +372,15 @@ class Store:
         dates = sorted(m["met_date"] for m in mons.values() if m["met_date"])
         # start date: first day with 3+ catches (the base save often carries older-dated gifts)
         from collections import Counter
-        per_day = Counter(m["met_date"] for m in mons.values() if m["met_date"] and not m["is_egg"])
+        # ...and ignore Pokémon that sibling runs also have (inherited from the shared base save)
+        shared = set()
+        for other in self.db["runs"].values():
+            if other["id"] != run_id and (other["tid"], other["sid"]) == (run["tid"], run["sid"]):
+                shared |= set(other.get("seen", {}))
+        per_day = Counter(m["met_date"] for m in mons.values()
+                          if m["met_date"] and not m["is_egg"] and m["key"] not in shared)
+        if not per_day:
+            per_day = Counter(m["met_date"] for m in mons.values() if m["met_date"] and not m["is_egg"])
         busy = sorted(d for d, n in per_day.items() if n >= 3)
         played = busy or sorted(per_day)
         files = sorted({p for s in rs for p in s["paths"]})

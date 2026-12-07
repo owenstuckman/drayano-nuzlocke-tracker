@@ -202,3 +202,6 @@ a.info { font-size: 13px; margin-left: 4px; }
 a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   background: #23324a; border-radius: 6px; padding: 3px 8px; font-size: 11px; }
 .brand-icon { width: 48px; height: 48px; image-rendering: pixelated; margin-bottom: 6px; }
+.attempt-tag { font-family: var(--pixel); font-size: 9px; background: #3a3a3e; color: #ddd; border-radius: 5px; padding: 2px 5px; margin-right: 6px; vertical-align: 1px; }
+.attempt-tag.cur { background: var(--yellow); color: #1d1d1f; }
+.run-state.att { background: #3a3424; color: var(--yellow); }

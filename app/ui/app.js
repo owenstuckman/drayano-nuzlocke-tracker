@@ -74,7 +74,7 @@ function renderSidebar() {
     const live = Date.now() / 1000 - r.last_played < 900;
     return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : "failed"}" data-id="${r.id}">
       <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${!r.active ? '<span class="failed-tag">FAILED</span>' : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`}</div>
-      <div class="rc-name">${esc(r.custom_name || r.trainer + " · " + fmtDate(r.started))}</div>
+      <div class="rc-name"><span class="attempt-tag ${r.active ? "cur" : ""}">#${r.attempt}</span>${esc(r.custom_name || "Attempt " + r.attempt + " · " + fmtDate(r.started))}</div>
       <div class="rc-meta"><span>${fmtTime(r.playtime)}</span><span>${r.badges} badges</span>
         <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}
         ${r.next_cap && r.active ? `<span class="cap-mini">cap ${r.next_cap.level}</span>` : ""}</div>
@@ -87,11 +87,14 @@ function renderSidebar() {
     || '<div class="muted tiny" style="padding:10px">No runs found yet.</div>';
 }
 
+const defaultName = (run) => `${run.hack} — Attempt #${run.attempt || "?"}`;
+
 function renderHeader(run) {
   $("#rhGame").innerHTML = `${esc(run.hack)}  ·  ${esc(run.trainer)}  ·  TID ${String(run.tid).padStart(5, "0")} `
-    + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : '<span class="run-state bad">FAILED RUN</span>');
+    + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : '<span class="run-state bad">FAILED RUN</span>')
+    + (run.attempt ? `<span class="run-state att">ATTEMPT ${run.attempt} OF ${run.attempts}</span>` : "");
   const nameEl = $("#rhName");
-  if (document.activeElement !== nameEl) nameEl.value = run.custom_name || `${run.hack} run — ${fmtDate(run.started)}`;
+  if (document.activeElement !== nameEl) nameEl.value = run.custom_name || defaultName(run);
   $("#rhMeta").innerHTML = `<span>Started ${fmtDate(run.started)}</span><span>Last catch ${fmtDate(run.last_date)}</span>
     <span>Saved ${ago(run.last_played)}</span><span>${run.snapshots} snapshot${run.snapshots === 1 ? "" : "s"}</span>`;
   $("#hackSel").innerHTML = `<option value="">${run.hack_options.length ? "— pick hack for routes & caps —" : "no route data for this game"}</option>`
@@ -264,7 +267,7 @@ function bind() {
   const nameEl = $("#rhName");
   const saveName = async () => {
     if (!state.run) return;
-    const def = `${state.run.hack} run — ${fmtDate(state.run.started)}`;
+    const def = defaultName(state.run);
     const v = nameEl.value.trim();
     await api.update_run(state.current, { name: v === def ? "" : v });
     refresh(true);
