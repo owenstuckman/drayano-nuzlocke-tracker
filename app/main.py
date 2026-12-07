@@ -159,6 +159,14 @@ class Api:
             self._store.save()
         return True
 
+    def set_setting(self, key, value):
+        if key not in ("grave_box",):
+            return False
+        with self._store.lock:
+            self._store.db["settings"][key] = value
+            self._store.save()
+        return True
+
     def rescan(self):
         self._watcher.last_scan = 0
         self._watcher.wake.set()

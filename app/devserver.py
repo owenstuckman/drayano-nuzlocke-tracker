@@ -24,6 +24,10 @@ class Handler(SimpleHTTPRequestHandler):
     def log_message(self, *a):
         pass
 
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
     def do_POST(self):
         name = self.path.rsplit("/", 1)[-1]
         args = json.loads(self.rfile.read(int(self.headers.get("Content-Length", 0))) or b"[]")

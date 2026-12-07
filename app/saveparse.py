@@ -1,6 +1,6 @@
-"""Parser for Gen 4 (DP / Pt / HGSS) and Gen 5 (BW / B2W2) save files.
+"""Parser for Gen 3 (RSE / FRLG), Gen 4 (DP / Pt / HGSS) and Gen 5 (BW / B2W2) save files.
 
-Drayano hacks (Sacred Gold, Storm Silver, Renegade Platinum, Blaze Black /
+Drayano hacks (Flora Sky, Sacred Gold, Storm Silver, Renegade Platinum, Blaze Black /
 Volt White 1 & 2 + Redux) keep the vanilla save layout, so the vanilla
 offsets work for them too.
 """
@@ -25,6 +25,7 @@ SPECIES = _load_lines("text_species_en.txt")  # index == national dex number
 LOC4 = {0: _load_lines("text_hgss_00000_en.txt"),
         2000: _load_lines("text_hgss_02000_en.txt"),
         3000: _load_lines("text_hgss_03000_en.txt")}
+LOC3 = {0: _load_lines("text_rsefrlg_00000_en.txt")}
 LOC5 = {0: _load_lines("text_bw2_00000_en.txt"),
         30000: _load_lines("text_bw2_30000_en.txt"),
         40000: _load_lines("text_bw2_40000_en.txt")}
@@ -34,8 +35,12 @@ def species_name(n: int) -> str:
     return SPECIES[n] if 0 <= n < len(SPECIES) else f"#{n}"
 
 
+def _loc_tables(gen):
+    return {3: LOC3, 4: LOC4}.get(gen, LOC5)
+
+
 def location_name(gen: int, loc: int) -> str:
-    tables = LOC4 if gen == 4 else LOC5
+    tables = _loc_tables(gen)
     for base in sorted(tables, reverse=True):
         if loc >= base and base != 0 or base == 0:
             idx = loc - base
@@ -50,7 +55,7 @@ def location_name(gen: int, loc: int) -> str:
 
 
 def all_locations(gen: int) -> list[str]:
-    tables = LOC4 if gen == 4 else LOC5
+    tables = _loc_tables(gen)
     seen, out = set(), []
     for name in tables[0]:
         if name and name not in seen and name != "----------":
@@ -390,14 +395,139 @@ def parse_gen5(data: bytes) -> Save | None:
                 badges=0, party=party, boxes=boxes, box_names=names)
 
 
+
+# ------------------------------------------------------------------ Gen 3
+_G3 = {0x00: " ", 0xAB: "!", 0xAC: "?", 0xAD: ".", 0xAE: "-", 0xB0: "…", 0xB1: "“", 0xB2: "”",
+       0xB3: "‘", 0xB4: "'", 0xB5: "♂", 0xB6: "♀", 0xB8: ",", 0xBA: "/", 0x1B: "é"}
+for i in range(10):
+    _G3[0xA1 + i] = chr(ord("0") + i)
+for i in range(26):
+    _G3[0xBB + i] = chr(ord("A") + i)
+    _G3[0xD5 + i] = chr(ord("a") + i)
+
+
+def decode_g3(b: bytes) -> str:
+    out = []
+    for c in b:
+        if c == 0xFF:
+            break
+        out.append(_G3.get(c, "?"))
+    return "".join(out).strip()
+
+
+# PKHeX SpeciesConverter: Gen 3 internal index -> national dex (internal 277.. are shifted)
+_G3_I2N = [-25] * 24 + [
+    -11, -11, -11, -28, -28, -21, -21, 19, -31, -31, -28, -28, 7, 7, -15, -15, 35, 25, 25,
+    -21, 3, -20, 16, 16, 45, 15, 15, 21, 21, -12, -12, -4, -4, -4, -39, -39, -28, -28, -17,
+    -17, 22, 22, 22, -13, -13, 15, 15, -11, -11, -52, -26, -26, -42, -42, -52, -49, -49, -25, -25,
+    0, -6, -6, -48, -77, -77, -77, -51, -51, -12, -77, -77, -77, -7, -7, -7, -17, -24, -24, -43,
+    -45, -12, -78, -78, -78, -34, -73, -73, -43, -43, -43, -43, -112, -112, -112, -24, -24, -24, -24, -24,
+    -24, -24, -24, -24, -22, -22, -22, -27, -27, -24, -24, -53]
+SPECIES3_REMAP: dict[int, int] = {}  # per-hack overrides (internal index -> national), see games/*.json
+
+
+def g3_national(raw: int) -> int:
+    if raw in SPECIES3_REMAP:
+        return SPECIES3_REMAP[raw]
+    if raw < 252:
+        return raw
+    shift = raw - 277
+    if 0 <= shift < len(_G3_I2N):
+        return raw + _G3_I2N[shift]
+    return 0
+
+
+_G3_ORDERS = ["GAEM", "GAME", "GEAM", "GEMA", "GMAE", "GMEA", "AGEM", "AGME", "AEGM", "AEMG",
+              "AMGE", "AMEG", "EGAM", "EGMA", "EAGM", "EAMG", "EMGA", "EMAG", "MGAE", "MGEA",
+              "MAGE", "MAEG", "MEGA", "MEAG"]
+
+
+def parse_pk3(raw: bytes, where, box=None, slot=None, box_name="") -> Mon | None:
+    if len(raw) < 80 or raw[:8] == b"\x00" * 8:
+        return None
+    pid, otid = struct.unpack_from("<II", raw, 0)
+    key = pid ^ otid
+    data = b"".join(struct.pack("<I", w ^ key) for (w,) in struct.iter_unpack("<I", raw[0x20:0x50]))
+    if sum(struct.unpack("<24H", data)) & 0xFFFF != struct.unpack_from("<H", raw, 0x1C)[0]:
+        return None
+    order = _G3_ORDERS[pid % 24]
+    sub = {c: data[i * 12:(i + 1) * 12] for i, c in enumerate(order)}
+    raw_species, _, exp = struct.unpack_from("<HHI", sub["G"], 0)
+    species = g3_national(raw_species)
+    if not species:
+        return None
+    met_loc = sub["M"][1]
+    origins = struct.unpack_from("<H", sub["M"], 2)[0]
+    ivs = struct.unpack_from("<I", sub["M"], 4)[0]
+    tid, sid = otid & 0xFFFF, otid >> 16
+    level = hp = max_hp = None
+    if len(raw) >= 100:
+        level = raw[0x54]
+        hp, max_hp = struct.unpack_from("<HH", raw, 0x56)
+    m = Mon(pid=pid, species=species, species_name=species_name(species), nickname=decode_g3(raw[8:18]),
+            level=level or _level_from_exp(species, exp), met_location=met_loc,
+            met_location_name=location_name(3, met_loc), egg_location=0, met_level=origins & 0x7F,
+            met_date="", ball=origins >> 11 & 0xF, ot_name=decode_g3(raw[0x14:0x1B]), tid=tid, sid=sid,
+            gender="", shiny=(tid ^ sid ^ (pid >> 16) ^ (pid & 0xFFFF)) < 8, is_egg=bool(ivs >> 30 & 1),
+            form=0, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot, box_name=box_name)
+    return m
+
+
+def parse_gen3(data: bytes) -> Save | None:
+    if len(data) < 0x1C000:
+        return None
+    best = None
+    for slot_off in (0, 0xE000):
+        secs, idx = {}, -1
+        for i in range(14):
+            off = slot_off + i * 0x1000
+            sid_, _, sig, sidx = struct.unpack_from("<HHII", data, off + 0xFF4)
+            if sig != 0x08012025 or sid_ > 13:
+                break
+            secs[sid_] = off
+            idx = sidx
+        if len(secs) == 14 and (best is None or idx > best[0]):
+            best = (idx, secs)
+    if not best:
+        return None
+    secs = best[1]
+    sec = lambda i, n=0xF80: data[secs[i]:secs[i] + n]  # noqa: E731
+    s0 = sec(0)
+    trainer = decode_g3(s0[0:7])
+    tid, sid = struct.unpack_from("<HH", s0, 0x0A)
+    hours = struct.unpack_from("<H", s0, 0x0E)[0]
+    playtime = hours * 3600 + s0[0x10] * 60 + s0[0x11]
+    code = struct.unpack_from("<I", s0, 0xAC)[0]
+    game = "FRLG" if code == 1 else ("RS" if code == 0 else "E")
+    sb1 = b"".join(sec(i) for i in range(1, 5))
+    party_off = 0x34 if game == "FRLG" else 0x234
+    count = min(struct.unpack_from("<I", sb1, party_off)[0], 6)
+    party = [m for i in range(count)
+             if (m := parse_pk3(sb1[party_off + 4 + i * 100:party_off + 4 + (i + 1) * 100], "party", slot=i))]
+    flag_off, badge_flag = {"E": (0x1270, 0x867), "RS": (0x1220, 0x807), "FRLG": (0xEE0, 0x820)}[game]
+    badges = sum(1 for b in range(8) if sb1[flag_off + (badge_flag + b) // 8] >> ((badge_flag + b) % 8) & 1)
+    pc = b"".join(sec(i) for i in range(5, 13)) + sec(13, 0x7D0)
+    names = [decode_g3(pc[0x8344 + b * 9:0x8344 + b * 9 + 9]) or f"BOX {b + 1}" for b in range(14)]
+    boxes = []
+    for b in range(14):
+        for sl in range(30):
+            off = 4 + (b * 30 + sl) * 80
+            m = parse_pk3(pc[off:off + 80], "box", box=b, slot=sl, box_name=names[b])
+            if m:
+                boxes.append(m)
+    return Save(gen=3, game=game, version={"E": "Emerald", "RS": "Ruby/Sapphire", "FRLG": "FireRed/LeafGreen"}[game],
+                trainer=trainer, tid=tid, sid=sid, playtime=playtime, badges=badges,
+                party=party, boxes=boxes, box_names=names)
+
+
 def load_save(path: str) -> Save | None:
     with open(path, "rb") as f:
         data = f.read()
-    # DeSmuME .dsv files append a footer after the raw 512KB save
-    if len(data) > 0x80000:
-        data = data[:0x80000]
     if len(data) < 0x80000:
-        return None
+        # GBA saves: 128KB flash (some emulators append an RTC footer)
+        return parse_gen3(data[:0x20000]) if len(data) >= 0x1C000 else None
+    # DeSmuME .dsv files append a footer after the raw 512KB save
+    data = data[:0x80000]
     return parse_gen4(data) or parse_gen5(data)
 
 
@@ -421,6 +551,10 @@ def guess_hack(path: str, save: Save) -> str:
         return "Platinum"
     if save.game == "DP":
         return "Diamond/Pearl"
+    if save.gen == 3:
+        if "flora" in p or (save.game == "E" and "patched" in p):
+            return "Flora Sky"
+        return save.version
     if save.game == "B2W2":
         if "redux" in p:
             return "Blaze Black 2 / Volt White 2 Redux"

@@ -5,7 +5,7 @@
 <title>Drayano Nuzlocke Tracker</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css?v=4">
 </head>
 <body>
 <aside id="sidebar">
@@ -38,6 +38,7 @@
         <div class="rh-game" id="rhGame"></div>
         <input id="rhName" class="rh-name" spellcheck="false">
         <div class="rh-meta" id="rhMeta"></div>
+        <div class="rh-hack"><select id="hackSel" title="Which hack is this run?"></select><span id="docLinks"></span></div>
       </div>
       <div class="rh-stats" id="rhStats"></div>
     </header>
@@ -45,6 +46,11 @@
     <section class="panel">
       <div class="panel-title">Team <span id="liveBadge" class="live" hidden>● LIVE</span></div>
       <div id="team" class="team"></div>
+    </section>
+
+    <section class="panel" id="capsPanel">
+      <div class="panel-title">Level caps <span class="tiny" id="capHint"></span></div>
+      <div id="caps" class="caps"></div>
     </section>
 
     <nav class="tabs" id="tabs">
@@ -63,6 +69,7 @@
           <option value="dead">Dead</option>
         </select>
         <button class="btn small" id="btnAdd">Add route</button>
+        <label class="tiny"><input type="checkbox" id="hideUnvisited"> hide unvisited routes</label>
         <input id="filter" placeholder="Filter…" class="filter">
       </div>
       <table class="enc">
@@ -85,6 +92,7 @@
   <div class="panel modal-body">
     <div class="panel-title">Watched folders</div>
     <p class="muted">Save files (.sav / .dsv) in these folders are imported automatically and watched for changes.</p>
+    <p>Graveyard box #: <input id="graveBox" type="number" min="1" max="24" class="filter" style="width:70px;margin:0"></p>
     <div id="watchList"></div>
     <div class="modal-actions">
       <button class="btn small" id="btnAddWatch">Add folder</button>
@@ -93,6 +101,6 @@
     </div>
   </div>
 </div>
-<script src="app.js"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

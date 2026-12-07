@@ -1,8 +1,18 @@
 # Drayano Nuzlocke Tracker
 
 A desktop app that auto-tracks Nuzlocke runs for Drayano's ROM hacks by reading the
-emulator's save files: **Sacred Gold / Storm Silver** (HGSS), **Renegade Platinum** (Pt),
-and best-effort **Blaze Black / Volt White (2 / Redux)** (Gen 5), plus their vanilla games.
+emulator's save files:
+
+| Hack | Base | Save parsing |
+|---|---|---|
+| Sacred Gold / Storm Silver | HGSS (Gen 4) | tested on real saves |
+| Renegade Platinum | Platinum (Gen 4) | tested on real saves |
+| Blaze Black / Volt White | BW (Gen 5) | implemented, untested |
+| Blaze Black 2 / Volt White 2 (+ Redux) | B2W2 (Gen 5) | implemented, untested |
+| Flora Sky | Emerald (Gen 3) | implemented, untested |
+
+Each hack has a data file in `app/data/games/` with route order, wild encounters,
+level caps and doc links.
 
 No Electron, no Tauri: it's Python + [pywebview](https://pywebview.flowrl.com/), which uses
 Windows' built-in Edge WebView2 for the window.
@@ -35,12 +45,19 @@ Browser mode (no native window): `python app/devserver.py`, then open http://127
   - no longer in the save (released) → dead
 
   You can override any status. Routes where you caught nothing can be added as *Missed* or *Failed*.
+- **Graveyard box:** box 18 counts as the graveyard by default; change it under
+  *Watched folders*. Gen 3 has only 14 boxes, so it uses the last box instead.
+- **Routes:** every route for the hack is listed in game order. Routes you haven't visited
+  show their possible encounters and a link to route info. Mark a route Missed / Failed / Dead
+  from its row.
+- **Level caps:** gym leaders, rivals, the Elite Four and the Champion. The next cap is highlighted
+  from your badge count. Click a gym to set the badge count yourself (Gen 5 saves don't expose
+  badges yet). Team members over the cap show their level in red.
 - **Data** lives in `~/.drayano-nuzlocke/db.json`. Name tables come from PKHeX
   (`app/data`). Sprites come from PokeAPI.
 
 ## Roadmap
 
-1. Per-hack route lists, so un-visited routes show as empty rows (like nuzlocke-redux).
-2. Gym leader / rival level caps per hack.
-3. Verify Gen 5 parsing against real Blaze Black 2 / Volt White 2 saves.
-4. Read the HGSS/Pt "last location" so you can see the current route even before a catch.
+1. Verify Gen 5 and Gen 3 parsing against real saves.
+2. Read Gen 5 badges from the save.
+3. Read the HGSS/Pt "last location" so you can see the current route even before a catch.

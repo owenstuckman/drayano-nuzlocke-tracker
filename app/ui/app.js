@@ -4,7 +4,9 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const SPR = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/";
 
 let api = null;
-let state = { rev: -1, runs: [], current: null, run: null, tab: "encounters", showHidden: false, filter: "" };
+let state = { rev: -1, runs: [], current: null, run: null, tab: "encounters", showHidden: false, filter: "",
+  hideUnvisited: localStorage.getItem("hideUnvisited") === "1" };
+const dexIcon = (id) => SPR + "versions/generation-vii/icons/" + id + ".png";
 
 function spriteUrl(m, game) {
   const dir = { HGSS: "versions/generation-iv/heartgold-soulsilver/", Pt: "versions/generation-iv/platinum/",
@@ -12,7 +14,7 @@ function spriteUrl(m, game) {
     B2W2: "versions/generation-v/black-white/" }[game] || "";
   return SPR + dir + (m.shiny ? "shiny/" : "") + m.species + ".png";
 }
-const iconUrl = (m) => SPR + "versions/generation-viii/icons/" + m.species + ".png";
+const iconUrl = (m) => SPR + "versions/generation-vii/icons/" + m.species + ".png";
 const fallback = (m) => `onerror="this.onerror=null;this.src='${SPR}${m.species}.png'"`;
 const fmtTime = (s) => `${Math.floor(s / 3600)}h ${String(Math.floor(s / 60) % 60).padStart(2, "0")}m`;
 const fmtDate = (d) => {
@@ -62,6 +64,7 @@ function render() {
   if (!run) return;
   renderHeader(run);
   renderTeam(run);
+  renderCaps(run);
   renderTab(run);
 }
 
@@ -73,7 +76,8 @@ function renderSidebar() {
       <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${!r.active ? '<span class="failed-tag">FAILED</span>' : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`}</div>
       <div class="rc-name">${esc(r.custom_name || r.trainer + " · " + fmtDate(r.started))}</div>
       <div class="rc-meta"><span>${fmtTime(r.playtime)}</span><span>${r.badges} badges</span>
-        <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}</div>
+        <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}
+        ${r.next_cap && r.active ? `<span class="cap-mini">cap ${r.next_cap.level}</span>` : ""}</div>
       <div class="rc-icons">${r.team.map((m) => `<img src="${iconUrl(m)}" ${fallback(m)} title="${esc(m.nickname)}">`).join("")}</div>
     </div>`;
   };
@@ -90,13 +94,17 @@ function renderHeader(run) {
   if (document.activeElement !== nameEl) nameEl.value = run.custom_name || `${run.hack} run — ${fmtDate(run.started)}`;
   $("#rhMeta").innerHTML = `<span>Started ${fmtDate(run.started)}</span><span>Last catch ${fmtDate(run.last_date)}</span>
     <span>Saved ${ago(run.last_played)}</span><span>${run.snapshots} snapshot${run.snapshots === 1 ? "" : "s"}</span>`;
+  $("#hackSel").innerHTML = `<option value="">${run.hack_options.length ? "— pick hack for routes & caps —" : "no route data for this game"}</option>`
+    + run.hack_options.map((h) => `<option value="${h.id}" ${h.id === run.hack_id ? "selected" : ""}>${esc(h.name)}</option>`).join("");
+  $("#docLinks").innerHTML = run.docs.map((d) => `<a class="doc" href="${esc(d.url)}" target="_blank">${esc(d.label)} ↗</a>`).join("");
   const pips = Array.from({ length: maxBadges(run.game) }, (_, i) => `<i class="badge-pip ${i < run.badges ? "on" : ""}"></i>`).join("");
   $("#rhStats").innerHTML = `
     <div class="stat"><b>${run.encounters_count}</b><span>Encounters</span></div>
     <div class="stat"><b class="alive-n">${run.alive_count}</b><span>Alive</span></div>
     <div class="stat"><b class="dead-n">${run.dead_count}</b><span>Dead</span></div>
     <div class="stat"><b>${fmtTime(run.playtime)}</b><span>Played</span></div>
-    <div class="stat"><b>${run.badges}</b><span class="badges">${pips}</span></div>`;
+    <div class="stat"><b>${run.badges}</b><span class="badges">${pips}</span></div>
+    ${run.next_cap ? `<div class="stat cap"><b>${run.next_cap.level}</b><span>Cap · ${esc(run.next_cap.name)}</span></div>` : ""}`;
   $("#liveBadge").hidden = !run.active || Date.now() / 1000 - run.last_played > 900;
 }
 
@@ -111,6 +119,17 @@ function monCard(m, game, extra = "") {
     ${pct !== null ? `<div class="hp ${hpCls}" title="${m.hp}/${m.max_hp} HP"><i style="width:${pct}%"></i></div>` : ""}
     <div class="loc">${esc(m.loc)}</div>
   </div>`;
+}
+
+function renderCaps(run) {
+  $("#capsPanel").hidden = !run.level_caps.length;
+  $("#capHint").textContent = run.badges !== run.save_badges ? `(badges set manually — save says ${run.save_badges})` : "click a gym to set badge count";
+  $("#caps").innerHTML = run.level_caps.map((c) => `<div class="cap-chip ${c.state} ${c.kind || ""}" ${c.kind === "gym" ? `data-badge="${c.badge}"` : ""}
+      title="${esc(c.location || "")}${c.unverified ? " (unverified)" : ""}">
+      <span class="cap-lv">${c.level}${c.unverified ? "?" : ""}</span><span class="cap-name">${esc(c.name)}</span>
+      <span class="cap-kind">${c.kind === "gym" ? "Badge " + c.badge : esc(c.kind || "")}</span></div>`).join("");
+  const nx = $("#caps .cap-chip.next");
+  if (nx) $("#caps").scrollLeft = nx.offsetLeft - $("#caps").offsetLeft - 120;
 }
 
 function renderTeam(run) {
@@ -144,12 +163,28 @@ function renderEncounters(run) {
     sel.innerHTML = run.locations.map((l) => `<option>${esc(l)}</option>`).join("");
   }
   const f = state.filter.toLowerCase();
+  $("#hideUnvisited").checked = state.hideUnvisited;
+  const cap = run.next_cap ? run.next_cap.level : null;
   const rows = run.encounters.map((e, i) => {
     const m = e.mon;
-    const hay = (e.loc + " " + (m ? m.nickname + " " + m.species_name : e.status)).toLowerCase();
+    const possible = (e.possible || []).flatMap((p) => p.species.map((s) => s.name)).join(" ");
+    const hay = (e.loc + " " + (e.name || "") + " " + possible + " " + (m ? m.nickname + " " + m.species_name : e.status)).toLowerCase();
     if (f && !hay.includes(f)) return "";
+    if (e.status === "none" && state.hideUnvisited) return "";
+    const link = e.url ? ` <a class="info" href="${esc(e.url)}" target="_blank" title="Route info">ⓘ</a>` : "";
+    const locCell = `<td class="locname">${esc(e.name || e.loc)}${link}</td>`;
+    if (e.status === "none") {
+      const poss = (e.possible || []).map((p) => `<div class="poss"><span class="meth">${esc(p.method)}</span>${p.species.map((sp) =>
+        sp.id ? `<img src="${dexIcon(sp.id)}" title="${esc(sp.name)}">` : `<span class="sp-txt">${esc(sp.name)}</span>`).join("")}
+        ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}</div>`).join("") || '<span class="muted tiny">no encounter data</span>';
+      return `<tr class="st-none"><td class="idx">${i + 1}</td>${locCell}
+        <td colspan="3">${poss}</td>
+        <td><select class="st-select none" data-route="${esc(e.loc)}">
+          <option value="">Not visited</option><option value="missed">Missed</option><option value="failed">Failed / fled</option><option value="dead">Dead</option>
+        </select></td><td></td></tr>`;
+    }
     if (!m) {
-      return `<tr class="st-${e.status}"><td class="idx">${i + 1}</td><td class="locname">${esc(e.loc)}</td>
+      return `<tr class="st-${e.status}"><td class="idx">${i + 1}</td>${locCell}
         <td class="muted">—</td><td></td><td></td>
         <td><span class="chip ${e.status}">${esc(e.status.toUpperCase())}</span></td>
         <td><button class="x" data-rm="${e.manual.id}" title="Remove">✕</button></td></tr>`;
@@ -165,11 +200,11 @@ function renderEncounters(run) {
       title="${esc(x.nickname)} (${esc(x.species_name)}) — click to make this the encounter">`).join("");
     return `<tr class="st-${e.status}">
       <td class="idx">${i + 1}</td>
-      <td class="locname">${esc(e.loc)}${m.is_trade ? ' <span class="where">TRADE</span>' : ""}</td>
+      <td class="locname">${esc(e.name || e.loc)}${link}${m.is_trade ? ' <span class="where">TRADE</span>' : ""}</td>
       <td><div class="pk"><img src="${spriteUrl(m, run.game)}" ${fallback(m)}><div>
         <div class="n">${esc(m.nickname)}${m.shiny ? ' <span style="color:var(--yellow)">★</span>' : ""}${where}</div>
         <div class="s">${esc(m.species_name)}${m.gender === "M" ? " ♂" : m.gender === "F" ? " ♀" : ""}</div></div></div></td>
-      <td>${m.level}</td>
+      <td class="${cap && m.level > cap && e.status === "alive" ? "over-cap" : ""}" title="${cap && m.level > cap ? "Over level cap" : ""}">${m.level}</td>
       <td class="caught">Lv${m.met_level || "egg"}<br>${fmtDate(m.met_date)}</td>
       <td><select class="st-select ${e.status}" data-key="${m.key}">${opts}</select></td>
       <td><div class="extras">${extras}</div></td></tr>`;
@@ -190,10 +225,29 @@ function bind() {
     renderTab(state.run);
   });
   $("#showHidden").addEventListener("change", (ev) => { state.showHidden = ev.target.checked; renderSidebar(); });
+  $("#hideUnvisited").addEventListener("change", (ev) => {
+    state.hideUnvisited = ev.target.checked;
+    localStorage.setItem("hideUnvisited", state.hideUnvisited ? "1" : "0");
+    renderEncounters(state.run);
+  });
+  $("#hackSel").addEventListener("change", async (ev) => { await api.update_run(state.current, { hack_id: ev.target.value }); refresh(true); });
+  $("#caps").addEventListener("click", async (ev) => {
+    const c = ev.target.closest("[data-badge]");
+    if (!c) return;
+    const b = +c.dataset.badge;
+    const nb = state.run.badges === b ? b - 1 : b;
+    await api.update_run(state.current, { badges_override: nb === state.run.save_badges ? null : nb });
+    refresh(true);
+  });
+  $("#graveBox").addEventListener("change", async (ev) => { await api.set_setting("grave_box", +ev.target.value || 18); refresh(true); });
   $("#filter").addEventListener("input", (ev) => { state.filter = ev.target.value; renderEncounters(state.run); });
   $("#encBody").addEventListener("change", async (ev) => {
     const s = ev.target.closest(".st-select");
     if (!s) return;
+    if (s.dataset.route !== undefined) {
+      if (s.value) await api.add_manual(state.current, s.dataset.route, s.value, "");
+      return refresh(true);
+    }
     await api.set_status(state.current, s.dataset.key, s.value);
     refresh(true);
   });
@@ -241,6 +295,7 @@ function bind() {
 }
 
 function renderWatch() {
+  $("#graveBox").value = state.settings?.grave_box || 18;
   $("#watchList").innerHTML = (state.settings?.watch_dirs || []).map((d) =>
     `<div class="watch-row"><span>${esc(d)}</span><button class="x" data-dir="${esc(d)}">✕</button></div>`).join("")
     || '<div class="muted">No folders watched.</div>';

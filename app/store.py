@@ -9,6 +9,7 @@ import threading
 import time
 
 from saveparse import Save, guess_hack, load_save, location_name, all_locations
+import gamedata
 
 APP_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke")
 DB_PATH = os.path.join(APP_DIR, "db.json")
@@ -222,7 +223,7 @@ class Store:
     def update_run(self, run_id, **fields):
         with self.lock:
             run = self.db["runs"][run_id]
-            for k in ("name", "hack", "hidden"):
+            for k in ("name", "hack", "hidden", "hack_id", "badges_override"):
                 if k in fields:
                     run[k] = fields[k]
             self.save()
@@ -258,6 +259,9 @@ class Store:
                 mons[m["key"]] = dict(m)
         cur = {m["key"]: m for m in latest["mons"]}
         seen = run.get("seen", {})
+        grave_box = int(self.db["settings"].get("grave_box", 18)) - 1
+        if gen == 3:
+            grave_box = min(grave_box, len(latest["box_names"]) - 1)
         for k, m in mons.items():
             c = cur.get(k)
             if c:
@@ -265,7 +269,8 @@ class Store:
                 if c["where"] == "party":
                     auto = "dead" if c["hp"] == 0 else "team"
                 else:
-                    auto = "dead" if GRAVE_RE.search(c.get("box_name") or "") else "boxed"
+                    in_grave = c.get("box") == grave_box or GRAVE_RE.search(c.get("box_name") or "")
+                    auto = "dead" if in_grave else "boxed"
             else:
                 auto = "gone"
                 m["where"] = "gone"
@@ -293,6 +298,48 @@ class Store:
             encounters.append({"loc": man["loc"], "mon": None, "extras": [], "order": man["playtime"],
                                "manual": man, "status": man["status"]})
         encounters.sort(key=lambda e: e["order"])
+        # ---- per-hack data: route order, possible encounters, level caps
+        hack_id = run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"])
+        gd = gamedata.get(hack_id)
+        badges = run.get("badges_override")
+        badges = latest["badges"] if badges is None else badges
+        rows = encounters
+        if gd and not light:
+            by_loc = {}
+            for e in encounters:
+                by_loc.setdefault(e["loc"], []).append(e)
+            rows, used = [], set()
+            for r in gd.get("routes", []):
+                key = gamedata.route_loc_key(r)
+                info = {"name": r.get("name") or key, "url": r.get("url", ""),
+                        "possible": gamedata.encounters_with_ids(r)}
+                if key in by_loc and key not in used:
+                    used.add(key)
+                    for e in by_loc[key]:
+                        rows.append({**e, **info})
+                elif key not in used:
+                    rows.append({"loc": key, "mon": None, "extras": [], "manual": None,
+                                 "status": "none", "order": None, **info})
+            rows += [e for e in encounters if e["loc"] not in used]
+        caps, next_cap = [], None
+        if gd:
+            for c in gd.get("level_caps", []):
+                c = dict(c)
+                if c.get("kind") == "gym" and c.get("badge") is not None:
+                    c["state"] = "beaten" if c["badge"] <= badges else "todo"
+                else:
+                    c["state"] = "todo"
+                caps.append(c)
+            # bosses before the last beaten gym count as beaten
+            last = max((i for i, c in enumerate(caps) if c["state"] == "beaten"), default=-1)
+            for i, c in enumerate(caps):
+                if i < last:
+                    c["state"] = "beaten"
+            # the cap that matters is the next gym (or E4/Champion once gyms are done)
+            nxt = next((c for c in caps if c["state"] == "todo" and c.get("kind") == "gym"), None)                 or next((c for c in caps if c["state"] == "todo" and c.get("kind") in ("e4", "champion")), None)
+            if nxt:
+                nxt["state"] = "next"
+                next_cap = {"name": nxt["name"], "level": nxt["level"], "kind": nxt.get("kind")}
         alive = [e for e in encounters if e["status"] == "alive"]
         dead = [e for e in encounters if e["status"] == "dead"]
         dates = sorted(m["met_date"] for m in mons.values() if m["met_date"])
@@ -308,7 +355,8 @@ class Store:
             "id": run_id, "active": bool(live_files), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
             "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
             "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
-            "badges": latest["badges"], "playtime": latest["playtime"],
+            "badges": badges, "save_badges": latest["badges"], "playtime": latest["playtime"],
+            "hack_id": hack_id or "", "next_cap": next_cap,
             "started": played[0] if played else "", "last_date": dates[-1] if dates else "",
             "last_played": max(s["mtime"] for s in rs),
             "encounters_count": len(encounters), "alive_count": len(alive), "dead_count": len(dead),
@@ -319,7 +367,10 @@ class Store:
             view.pop("files")
             return view
         view.update({
-            "encounters": encounters,
+            "encounters": rows,
+            "level_caps": caps,
+            "docs": gd.get("docs", []) if gd else [],
+            "hack_options": gamedata.hacks_for(run["game"]),
             "box": [e["mon"] for e in alive if e["mon"] and e["mon"]["where"] != "party"],
             "grave": [e for e in dead],
             "locations": all_locations(gen),
@@ -332,10 +383,10 @@ def is_live_save(path: str) -> bool:
     """A save is the 'live' one if it sits next to a ROM (.nds) - that's what the emulator writes."""
     folder, name = os.path.split(path)
     stem = os.path.splitext(name)[0]
-    if os.path.exists(os.path.join(folder, stem + ".nds")):
+    if any(os.path.exists(os.path.join(folder, stem + ext)) for ext in (".nds", ".gba")):
         return True
     try:
-        return any(f.lower().endswith(".nds") for f in os.listdir(folder))
+        return any(f.lower().endswith((".nds", ".gba")) for f in os.listdir(folder))
     except OSError:
         return False
 

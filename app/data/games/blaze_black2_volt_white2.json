@@ -1,0 +1,3729 @@
+{
+  "id": "blaze_black2_volt_white2",
+  "name": "Blaze Black 2 / Volt White 2",
+  "base": "B2W2",
+  "version_note": "Original (pre-Redux) hack. Level caps use Challenge Mode: gym leaders and Elite Four from their Challenge Mode rosters; rival/Colress/Plasma levels are the Normal roster plus the bonus the Trainer Rosters doc states for Challenge Mode (+1 to +4). Normal Mode gym caps: Cheren 13, Roxie 20, Burgh 27, Elesa 35, Clay 42, Skyla 49, Drayden 56, Marlon 62, Elite Four 74, Iris 75. Encounters come from Drayano's Wild List document (seasons merged, Hidden Grottos from its grotto appendix); its 'Special Gift' on Route 6 and the special events on Route 11 and Route 22 lost their species in the mirrored copy, so they are omitted. Areas after Victory Road are the doc's post-game section. Relic Castle 'Sand' floors are listed as Cave.",
+  "docs": [
+    {
+      "label": "Wild List (Drayano doc, mirrored)",
+      "url": "https://seatgem.com/2020/01/pokemon-blaze-black-2-and-volt-white-2-wild-list.html"
+    },
+    {
+      "label": "Trainer Rosters (Drayano doc, mirrored)",
+      "url": "https://seatgem.com/2020/01/pokemon-blaze-black-2-and-volt-white-2-trainer-rosters.html"
+    },
+    {
+      "label": "PokéCommunity thread",
+      "url": "https://www.pokecommunity.com/threads/pok%C3%A9mon-blaze-black-2-pok%C3%A9mon-volt-white-2.290429/"
+    }
+  ],
+  "level_caps": [
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 11,
+      "location": "Floccesy Ranch"
+    },
+    {
+      "name": "Cheren",
+      "kind": "gym",
+      "badge": 1,
+      "level": 14,
+      "location": "Aspertia City"
+    },
+    {
+      "name": "Roxie",
+      "kind": "gym",
+      "badge": 2,
+      "level": 21,
+      "location": "Virbank City"
+    },
+    {
+      "name": "Burgh",
+      "kind": "gym",
+      "badge": 3,
+      "level": 29,
+      "location": "Castelia City"
+    },
+    {
+      "name": "Colress",
+      "kind": "boss",
+      "level": 29,
+      "location": "Route 4"
+    },
+    {
+      "name": "Elesa",
+      "kind": "gym",
+      "badge": 4,
+      "level": 38,
+      "location": "Nimbasa City"
+    },
+    {
+      "name": "Rood",
+      "kind": "boss",
+      "level": 35,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "Clay",
+      "kind": "gym",
+      "badge": 5,
+      "level": 45,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "Skyla",
+      "kind": "gym",
+      "badge": 6,
+      "level": 53,
+      "location": "Mistralton City"
+    },
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 54,
+      "location": "Undella Town"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 57,
+      "location": "Lacunosa Town"
+    },
+    {
+      "name": "Drayden",
+      "kind": "gym",
+      "badge": 7,
+      "level": 60,
+      "location": "Opelucid City"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 62,
+      "location": "Opelucid City"
+    },
+    {
+      "name": "Marlon",
+      "kind": "gym",
+      "badge": 8,
+      "level": 66,
+      "location": "Humilau City"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 66,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 68,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Colress",
+      "kind": "boss",
+      "level": 69,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Ghetsis",
+      "kind": "boss",
+      "level": 70,
+      "location": "Giant Chasm"
+    },
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 77,
+      "location": "Victory Road"
+    },
+    {
+      "name": "Shauntal",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Grimsley",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Caitlin",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Marshal",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Iris",
+      "kind": "champion",
+      "level": 79,
+      "location": "Pokémon League"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Aspertia City",
+      "loc": "Aspertia City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Aspertia_City",
+      "encounters": [
+        {
+          "method": "Starter",
+          "species": [
+            "Snivy",
+            "Tepig",
+            "Oshawott"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Magikarp",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Poliwhirl",
+            "Politoed",
+            "Magikarp",
+            "Feebas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 19",
+      "loc": "Route 19",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_19",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Patrat",
+            "Purrloin",
+            "Bidoof",
+            "Pidgey",
+            "Sentret",
+            "Wurmple",
+            "Kricketot",
+            "Starly",
+            "Caterpie",
+            "Weedle"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Surskit"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Surskit",
+            "Azumarill",
+            "Poliwag",
+            "Basculin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 20",
+      "loc": "Route 20",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_20",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Patrat",
+            "Sewaddle",
+            "Pidove",
+            "Lotad",
+            "Seedot",
+            "Sunkern",
+            "Ralts",
+            "Shroomish",
+            "Mankey",
+            "Meowth",
+            "Bagon",
+            "Cherubi",
+            "Swinub",
+            "Smoochum"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Sewaddle",
+            "Venipede",
+            "Pidove",
+            "Lotad",
+            "Seedot",
+            "Sunkern",
+            "Bonsly",
+            "Mime Jr.",
+            "Shroomish",
+            "Venonat",
+            "Bagon",
+            "Cherubi",
+            "Swinub",
+            "Smoochum"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Azurill",
+            "Surskit",
+            "Dratini",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Surskit",
+            "Marill",
+            "Dratini",
+            "Dragonair",
+            "Poliwag",
+            "Basculin",
+            "Seel",
+            "Dewgong"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Floccesy Ranch",
+      "loc": "Floccesy Ranch",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Floccesy_Ranch",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Lillipup",
+            "Azurill",
+            "Tyrogue",
+            "Mareep",
+            "Psyduck",
+            "Taillow",
+            "Riolu",
+            "Hoothoot",
+            "Poochyena",
+            "Houndour"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Happiny",
+            "Togepi"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Wooper",
+            "Basculin",
+            "Quagsire",
+            "Goldeen",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Azumarill",
+            "Herdier",
+            "Quagsire",
+            "Magikarp",
+            "Zebstrika",
+            "Watchog",
+            "Dunsparce",
+            "Swellow",
+            "Illumise",
+            "Volbeat",
+            "Miltank",
+            "Tauros"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virbank City",
+      "loc": "Virbank City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Virbank_City",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Krabby",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Krabby",
+            "Finneon",
+            "Horsea"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virbank Complex",
+      "loc": "Virbank Complex",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Virbank_Complex",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Zigzagoon",
+            "Electrike",
+            "Ekans",
+            "Spearow",
+            "Nidoran♂",
+            "Nidoran♀",
+            "Shellos",
+            "Makuhita",
+            "Machop",
+            "Buizel",
+            "Magnemite",
+            "Growlithe",
+            "Voltorb",
+            "Elekid",
+            "Magby",
+            "Koffing",
+            "Shinx",
+            "Wooper",
+            "Croagunk"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Magnemite",
+            "Growlithe",
+            "Voltorb",
+            "Elekid",
+            "Magby",
+            "Koffing",
+            "Shinx",
+            "Pichu",
+            "Slugma",
+            "Croagunk"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Porygon",
+            "Castform",
+            "Beldum"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Corphish",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Corphish",
+            "Finneon",
+            "Qwilfish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castelia City",
+      "loc": "Castelia City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Castelia_City",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Ledyba",
+            "Munna",
+            "Buneary",
+            "Burmy",
+            "Skitty",
+            "Eevee",
+            "Snubbull",
+            "Abra"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Budew",
+            "Oddish",
+            "Bellsprout",
+            "Vulpix",
+            "Butterfree",
+            "Beedrill",
+            "Jigglypuff",
+            "Eevee"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Delcatty",
+            "Lopunny",
+            "Whimsicott",
+            "Lilligant"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castelia Sewers",
+      "loc": "Castelia Sewers",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Castelia_Sewers",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Rattata",
+            "Zubat",
+            "Grimer",
+            "Koffing",
+            "Gulpin",
+            "Trubbish",
+            "Spinarak",
+            "Gastly",
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Grimer",
+            "Stunfisk",
+            "Palpitoad"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Grimer",
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Palpitoad",
+            "Seismitoad",
+            "Muk",
+            "Grimer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relic Passage",
+      "loc": "Relic Passage",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Relic_Passage",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Roggenrola",
+            "Woobat",
+            "Timburr",
+            "Whismur",
+            "Geodude",
+            "Rhyhorn",
+            "Paras",
+            "Clefairy",
+            "Gible",
+            "Larvitar",
+            "Boldore",
+            "Gurdurr",
+            "Loudred",
+            "Graveler",
+            "Meditite",
+            "Parasect",
+            "Machoke",
+            "Mawile",
+            "Sableye",
+            "Gabite",
+            "Pupitar",
+            "Swoobat"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Drilbur",
+            "Onix",
+            "Nincada",
+            "Diglett",
+            "Dugtrio",
+            "Excadrill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellos",
+            "Basculin",
+            "Gastrodon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 4",
+      "loc": "Route 4",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_4",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Mandibuzz",
+            "Braviary"
+          ],
+          "note": "Blaze Black 2 only: Mandibuzz; Volt White 2 only: Braviary"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Sandile",
+            "Darumaka",
+            "Hippopotas",
+            "Scraggy",
+            "Minccino",
+            "Sandshrew",
+            "Dwebble",
+            "Cacnea",
+            "Elgyem",
+            "Trapinch"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Clamperl",
+            "Luvdisc",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Clamperl",
+            "Luvdisc",
+            "Qwilfish",
+            "Relicanth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desert Resort",
+      "loc": "Desert Resort",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Desert_Resort",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sandile",
+            "Darumaka",
+            "Vullaby",
+            "Scraggy",
+            "Rufflet",
+            "Sandshrew",
+            "Cacnea",
+            "Trapinch",
+            "Elgyem"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Sandile",
+            "Darumaka",
+            "Sigilyph",
+            "Maractus",
+            "Hippopotas",
+            "Dwebble",
+            "Drifloon",
+            "Skarmory",
+            "Trapinch",
+            "Skorupi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relic Castle",
+      "loc": "Relic Castle",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Relic_Castle",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Sandile",
+            "Yamask",
+            "Baltoy",
+            "Numel",
+            "Bronzor",
+            "Golett",
+            "Chingling",
+            "Cubone",
+            "Duskull",
+            "Shuppet",
+            "Onix",
+            "Litwick",
+            "Larvesta",
+            "Krokorok",
+            "Unown",
+            "Lileep",
+            "Anorith",
+            "Cofagrigus",
+            "Cranidos",
+            "Shieldon",
+            "Aerodactyl",
+            "Darmanitan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 5",
+      "loc": "Route 5",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_5",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Ponyta",
+            "Doduo",
+            "Blitzle",
+            "Natu",
+            "Plusle",
+            "Minun",
+            "Foongus",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Ponyta",
+            "Stantler",
+            "Blitzle",
+            "Farfetch’d",
+            "Miltank",
+            "Tauros",
+            "Pachirisu",
+            "Smeargle"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Wartortle",
+            "Croconaw",
+            "Nidorina",
+            "Nidorino",
+            "Gothorita",
+            "Duosion",
+            "Munchlax",
+            "Liepard",
+            "Minccino",
+            "Sigilyph"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 16",
+      "loc": "Route 16",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_16",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Stunky",
+            "Glameow",
+            "Pineco",
+            "Minccino",
+            "Pawniard",
+            "Drowzee",
+            "Tympole"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Nidorino",
+            "Nidorina",
+            "Liepard",
+            "Lickitung",
+            "Chatot",
+            "Palpitoad",
+            "Illumise",
+            "Volbeat"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Lickilicky",
+            "Cinccino",
+            "Seismitoad"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lostlorn Forest",
+      "loc": "Lostlorn Forest",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Lostlorn_Forest",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Combee",
+            "Exeggcute",
+            "Murkrow",
+            "Misdreavus",
+            "Slakoth",
+            "Roselia",
+            "Heracross",
+            "Pinsir",
+            "Scyther",
+            "Carnivine"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Combee",
+            "Exeggcute",
+            "Murkrow",
+            "Misdreavus",
+            "Vigoroth",
+            "Carnivine",
+            "Heracross",
+            "Pinsir",
+            "Scyther",
+            "Breloom"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Pansage",
+            "Pansear",
+            "Panpour",
+            "Vespiquen",
+            "Honchkrow",
+            "Mismagius",
+            "Roserade"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Ivysaur",
+            "Grovyle",
+            "Pansage",
+            "Pansear",
+            "Panpour",
+            "Burmy",
+            "Pinsir",
+            "Heracross",
+            "Leavanny",
+            "Exeggcute"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Driftveil Drawbridge",
+      "loc": "Driftveil Drawbridge",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Driftveil_Drawbridge",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Ducklett",
+            "Hoppip",
+            "Swablu",
+            "Wingull"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Driftveil City",
+      "loc": "Driftveil City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Driftveil_City",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Zorua"
+          ],
+          "note": "N's Zorua from Rood (as in vanilla B2W2; not listed in the hack's wild document)"
+        }
+      ],
+      "unverified": true
+    },
+    {
+      "name": "Route 6",
+      "loc": "Route 6",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_6",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Deerling",
+            "Foongus",
+            "Tranquill",
+            "Shelmet",
+            "Karrablast",
+            "Pidgeotto",
+            "Bonsly",
+            "Mime Jr.",
+            "Marill",
+            "Yanma",
+            "Vanillite",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Deerling",
+            "Foongus",
+            "Tranquill",
+            "Shelmet",
+            "Karrablast",
+            "Pidgeotto",
+            "Sudowoodo",
+            "Mr. Mime",
+            "Marill",
+            "Yanma",
+            "Vanillite",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Emolga",
+            "Castform",
+            "Yanmega",
+            "Azumarill",
+            "Unfezant"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Magikarp",
+            "Tentacool",
+            "Chinchou",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Azumarill",
+            "Tentacool",
+            "Chinchou",
+            "Shellder",
+            "Lanturn",
+            "Dewgong",
+            "Cloyster"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Bayleef",
+            "Grotle",
+            "Tympole",
+            "Mime Jr.",
+            "Bonsly",
+            "Mankey",
+            "Shroomish",
+            "Hoothoot",
+            "Natu",
+            "Goldeen",
+            "Quilava",
+            "Combusken",
+            "Gurdurr",
+            "Woobat",
+            "Nosepass",
+            "Tyrogue",
+            "Rhyhorn",
+            "Onix",
+            "Loudred",
+            "Gible"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mistralton Cave",
+      "loc": "Mistralton Cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Mistralton_Cave",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Aron",
+            "Axew",
+            "Teddiursa",
+            "Wynaut",
+            "Bagon",
+            "Deino",
+            "Larvitar",
+            "Kangaskhan"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guidance Chamber",
+      "loc": "Guidance Chamber",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Guidance_Chamber",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Lairon",
+            "Axew",
+            "Ursaring",
+            "Kangaskhan",
+            "Bagon",
+            "Larvitar",
+            "Beldum"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chargestone Cave",
+      "loc": "Chargestone Cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Chargestone_Cave",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Joltik",
+            "Klink",
+            "Ferroseed",
+            "Boldore",
+            "Magnemite",
+            "Voltorb",
+            "Golbat",
+            "Nosepass",
+            "Tynamo",
+            "Magneton",
+            "Electrode",
+            "Heatmor",
+            "Durant",
+            "Galvantula",
+            "Rotom",
+            "Eelektrik"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Drilbur",
+            "Diglett",
+            "Excadrill",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 7",
+      "loc": "Route 7",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_7",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tranquill",
+            "Zebstrika",
+            "Deerling",
+            "Watchog",
+            "Phanpy",
+            "Aipom",
+            "Furret",
+            "Kecleon",
+            "Zangoose",
+            "Seviper",
+            "Spinda",
+            "Cubchoo",
+            "Snorunt",
+            "Sneasel"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Zebstrika",
+            "Sawsbuck",
+            "Watchog",
+            "Donphan",
+            "Aipom",
+            "Furret",
+            "Kecleon",
+            "Zangoose",
+            "Seviper",
+            "Spinda",
+            "Beartic",
+            "Snorunt",
+            "Sneasel"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Unfezant",
+            "Ambipom",
+            "Weavile"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Charmeleon",
+            "Monferno",
+            "Zangoose",
+            "Seviper",
+            "Watchog",
+            "Cubchoo",
+            "Piloswine",
+            "Bagon",
+            "Snorunt",
+            "Klang"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestial Tower",
+      "loc": "Celestial Tower",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Celestial_Tower",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Litwick",
+            "Haunter",
+            "Cubone",
+            "Elgyem",
+            "Murkrow",
+            "Misdreavus",
+            "Bronzor",
+            "Chingling",
+            "Duskull",
+            "Shuppet",
+            "Marowak",
+            "Chimecho",
+            "Dusclops",
+            "Banette",
+            "Drifblim",
+            "Bronzong",
+            "Lampent",
+            "Beheeyem"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reversal Mountain",
+      "loc": "Reversal Mountain",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Reversal_Mountain",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Skorupi",
+            "Trapinch",
+            "Drifblim",
+            "Spoink",
+            "Numel",
+            "Rhyhorn",
+            "Torkoal",
+            "Gligar",
+            "Cacturne",
+            "Skarmory"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Grumpig",
+            "Camerupt",
+            "Drifblim",
+            "Vibrava",
+            "Rhydon",
+            "Gligar",
+            "Cacturne",
+            "Skarmory",
+            "Torkoal",
+            "Drapion"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Gliscor"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Mienfoo",
+            "Wooper",
+            "Spoink",
+            "Numel",
+            "Boldore",
+            "Quagsire",
+            "Druddigon",
+            "Magcargo",
+            "Throh",
+            "Sawk",
+            "Grumpig",
+            "Camerupt",
+            "Golduck",
+            "Slugma",
+            "Torkoal"
+          ],
+          "note": "Blaze Black 2 only: Wooper, Golduck; Volt White 2 only: Slugma, Torkoal"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strange House",
+      "loc": "Strange House",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Strange_House",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Litwick",
+            "Shuppet",
+            "Gothorita",
+            "Duosion",
+            "Duskull",
+            "Drowzee",
+            "Kirlia",
+            "Bronzong",
+            "Spiritomb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Town",
+      "loc": "Undella Town",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Undella_Town",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Shellder",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Staryu",
+            "Basculin",
+            "Jellicent",
+            "Shellder",
+            "Luvdisc",
+            "Cloyster",
+            "Octillery"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Bay",
+      "loc": "Undella Bay",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Undella_Bay",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Jellicent"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Mantyke",
+            "Wailmer",
+            "Spheal"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Chinchou",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Mantyke",
+            "Wailmer",
+            "Wailord",
+            "Mantine",
+            "Spheal",
+            "Sealeo",
+            "Horsea",
+            "Octillery",
+            "Lanturn",
+            "Seadra"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 14",
+      "loc": "Route 14",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_14",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Golduck",
+            "Swablu",
+            "Absol",
+            "Drifblim",
+            "Mienfoo",
+            "Tropius",
+            "Jigglypuff",
+            "Altaria",
+            "Yanma",
+            "Chansey"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Golduck",
+            "Altaria",
+            "Absol",
+            "Drifblim",
+            "Mienfoo",
+            "Tropius",
+            "Jigglypuff",
+            "Chansey"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Wigglytuff",
+            "Togetic"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Buizel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Magikarp",
+            "Dratini",
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel",
+            "Dratini",
+            "Gyarados",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Abundant Shrine",
+      "loc": "Abundant Shrine",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Abundant_Shrine",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Noctowl",
+            "Vulpix",
+            "Marill",
+            "Swablu",
+            "Murkrow",
+            "Misdreavus",
+            "Bronzor",
+            "Altaria"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Noctowl",
+            "Vulpix",
+            "Marill",
+            "Altaria",
+            "Bronzong",
+            "Murkrow",
+            "Mismagius"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Honchkrow",
+            "Mismagius",
+            "Ninetales",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Corphish",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Slowpoke",
+            "Slowbro",
+            "Slowking",
+            "Corphish",
+            "Basculin",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Amoonguss",
+            "Vulpix",
+            "Roselia",
+            "Kadabra",
+            "Bronzor",
+            "Elgyem",
+            "Luxio",
+            "Bibarel",
+            "Eevee",
+            "Dratini",
+            "Poliwhirl",
+            "Crawdaunt",
+            "Kingler",
+            "Slowpoke",
+            "Sharpedo",
+            "Swablu",
+            "Alomomola",
+            "Qwilfish",
+            "Golduck"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seaside Cave",
+      "loc": "Seaside Cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Seaside_Cave",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Crustle"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Woobat",
+            "Golduck",
+            "Gurdurr",
+            "Machoke",
+            "Boldore",
+            "Seel",
+            "Tynamo",
+            "Shuckle",
+            "Dwebble",
+            "Spheal",
+            "Dewgong",
+            "Eelektrik",
+            "Crustle",
+            "Sealeo"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seel",
+            "Jellicent",
+            "Dewgong",
+            "Shellder",
+            "Luvdisc",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 13",
+      "loc": "Route 13",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_13",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Hoppip",
+            "Manectric",
+            "Linoone"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Skiploom",
+            "Manectric",
+            "Linoone"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Jumpluff",
+            "Crobat",
+            "Tangrowth"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Frillish",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Staryu",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Jellicent",
+            "Corsola",
+            "Staryu",
+            "Kingler",
+            "Luvdisc",
+            "Starmie",
+            "Cobalion"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Marshtomp",
+            "Prinplup",
+            "Tangela",
+            "Skorupi",
+            "Drifloon",
+            "Shuppet",
+            "Hariyama",
+            "Mawile",
+            "Sableye",
+            "Murkrow",
+            "Swellow",
+            "Farfetch’d",
+            "Dewgong",
+            "Sealeo",
+            "Staryu",
+            "Drifblim"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 12",
+      "loc": "Route 12",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_12",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Ponyta",
+            "Combee",
+            "Beautifly",
+            "Dustox",
+            "Girafarig",
+            "Cherubi",
+            "Heracross",
+            "Pinsir",
+            "Doduo",
+            "Staravia"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Rapidash",
+            "Combee",
+            "Beautifly",
+            "Dustox",
+            "Girafarig",
+            "Cherrim",
+            "Heracross",
+            "Pinsir",
+            "Dodrio",
+            "Staravia"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Dunsparce",
+            "Staraptor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Village Bridge",
+      "loc": "Village Bridge",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Village_Bridge",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Exeggcute",
+            "Bibarel",
+            "Marill",
+            "Rufflet",
+            "Vullaby",
+            "Zangoose",
+            "Seviper",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Exeggcute",
+            "Bibarel",
+            "Marill",
+            "Braviary",
+            "Mandibuzz",
+            "Zangoose",
+            "Seviper",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Dunsparce",
+            "Exeggutor",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Carvanha",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Azumarill",
+            "Lapras",
+            "Carvanha",
+            "Sharpedo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 11",
+      "loc": "Route 11",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_11",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Shelmet",
+            "Karrablast",
+            "Golduck",
+            "Gligar",
+            "Zangoose",
+            "Seviper",
+            "Marill",
+            "Amoonguss",
+            "Fearow"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Shelmet",
+            "Karrablast",
+            "Golduck",
+            "Gligar",
+            "Zangoose",
+            "Seviper",
+            "Marill",
+            "Amoonguss",
+            "Fearow"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Azumarill",
+            "Gliscor"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel",
+            "Finneon",
+            "Lumineon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 9",
+      "loc": "Route 9",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_9",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Poochyena",
+            "Houndour",
+            "Pawniard",
+            "Gothorita",
+            "Duosion",
+            "Kirlia",
+            "Garbodor",
+            "Muk",
+            "Swalot",
+            "Bouffalant"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mightyena",
+            "Houndoom",
+            "Bisharp",
+            "Gothorita",
+            "Duosion",
+            "Kirlia",
+            "Garbodor",
+            "Muk",
+            "Swalot",
+            "Bouffalant"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Gothitelle",
+            "Reuniclus",
+            "Gardevoir",
+            "Gallade"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Liepard",
+            "Scraggy",
+            "Golett",
+            "Camerupt",
+            "Toxicroak",
+            "Druddigon",
+            "Magneton",
+            "Gligar",
+            "Muk",
+            "Garbodor",
+            "Swalot",
+            "Krookodile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 21",
+      "loc": "Route 21",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_21",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Clamperl",
+            "Luvdisc",
+            "Huntail",
+            "Gorebyss"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Humilau City",
+      "loc": "Humilau City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Humilau_City",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Staryu",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellder",
+            "Luvdisc",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 22",
+      "loc": "Route 22",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_22",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Mienfoo",
+            "Amoonguss",
+            "Weepinbell",
+            "Gloom",
+            "Venomoth",
+            "Piloswine",
+            "Ledian",
+            "Ariados",
+            "Parasect",
+            "Delibird"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mienshao",
+            "Amoonguss",
+            "Weepinbell",
+            "Gloom",
+            "Venomoth",
+            "Piloswine",
+            "Ledian",
+            "Ariados",
+            "Parasect",
+            "Delibird"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Vileplume",
+            "Victreebel",
+            "Bellossom",
+            "Mamoswine"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Slowpoke",
+            "Basculin",
+            "Slowbro",
+            "Slowking",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Amoonguss",
+            "Mienfoo",
+            "Pelipper",
+            "Shuckle",
+            "Spinda",
+            "Litwick",
+            "Shelmet",
+            "Karrablast",
+            "Weepinbell",
+            "Gloom",
+            "Emolga",
+            "Corsola"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Giant Chasm",
+      "loc": "Giant Chasm",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Giant_Chasm",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Kyurem"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Vanillish",
+            "Piloswine",
+            "Clefairy",
+            "Ditto",
+            "Metang",
+            "Snorunt",
+            "Delibird",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Vanillish",
+            "Piloswine",
+            "Clefairy",
+            "Ditto",
+            "Metang",
+            "Abomasnow",
+            "Delibird",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Vanilluxe",
+            "Mamoswine",
+            "Clefable",
+            "Crobat",
+            "Metagross"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Piloswine",
+            "Golbat",
+            "Sneasel",
+            "Boldore",
+            "Jynx",
+            "Vanillish",
+            "Cryogonal",
+            "Delibird",
+            "Solrock",
+            "Lunatone"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Steelix"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Shellder",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seel",
+            "Gastrodon",
+            "Dewgong",
+            "Poliwhirl",
+            "Cloyster",
+            "Poliwrath"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Clefairy",
+            "Metang",
+            "Ditto",
+            "Piloswine",
+            "Porygon",
+            "Jynx",
+            "Sneasel",
+            "Vanillish",
+            "Drilbur",
+            "Lopunny",
+            "Boldore",
+            "Audino"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 23",
+      "loc": "Route 23",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_23",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Bouffalant",
+            "Mienfoo",
+            "Sawk",
+            "Throh",
+            "Vullaby",
+            "Rufflet",
+            "Tropius",
+            "Gligar",
+            "Amoonguss"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Bouffalant",
+            "Mienshao",
+            "Sawk",
+            "Throh",
+            "Mandibuzz",
+            "Braviary",
+            "Tropius",
+            "Gligar",
+            "Amoonguss"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Gliscor"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Shellos",
+            "Gastrodon",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Basculin",
+            "Kingler"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellos",
+            "Quagsire",
+            "Gastrodon",
+            "Krabby",
+            "Basculin",
+            "Kingler"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Zangoose",
+            "Seviper",
+            "Throh",
+            "Sawk",
+            "Floatzel",
+            "Tropius",
+            "Gliscor",
+            "Absol",
+            "Purugly",
+            "Skuntank"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "loc": "Victory Road",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Victory_Road",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tranquill",
+            "Altaria",
+            "Persian",
+            "Scrafty",
+            "Gligar",
+            "Skarmory",
+            "Fearow",
+            "Mandibuzz",
+            "Braviary",
+            "Cottonee",
+            "Petilil",
+            "Nuzleaf",
+            "Lombre",
+            "Carnivine",
+            "Roselia",
+            "Exeggcute",
+            "Vigoroth",
+            "Venomoth",
+            "Forretress",
+            "Gurdurr",
+            "Machoke",
+            "Throh",
+            "Sawk",
+            "Nidorino",
+            "Nidorina",
+            "Medicham",
+            "Primeape",
+            "Heatmor",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Altaria",
+            "Persian",
+            "Scrafty",
+            "Gligar",
+            "Skarmory",
+            "Fearow",
+            "Mandibuzz",
+            "Braviary",
+            "Cottonee",
+            "Petilil",
+            "Nuzleaf",
+            "Lombre",
+            "Carnivine",
+            "Roselia",
+            "Exeggcute",
+            "Vigoroth",
+            "Venomoth",
+            "Forretress",
+            "Gurdurr",
+            "Machoke",
+            "Throh",
+            "Sawk",
+            "Nidorino",
+            "Nidorina",
+            "Medicham",
+            "Primeape",
+            "Heatmor",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Gliscor",
+            "Unfezant",
+            "Panpour",
+            "Pansear",
+            "Pansage",
+            "Roserade",
+            "Slaking",
+            "Ludicolo",
+            "Shiftry",
+            "Nidoqueen",
+            "Nidoking",
+            "Lucario"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Banette",
+            "Golurk",
+            "Dusclops",
+            "Hypno",
+            "Lampent",
+            "Gothorita",
+            "Duosion",
+            "Cofagrigus",
+            "Haunter",
+            "Boldore",
+            "Lairon",
+            "Magneton",
+            "Kadabra",
+            "Rhydon",
+            "Durant",
+            "Donphan",
+            "Ursaring",
+            "Graveler",
+            "Parasect",
+            "Wobbuffet",
+            "Mawile",
+            "Sableye",
+            "Golbat",
+            "Electrode",
+            "Ditto",
+            "Druddigon",
+            "Zweilous",
+            "Fraxure",
+            "Gabite",
+            "Shelgon",
+            "Magmar",
+            "Electabuzz",
+            "Kangaskhan",
+            "Arbok",
+            "Woobat",
+            "Gurdurr",
+            "Pupitar",
+            "Hariyama",
+            "Loudred",
+            "Bisharp",
+            "Heatmor"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Steelix",
+            "Excadrill",
+            "Dugtrio"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Basculin",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Azumarill",
+            "Poliwhirl",
+            "Poliwrath",
+            "Buizel",
+            "Floatzel",
+            "Politoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 8",
+      "loc": "Route 8",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_8",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Stunfisk",
+            "Karrablast",
+            "Shelmet",
+            "Toxicroak",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moor of Icirrus",
+      "loc": "Moor of Icirrus",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Moor_of_Icirrus",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Stunfisk",
+            "Karrablast",
+            "Shelmet",
+            "Toxicroak",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Icirrus City",
+      "loc": "Icirrus City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Icirrus_City",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dragonspiral Tower",
+      "loc": "Dragonspiral Tower",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Dragonspiral_Tower",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Reshiram",
+            "Zekrom"
+          ],
+          "note": "Volt White 2 only: Reshiram; Blaze Black 2 only: Zekrom"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Tranquill",
+            "Mienshao",
+            "Sawsbuck",
+            "Druddigon",
+            "Kadabra",
+            "Altaria",
+            "Vanillish",
+            "Beartic"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Mienshao",
+            "Sawsbuck",
+            "Druddigon",
+            "Kadabra",
+            "Altaria",
+            "Vanillish",
+            "Beartic"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Alakazam",
+            "Unfezant",
+            "Vanilluxe"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Golett",
+            "Golurk",
+            "Druddigon",
+            "Mienshao",
+            "Bronzong"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Dratini",
+            "Basculin",
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Lapras",
+            "Dragonair",
+            "Dragonite"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Twist Mountain",
+      "loc": "Twist Mountain",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Twist_Mountain",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Woobat",
+            "Donphan",
+            "Ursaring",
+            "Heatmor",
+            "Durant",
+            "Graveler",
+            "Golbat",
+            "Azumarill",
+            "Onix",
+            "Cryogonal",
+            "Beartic",
+            "Glalie",
+            "Vanillish"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Steelix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clay Tunnel",
+      "loc": "Clay Tunnel",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Clay_Tunnel",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Woobat",
+            "Golbat",
+            "Lairon",
+            "Durant",
+            "Nosepass",
+            "Azumarill",
+            "Onix"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Onix"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Wailmer",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Basculin",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Dewgong",
+            "Wailord",
+            "Poliwhirl",
+            "Octillery",
+            "Relicanth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Underground Ruins",
+      "loc": "Underground Ruins",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Underground_Ruins",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Sandslash",
+            "Lairon",
+            "Durant",
+            "Nosepass",
+            "Lunatone",
+            "Solrock",
+            "Claydol",
+            "Dusclops"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Onix",
+            "Steelix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marvelous Bridge",
+      "loc": "Marvelous Bridge",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Marvelous_Bridge",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Swanna",
+            "Pelipper",
+            "Fearow",
+            "Skiploom",
+            "Pidgeotto",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 15",
+      "loc": "Route 15",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_15",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sandslash",
+            "Gligar",
+            "Sawk",
+            "Throh",
+            "Scrafty",
+            "Pupitar",
+            "Skarmory",
+            "Fearow",
+            "Primeape",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Sandslash",
+            "Gligar",
+            "Sawk",
+            "Throh",
+            "Scrafty",
+            "Pupitar",
+            "Skarmory",
+            "Fearow",
+            "Primeape",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Snorlax",
+            "Tyranitar",
+            "Gliscor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pinwheel Forest",
+      "loc": "Pinwheel Forest",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Pinwheel_Forest",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Swadloon",
+            "Whirlipede",
+            "Exeggcute",
+            "Shroomish",
+            "Gloom",
+            "Weepinbell",
+            "Carnivine",
+            "Roselia",
+            "Vigoroth",
+            "Pikachu",
+            "Gurdurr",
+            "Palpitoad",
+            "Throh",
+            "Sawk",
+            "Ariados",
+            "Ledian",
+            "Medicham",
+            "Machoke",
+            "Toxicroak",
+            "Yanma"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Swadloon",
+            "Whirlipede",
+            "Heracross",
+            "Pinsir",
+            "Scyther",
+            "Parasect",
+            "Murkrow",
+            "Misdreavus",
+            "Vigoroth",
+            "Venomoth",
+            "Ariados",
+            "Ledian",
+            "Wormadam",
+            "Mothim",
+            "Gurdurr",
+            "Palpitoad",
+            "Throh",
+            "Sawk",
+            "Hariyama",
+            "Medicham"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Simisage",
+            "Simisear",
+            "Simipour",
+            "Scizor",
+            "Slaking",
+            "Raichu",
+            "Scolipede",
+            "Seismitoad",
+            "Yanmega"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Azumarill",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Amoonguss",
+            "Murkrow",
+            "Pinsir",
+            "Scyther",
+            "Beedrill",
+            "Butterfree",
+            "Breloom",
+            "Scolipede",
+            "Poliwhirl",
+            "Hariyama",
+            "Medicham",
+            "Shelgon",
+            "Wormadam",
+            "Mothim",
+            "Ledian",
+            "Ariados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 3",
+      "loc": "Route 3",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_3",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Herdier",
+            "Tranquill",
+            "Zebstrika",
+            "Liepard",
+            "Watchog",
+            "Yanma",
+            "Flaaffy",
+            "Growlithe",
+            "Nuzleaf",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Herdier",
+            "Tranquill",
+            "Zebstrika",
+            "Liepard",
+            "Watchog",
+            "Yanma",
+            "Flaaffy",
+            "Growlithe",
+            "Nuzleaf",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Yanmega",
+            "Ludicolo",
+            "Shiftry",
+            "Arcanine"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Lotad",
+            "Basculin",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Corphish",
+            "Basculin",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Lotad",
+            "Basculin",
+            "Lombre",
+            "Corphish",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Pachirisu",
+            "Manectric",
+            "Zebstrika",
+            "Luxray",
+            "Lombre",
+            "Nuzleaf",
+            "Ninetales",
+            "Arcanine",
+            "Bibarel",
+            "Venonat",
+            "Masquerain",
+            "Basculin",
+            "Lanturn",
+            "Flaaffy",
+            "Mightyena"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wellspring Cave",
+      "loc": "Wellspring Cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Wellspring_Cave",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Swoobat",
+            "Golbat",
+            "Loudred"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Dugtrio",
+            "Excadrill",
+            "Onix"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Basculin",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Shellder",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Wooper",
+            "Basculin",
+            "Quagsire",
+            "Shellder",
+            "Whiscash",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Striaton City",
+      "loc": "Striaton City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Striaton_City",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Crawdaunt",
+            "Psyduck",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dreamyard",
+      "loc": "Dreamyard",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Dreamyard",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Watchog",
+            "Liepard",
+            "Munna",
+            "Raticate",
+            "Jigglypuff",
+            "Venomoth",
+            "Ledian",
+            "Ariados",
+            "Hypno"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Watchog",
+            "Munna",
+            "Liepard",
+            "Raticate",
+            "Hypno",
+            "Jigglypuff",
+            "Ledian",
+            "Ariados",
+            "Venomoth",
+            "Golbat",
+            "Kirlia",
+            "Persian",
+            "Lunatone",
+            "Solrock"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Wigglytuff",
+            "Musharna"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 2",
+      "loc": "Route 2",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_2",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Watchog",
+            "Herdier",
+            "Liepard",
+            "Mightyena",
+            "Primeape",
+            "Beautifly",
+            "Dustox",
+            "Butterfree",
+            "Beedrill"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Stoutland"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Watchog",
+            "Nidorino",
+            "Nidorina",
+            "Granbull",
+            "Primeape",
+            "Herdier",
+            "Dunsparce",
+            "Kricketune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 1",
+      "loc": "Route 1",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_1",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Lillipup",
+            "Pidgey",
+            "Bidoof",
+            "Sentret",
+            "Patrat",
+            "Zigzagoon",
+            "Starly",
+            "Hoothoot",
+            "Jigglypuff"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Herdier",
+            "Pidgeotto",
+            "Bibarel",
+            "Furret",
+            "Watchog",
+            "Linoone",
+            "Staravia",
+            "Noctowl",
+            "Scrafty"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Pidgeot",
+            "Stoutland",
+            "Staraptor",
+            "Wigglytuff"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Basculin",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Feebas",
+            "Milotic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 17",
+      "loc": "Route 17",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_17",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Mantyke",
+            "Phione"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Seadra"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Phione",
+            "Mantine",
+            "Jellicent",
+            "Seadra",
+            "Qwilfish",
+            "Lumineon",
+            "Kingdra"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 18",
+      "loc": "Route 18",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Unova_Route_18",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Scrafty",
+            "Crustle",
+            "Throh",
+            "Sawk",
+            "Watchog",
+            "Kangaskhan",
+            "Carnivine",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Scrafty",
+            "Crustle",
+            "Throh",
+            "Sawk",
+            "Watchog",
+            "Kangaskhan",
+            "Carnivine",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Chinchou",
+            "Seadra"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Lumineon",
+            "Qwilfish",
+            "Kingdra",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Kingler",
+            "Crawdaunt",
+            "Chatot",
+            "Dragonite",
+            "Feebas",
+            "Crustle",
+            "Galvantula",
+            "Maractus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P2 Laboratory",
+      "loc": "P2 Laboratory",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/P2_Laboratory",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Watchog",
+            "Herdier",
+            "Weezing",
+            "Magneton",
+            "Klang",
+            "Scrafty",
+            "Electrode",
+            "Klink",
+            "Magnemite"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Porygon",
+            "Klinklang",
+            "Magnezone",
+            "Stoutland",
+            "Porygon2"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Chinchou",
+            "Seadra"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Lumineon",
+            "Qwilfish",
+            "Kingdra",
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nature Preserve",
+      "loc": "Nature Preserve",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Nature_Preserve",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Arceus"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Servine",
+            "Pignite",
+            "Dewott",
+            "Chansey",
+            "Fraxure",
+            "Kecleon",
+            "Girafarig",
+            "Nuzleaf"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Eevee",
+            "Leafeon",
+            "Vaporeon",
+            "Jolteon",
+            "Flareon",
+            "Umbreon",
+            "Espeon",
+            "Glaceon"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Serperior",
+            "Samurott",
+            "Emboar",
+            "Blissey"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Dratini",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Magikarp",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Golduck",
+            "Dragonair",
+            "Dragonite",
+            "Magikarp",
+            "Feebas",
+            "Gyarados",
+            "Milotic"
+          ]
+        }
+      ]
+    }
+  ]
+}

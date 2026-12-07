@@ -1,0 +1,2658 @@
+{
+  "id": "blaze_black_volt_white",
+  "name": "Blaze Black / Volt White",
+  "base": "BW",
+  "version_note": "BW-based hack (no difficulty modes). Level caps are the highest level on each important trainer's team from Drayano's Important Trainer Rosters (first matches; gym rematch/postgame teams omitted). The 8th gym is version-dependent: Drayden (Blaze Black, 66) or Iris (Volt White, 65). Encounters come from Drayano's Wild Pokémon document (seasons merged; 'Special' = shaking grass / dust cloud / rippling water, 'Doubles' = dark grass). Version differences: Blaze Black gets Zekrom & Thundurus wild and Red-Striped Basculin / pink Shellos; Volt White gets Reshiram & Tornadus and Blue-Striped Basculin / blue Shellos. Black City / White Forest have no encounter data in the doc and are omitted. Route 17 and Route 18 share one doc section (water vs land split here); Icirrus City and Route 8 share one table.",
+  "docs": [
+    {
+      "label": "BBVW docs site (Drayano documentation, converted)",
+      "url": "https://scottjdaley.github.io/bbvw-docs/"
+    },
+    {
+      "label": "Original Drayano documentation files (GitHub mirror)",
+      "url": "https://github.com/ScottJDaley/bbvw-docs/tree/main/Documentation"
+    },
+    {
+      "label": "Blaze Black Wiki (AkeemAllen)",
+      "url": "https://akeemallen.github.io/blaze-black-wiki/"
+    }
+  ],
+  "level_caps": [
+    {
+      "name": "N",
+      "kind": "boss",
+      "level": 6,
+      "location": "Accumula Town"
+    },
+    {
+      "name": "Bianca",
+      "kind": "rival",
+      "level": 10,
+      "location": "Route 2"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 12,
+      "location": "Striaton City"
+    },
+    {
+      "name": "Cilan / Chili / Cress",
+      "kind": "gym",
+      "badge": 1,
+      "level": 14,
+      "location": "Striaton City"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 16,
+      "location": "Route 3"
+    },
+    {
+      "name": "Lenora",
+      "kind": "gym",
+      "badge": 2,
+      "level": 20,
+      "location": "Nacrene City"
+    },
+    {
+      "name": "N",
+      "kind": "boss",
+      "level": 19,
+      "location": "Nacrene City"
+    },
+    {
+      "name": "Burgh",
+      "kind": "gym",
+      "badge": 3,
+      "level": 30,
+      "location": "Castelia City"
+    },
+    {
+      "name": "Bianca",
+      "kind": "rival",
+      "level": 31,
+      "location": "Castelia Gate (Route 4)"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 33,
+      "location": "Route 4"
+    },
+    {
+      "name": "N",
+      "kind": "boss",
+      "level": 33,
+      "location": "Nimbasa City"
+    },
+    {
+      "name": "Elesa",
+      "kind": "gym",
+      "badge": 4,
+      "level": 38,
+      "location": "Nimbasa City"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 38,
+      "location": "Route 5"
+    },
+    {
+      "name": "Clay",
+      "kind": "gym",
+      "badge": 5,
+      "level": 44,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "Bianca",
+      "kind": "rival",
+      "level": 43,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "N",
+      "kind": "boss",
+      "level": 47,
+      "location": "Chargestone Cave"
+    },
+    {
+      "name": "Skyla",
+      "kind": "gym",
+      "badge": 6,
+      "level": 56,
+      "location": "Mistralton City"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 55,
+      "location": "Twist Mountain"
+    },
+    {
+      "name": "Brycen",
+      "kind": "gym",
+      "badge": 7,
+      "level": 63,
+      "location": "Icirrus City"
+    },
+    {
+      "name": "Bianca",
+      "kind": "rival",
+      "level": 65,
+      "location": "Route 8"
+    },
+    {
+      "name": "Drayden (Blaze Black) / Iris (Volt White)",
+      "kind": "gym",
+      "badge": 8,
+      "level": 66,
+      "location": "Opelucid City"
+    },
+    {
+      "name": "Cheren",
+      "kind": "rival",
+      "level": 68,
+      "location": "Route 10"
+    },
+    {
+      "name": "Shauntal",
+      "kind": "e4",
+      "level": 73,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Grimsley",
+      "kind": "e4",
+      "level": 73,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Caitlin",
+      "kind": "e4",
+      "level": 73,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Marshal",
+      "kind": "e4",
+      "level": 73,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "N",
+      "kind": "boss",
+      "level": 75,
+      "location": "N's Castle"
+    },
+    {
+      "name": "Ghetsis",
+      "kind": "boss",
+      "level": 77,
+      "location": "N's Castle"
+    },
+    {
+      "name": "Alder",
+      "kind": "champion",
+      "level": 100,
+      "location": "Pokémon League (postgame)"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Nuvema Town",
+      "loc": "Nuvema Town",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/nuvema-town/",
+      "encounters": [
+        {
+          "method": "Starter",
+          "species": [
+            "Snivy",
+            "Tepig",
+            "Oshawott"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 1",
+      "loc": "Route 1",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-1/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Lillipup",
+            "Pidgey",
+            "Bidoof",
+            "Sentret",
+            "Rattata",
+            "Zigzagoon",
+            "Starly",
+            "Hoothoot"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Herdier",
+            "Watchog",
+            "Bibarel",
+            "Furret",
+            "Raticate",
+            "Linoone",
+            "Mightyena",
+            "Pidgeotto",
+            "Staravia",
+            "Noctowl"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Happiny",
+            "Azurill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Magikarp",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Azumarill",
+            "Feebas",
+            "Dratini",
+            "Gyarados",
+            "Milotic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 2",
+      "loc": "Route 2",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-2/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Purrloin",
+            "Patrat",
+            "Kricketot",
+            "Caterpie",
+            "Wurmple",
+            "Weedle",
+            "Poochyena",
+            "Meowth",
+            "Spearow",
+            "Mankey"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Skitty",
+            "Nincada",
+            "Butterfree",
+            "Beedrill",
+            "Beautifly",
+            "Dustox"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Striaton City",
+      "loc": "Striaton City",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/striaton-city/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Marill"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Psyduck",
+            "Slowpoke",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Azumarill",
+            "Basculin",
+            "Staryu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dreamyard",
+      "loc": "Dreamyard",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/dreamyard/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Pansage",
+            "Pansear",
+            "Panpour"
+          ],
+          "note": "Elemental Monkey from the girl near the Dreamyard entrance (vanilla gift; not covered by the hack docs)"
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Musharna"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Munna",
+            "Drowzee",
+            "Spinda",
+            "Natu",
+            "Venonat",
+            "Ralts",
+            "Clefairy",
+            "Jigglypuff",
+            "Nidoran♂",
+            "Nidoran♀"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Munna",
+            "Hypno",
+            "Clefairy",
+            "Jigglypuff",
+            "Xatu",
+            "Venomoth",
+            "Kirlia",
+            "Spinda"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Togepi",
+            "Cleffa",
+            "Igglybuff",
+            "Chingling",
+            "Lunatone",
+            "Solrock",
+            "Jirachi"
+          ],
+          "note": "Rare legendary/special (1%): Jirachi"
+        }
+      ]
+    },
+    {
+      "name": "Route 3",
+      "loc": "Route 3",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-3/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Mareep",
+            "Taillow",
+            "Shellos",
+            "Sunkern",
+            "Lotad",
+            "Seedot",
+            "Shinx",
+            "Abra",
+            "Phanpy"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Blitzle",
+            "Pidove",
+            "Growlithe",
+            "Vulpix",
+            "Hoppip",
+            "Budew",
+            "Marill",
+            "Houndour",
+            "Volbeat",
+            "Illumise",
+            "Lombre",
+            "Nuzleaf"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Oshawott",
+            "Squirtle",
+            "Totodile",
+            "Mudkip",
+            "Piplup"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke",
+            "Psyduck",
+            "Marill"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Slowpoke",
+            "Chinchou",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Golduck",
+            "Azumarill",
+            "Slowbro",
+            "Slowking",
+            "Chinchou",
+            "Qwilfish",
+            "Remoraid"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wellspring Cave",
+      "loc": "Wellspring Cave",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/wellspring-cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Woobat",
+            "Zubat",
+            "Geodude",
+            "Roggenrola",
+            "Aron",
+            "Whismur",
+            "Wooper",
+            "Bronzor",
+            "Axew",
+            "Teddiursa",
+            "Golbat",
+            "Graveler",
+            "Boldore",
+            "Lairon",
+            "Steelix",
+            "Loudred",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Drilbur",
+            "Diglett",
+            "Gible",
+            "Excadrill",
+            "Dugtrio"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Shellos",
+            "Whiscash",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Tentacool",
+            "Shellder",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Quagsire",
+            "Gastrodon",
+            "Shellder",
+            "Whiscash",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pinwheel Forest",
+      "loc": "Pinwheel Forest",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/pinwheel-forest/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tympole",
+            "Timburr",
+            "Meditite",
+            "Spinarak",
+            "Ledyba",
+            "Machop",
+            "Makuhita",
+            "Croagunk",
+            "Slakoth",
+            "Cottonee",
+            "Petilil",
+            "Sewaddle",
+            "Venipede",
+            "Oddish",
+            "Bellsprout",
+            "Shroomish",
+            "Exeggcute",
+            "Murkrow",
+            "Misdreavus"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Throh",
+            "Sawk",
+            "Dunsparce",
+            "Doduo",
+            "Snubbull",
+            "Aipom",
+            "Cubone",
+            "Burmy",
+            "Heracross",
+            "Tangela",
+            "Roselia",
+            "Swadloon",
+            "Whirlipede",
+            "Gloom",
+            "Weepinbell",
+            "Carnivine",
+            "Scyther",
+            "Pinsir",
+            "Vigoroth"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Tepig",
+            "Tyrogue",
+            "Riolu",
+            "Charmander",
+            "Cyndaquil",
+            "Torchic",
+            "Chimchar",
+            "Snivy",
+            "Pansage",
+            "Panpour",
+            "Pansear",
+            "Bulbasaur",
+            "Chikorita",
+            "Treecko",
+            "Turtwig"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Surskit"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Psyduck",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Masquerain",
+            "Poliwhirl",
+            "Politoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Liberty Garden",
+      "loc": "Liberty Garden",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/liberty-garden/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Victini"
+          ],
+          "note": "Victini requires the Liberty Pass event (Mystery Gift editor + .pgf shipped with the patch)"
+        }
+      ]
+    },
+    {
+      "name": "Route 4",
+      "loc": "Route 4",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-4/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sandile",
+            "Sandshrew",
+            "Darumaka",
+            "Scraggy",
+            "Cacnea",
+            "Trapinch",
+            "Vullaby",
+            "Hippopotas",
+            "Elgyem"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Clamperl",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Corphish",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Jellicent",
+            "Relicanth",
+            "Huntail",
+            "Gorebyss",
+            "Clamperl",
+            "Frillish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desert Resort",
+      "loc": "Desert Resort",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/desert-resort/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Darmanitan"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Sandile",
+            "Sandshrew",
+            "Darumaka",
+            "Scraggy",
+            "Cacnea",
+            "Dwebble",
+            "Baltoy",
+            "Trapinch",
+            "Hippopotas",
+            "Gligar",
+            "Maractus",
+            "Sigilyph",
+            "Skarmory",
+            "Mandibuzz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relic Castle",
+      "loc": "Relic Castle",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/relic-castle/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Volcarona"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Sandile",
+            "Sandshrew",
+            "Rhyhorn",
+            "Numel",
+            "Golett",
+            "Bronzor",
+            "Onix",
+            "Trapinch",
+            "Yamask",
+            "Gastly",
+            "Shuppet",
+            "Duskull",
+            "Elgyem",
+            "Litwick",
+            "Beldum",
+            "Larvitar",
+            "Larvesta",
+            "Krokorok",
+            "Cofagrigus",
+            "Vibrava",
+            "Hippowdon",
+            "Sandslash",
+            "Claydol",
+            "Sigilyph",
+            "Crustle",
+            "Darmanitan",
+            "Camerupt",
+            "Unown",
+            "Regirock",
+            "Registeel",
+            "Regigigas"
+          ],
+          "note": "Rare legendary/special (1%): Regirock; Rare legendary/special (1%): Registeel; Rare legendary/special (1%): Regigigas"
+        }
+      ]
+    },
+    {
+      "name": "Route 16",
+      "loc": "Route 16",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-16/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Ekans",
+            "Pineco",
+            "Skorupi",
+            "Electrike",
+            "Combee",
+            "Paras",
+            "Buneary",
+            "Pawniard",
+            "Drifloon",
+            "Spoink"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Zangoose",
+            "Seviper",
+            "Stunky",
+            "Glameow",
+            "Slugma",
+            "Vespiquen",
+            "Parasect",
+            "Girafarig",
+            "Castform"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Bisharp",
+            "Lopunny"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lostlorn Forest",
+      "loc": "Lostlorn Forest",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/lostlorn-forest/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Karrablast",
+            "Shelmet",
+            "Yanma",
+            "Pichu",
+            "Psyduck",
+            "Surskit",
+            "Farfetch’d",
+            "Chatot",
+            "Misdreavus",
+            "Murkrow"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Escavalier",
+            "Accelgor",
+            "Wormadam",
+            "Mothim",
+            "Masquerain",
+            "Golduck",
+            "Farfetch’d",
+            "Chatot",
+            "Swadloon",
+            "Whirlipede",
+            "Mew",
+            "Celebi"
+          ],
+          "note": "Rare legendary/special (1%): Mew; Rare legendary/special (1%): Celebi"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Pikachu",
+            "Kecleon",
+            "Whimsicott",
+            "Lilligant",
+            "Zorua",
+            "Eevee",
+            "Mismagius",
+            "Honchkrow"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Carvanha",
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Gyarados",
+            "Sharpedo",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 5",
+      "loc": "Route 5",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-5/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Koffing",
+            "Trubbish",
+            "Gulpin",
+            "Grimer",
+            "Ditto",
+            "Mime Jr.",
+            "Bonsly",
+            "Pachirisu"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Nidorina",
+            "Nidorino",
+            "Rufflet",
+            "Lickitung",
+            "Smeargle",
+            "Minccino",
+            "Miltank",
+            "Tauros",
+            "Bagon",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Cinccino",
+            "Nidoqueen",
+            "Nidoking",
+            "Braviary"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Driftveil Drawbridge",
+      "loc": "Driftveil Drawbridge",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/driftveil-drawbidge/",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Ducklett",
+            "Wingull",
+            "Swablu",
+            "Spearow",
+            "Hoppip"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Driftveil City",
+      "loc": "Driftveil City",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/driftveil-city/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Horsea",
+            "Wailmer",
+            "Mantyke"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Staryu",
+            "Tentacruel",
+            "Lapras",
+            "Wailmer",
+            "Seadra",
+            "Mantyke"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cold Storage",
+      "loc": "Cold Storage",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/cold-storage/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Vanillite",
+            "Herdier",
+            "Snorunt",
+            "Swinub",
+            "Cubchoo",
+            "Buizel",
+            "Mienfoo",
+            "Taillow"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Vanillish",
+            "Herdier",
+            "Swellow",
+            "Floatzel",
+            "Sneasel",
+            "Delibird",
+            "Smoochum",
+            "Piloswine"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Mienshao"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 6",
+      "loc": "Route 6",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-6/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cherubi",
+            "Deerling",
+            "Stantler",
+            "Foongus",
+            "Pidgeotto",
+            "Natu",
+            "Mime Jr.",
+            "Bonsly",
+            "Plusle",
+            "Minun",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Cherrim",
+            "Sawsbuck",
+            "Stantler",
+            "Foongus",
+            "Pidgeotto",
+            "Xatu",
+            "Mr. Mime",
+            "Sudowoodo",
+            "Plusle",
+            "Minun",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Chansey",
+            "Emolga",
+            "Leavanny",
+            "Unfezant"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Finneon",
+            "Goldeen",
+            "Chinchou",
+            "Seel",
+            "Spheal"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Chinchou",
+            "Seel",
+            "Spheal"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Lumineon",
+            "Lanturn",
+            "Seaking",
+            "Dewgong",
+            "Sealeo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chargestone Cave",
+      "loc": "Chargestone Cave",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/chargestone-cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Joltik",
+            "Klink",
+            "Elekid",
+            "Magnemite",
+            "Voltorb",
+            "Ferroseed",
+            "Nosepass",
+            "Lairon",
+            "Mawile",
+            "Sableye",
+            "Tynamo",
+            "Durant",
+            "Deino",
+            "Galvantula",
+            "Klang",
+            "Electabuzz",
+            "Magneton",
+            "Electrode",
+            "Ferrothorn",
+            "Eelektrik",
+            "Porygon",
+            "Rotom",
+            "Zapdos"
+          ],
+          "note": "Rare legendary/special (1%): Zapdos"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Drilbur",
+            "Diglett",
+            "Excadrill",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mistralton Cave",
+      "loc": "Mistralton Cave",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/mistralton-cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Onix",
+            "Rhyhorn",
+            "Larvitar",
+            "Bagon",
+            "Beldum",
+            "Gible",
+            "Axew",
+            "Deino",
+            "Uxie",
+            "Mesprit"
+          ],
+          "note": "Rare legendary/special (1%): Uxie; Rare legendary/special (1%): Mesprit"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Drilbur",
+            "Diglett"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Guidance Chamber",
+      "loc": "Guidance Chamber",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/mistralton-cave/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Cobalion"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Steelix",
+            "Rhydon",
+            "Pupitar",
+            "Shelgon",
+            "Metang",
+            "Gabite",
+            "Fraxure",
+            "Zweilous",
+            "Azelf"
+          ],
+          "note": "Rare legendary/special (1%): Azelf"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 7",
+      "loc": "Route 7",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-7/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Ponyta",
+            "Aipom",
+            "Magby",
+            "Nincada",
+            "Doduo",
+            "Cubone",
+            "Skarmory",
+            "Pachirisu",
+            "Torkoal",
+            "Gligar"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Rapidash",
+            "Ambipom",
+            "Magmar",
+            "Ninjask",
+            "Dodrio",
+            "Marowak",
+            "Heatmor",
+            "Bouffalant",
+            "Miltank",
+            "Tauros"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Gliscor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestial Tower",
+      "loc": "Celestial Tower",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/celestial-tower/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Litwick",
+            "Elgyem",
+            "Chingling",
+            "Gastly",
+            "Duskull",
+            "Shuppet",
+            "Wynaut",
+            "Bronzor",
+            "Lampent",
+            "Beheeyem",
+            "Chimecho",
+            "Haunter",
+            "Dusclops",
+            "Banette",
+            "Wobbuffet",
+            "Bronzong",
+            "Misdreavus",
+            "Murkrow",
+            "Drifblim",
+            "Noctowl",
+            "Absol",
+            "Spiritomb",
+            "Cresselia"
+          ],
+          "note": "Rare legendary/special (1%): Cresselia"
+        }
+      ]
+    },
+    {
+      "name": "Twist Mountain",
+      "loc": "Twist Mountain",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/twist-mountain/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Phanpy",
+            "Teddiursa",
+            "Cubchoo",
+            "Sneasel",
+            "Delibird",
+            "Swinub",
+            "Graveler",
+            "Boldore",
+            "Cryogonal",
+            "Gurdurr",
+            "Donphan",
+            "Ursaring",
+            "Beartic",
+            "Piloswine",
+            "Mawile",
+            "Sableye",
+            "Durant",
+            "Regice"
+          ],
+          "note": "Rare legendary/special (1%): Regice"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Icirrus City",
+      "loc": "Icirrus City",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/icirrus-city/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Stunfisk",
+            "Croagunk",
+            "Gulpin",
+            "Koffing",
+            "Grimer",
+            "Gastrodon",
+            "Quagsire",
+            "Toxicroak",
+            "Swalot",
+            "Weezing",
+            "Muk"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Whiscash",
+            "Seismitoad",
+            "Barboach",
+            "Stunfisk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dragonspiral Tower",
+      "loc": "Dragonspiral Tower",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/dragonspiral-tower/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Mienfoo",
+            "Deerling",
+            "Druddigon",
+            "Swablu",
+            "Kadabra",
+            "Snover",
+            "Cubchoo",
+            "Vanillite"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mienshao",
+            "Sawsbuck",
+            "Druddigon",
+            "Altaria",
+            "Kadabra",
+            "Abomasnow",
+            "Beartic",
+            "Vanillish",
+            "Articuno"
+          ],
+          "note": "Rare legendary/special (1%): Articuno"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Alakazam"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Druddigon",
+            "Baltoy",
+            "Golett",
+            "Claydol",
+            "Golurk"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Horsea",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Horsea",
+            "Basculin",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seadra",
+            "Dragonair",
+            "Kingdra",
+            "Dragonite",
+            "Suicune"
+          ],
+          "note": "Rare legendary/special (1%): Suicune"
+        }
+      ]
+    },
+    {
+      "name": "Route 8",
+      "loc": "Route 8",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-8/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Stunfisk",
+            "Croagunk",
+            "Gulpin",
+            "Koffing",
+            "Grimer",
+            "Gastrodon",
+            "Quagsire",
+            "Toxicroak",
+            "Swalot",
+            "Weezing",
+            "Muk"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Whiscash",
+            "Seismitoad",
+            "Barboach",
+            "Stunfisk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moor of Icirrus",
+      "loc": "Moor of Icirrus",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/moor-of-icirrus/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Quagsire",
+            "Stunfisk",
+            "Gastrodon",
+            "Toxicroak",
+            "Swalot",
+            "Weezing",
+            "Muk",
+            "Palpitoad",
+            "Keldeo"
+          ],
+          "note": "Rare legendary/special (1%): Keldeo"
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Whiscash",
+            "Seismitoad",
+            "Barboach",
+            "Stunfisk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 9",
+      "loc": "Route 9",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-9/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Gothorita",
+            "Duosion",
+            "Kirlia",
+            "Minccino",
+            "Pawniard",
+            "Skitty",
+            "Liepard",
+            "Persian"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Flaaffy",
+            "Luxio",
+            "Hypno",
+            "Cinccino",
+            "Bisharp",
+            "Garbodor",
+            "Houndoom",
+            "Granbull"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Gothitelle",
+            "Reuniclus",
+            "Raikou",
+            "Entei"
+          ],
+          "note": "Rare legendary/special (1%): Raikou; Rare legendary/special (1%): Entei"
+        }
+      ]
+    },
+    {
+      "name": "Route 10",
+      "loc": "Route 10",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-10/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Herdier",
+            "Pidgeotto",
+            "Rufflet",
+            "Vullaby",
+            "Machoke",
+            "Primeape",
+            "Amoonguss",
+            "Tranquill",
+            "Linoone",
+            "Bibarel",
+            "Skiploom",
+            "Arbok",
+            "Sandslash",
+            "Dodrio",
+            "Zangoose",
+            "Seviper"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mandibuzz",
+            "Braviary",
+            "Bouffalant",
+            "Grumpig",
+            "Drapion",
+            "Scrafty",
+            "Heracross",
+            "Manectric",
+            "Scyther",
+            "Pinsir",
+            "Cherrim",
+            "Fearow",
+            "Herdier",
+            "Rapidash",
+            "Tropius",
+            "Girafarig",
+            "Latias",
+            "Latios"
+          ],
+          "note": "Rare legendary/special (1%): Latias; Rare legendary/special (1%): Latios"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Chansey",
+            "Blissey",
+            "Tornadus",
+            "Thundurus"
+          ],
+          "note": "Volt White only: Tornadus; Blaze Black only: Thundurus"
+        }
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "loc": "Victory Road",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/victory-road/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Heatmor",
+            "Torkoal",
+            "Mandibuzz",
+            "Braviary",
+            "Skarmory",
+            "Gliscor",
+            "Pupitar",
+            "Fraxure",
+            "Moltres"
+          ],
+          "note": "Rare legendary/special (1%): Moltres"
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Donphan",
+            "Ursaring",
+            "Zweilous",
+            "Woobat",
+            "Hariyama",
+            "Medicham",
+            "Lairon",
+            "Azumarill",
+            "Loudred",
+            "Durant",
+            "Golbat",
+            "Klang",
+            "Rhydon",
+            "Boldore",
+            "Gurdurr"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Dugtrio",
+            "Steelix",
+            "Sandslash"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Dewgong",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Basculin",
+            "Gyarados",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Lapras",
+            "Dewgong",
+            "Basculin",
+            "Gyarados",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trial Chamber",
+      "loc": "Trial Chamber",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/victory-road/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Terrakion"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Heatran"
+          ],
+          "note": "Rare legendary/special (1%): Heatran"
+        }
+      ]
+    },
+    {
+      "name": "Route 17",
+      "loc": "Route 17",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-17/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wailmer",
+            "Corsola",
+            "Mantyke"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Wailord",
+            "Corsola",
+            "Mantine",
+            "Alomomola",
+            "Manaphy",
+            "Phione"
+          ],
+          "note": "Rare legendary/special (1%): Manaphy; Rare legendary/special (1%): Phione"
+        }
+      ]
+    },
+    {
+      "name": "Route 18",
+      "loc": "Route 18",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-18/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Throh",
+            "Sawk",
+            "Heracross",
+            "Munchlax",
+            "Dwebble",
+            "Lickitung",
+            "Kangaskhan",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Throh",
+            "Sawk",
+            "Heracross",
+            "Munchlax",
+            "Crustle",
+            "Lickitung",
+            "Kangaskhan",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Snorlax",
+            "Lickilicky"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Carvanha",
+            "Luvdisc",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Tentacool",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Qwilfish",
+            "Sharpedo",
+            "Seadra",
+            "Tentacruel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P2 Laboratory",
+      "loc": "P2 Laboratory",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/p2-laboratory/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Porygon",
+            "Klang",
+            "Magneton",
+            "Electrode",
+            "Kingler",
+            "Shuckle"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Porygon2"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Tentacruel",
+            "Frillish",
+            "Jellicent",
+            "Kingler",
+            "Crawdaunt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 11",
+      "loc": "Route 11",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-11/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Golduck",
+            "Bisharp",
+            "Mandibuzz",
+            "Braviary",
+            "Gligar",
+            "Marowak",
+            "Purugly",
+            "Skuntank"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Loudred",
+            "Staravia",
+            "Vigoroth",
+            "Electabuzz",
+            "Magmar",
+            "Flygon",
+            "Rhydon",
+            "Boldore"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Electivire",
+            "Magmortar",
+            "Gliscor",
+            "Staraptor"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Dratini",
+            "Dragonair",
+            "Dragonite",
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Village Bridge",
+      "loc": "Village Bridge",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/village-bridge/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Exeggcute",
+            "Bibarel",
+            "Zangoose",
+            "Seviper",
+            "Volbeat",
+            "Illumise",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Flaaffy",
+            "Kadabra",
+            "Lombre",
+            "Nuzleaf",
+            "Roselia",
+            "Togepi",
+            "Shaymin",
+            "Meloetta"
+          ],
+          "note": "Rare legendary/special (1%): Shaymin; Rare legendary/special (1%): Meloetta"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Chansey",
+            "Emolga",
+            "Togetic",
+            "Exeggutor",
+            "Roserade"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacruel",
+            "Sharpedo"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Carvanha",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Sharpedo",
+            "Jellicent",
+            "Carvanha",
+            "Basculin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 12",
+      "loc": "Route 12",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-12/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cherrim",
+            "Combee",
+            "Sunkern",
+            "Pinsir",
+            "Heracross",
+            "Scyther",
+            "Rapidash",
+            "Zebstrika"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Butterfree",
+            "Beedrill",
+            "Beautifly",
+            "Dustox",
+            "Swadloon",
+            "Whirlipede"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Emolga",
+            "Sunflora",
+            "Vespiquen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 13",
+      "loc": "Route 13",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-13/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Absol",
+            "Drifblim",
+            "Swellow",
+            "Lunatone",
+            "Solrock",
+            "Wormadam",
+            "Mothim",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Golbat",
+            "Tangela",
+            "Nidorino",
+            "Nidorina",
+            "Yanma",
+            "Gloom",
+            "Weepinbell",
+            "Skiploom"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Tangrowth",
+            "Crobat",
+            "Nidoking",
+            "Nidoqueen"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Pelipper",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Shellder",
+            "Krabby",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Tentacruel",
+            "Starmie",
+            "Kingdra",
+            "Shellder",
+            "Luvdisc",
+            "Kingler",
+            "Cloyster",
+            "Lugia"
+          ],
+          "note": "Rare legendary/special (1%): Lugia"
+        }
+      ]
+    },
+    {
+      "name": "Giant Chasm",
+      "loc": "Giant Chasm",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/giant-chasm/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Kyurem"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Absol",
+            "Drifblim",
+            "Swellow",
+            "Lunatone",
+            "Solrock",
+            "Wormadam",
+            "Mothim",
+            "Pelipper",
+            "Clefairy",
+            "Jigglypuff",
+            "Skitty",
+            "Sneasel",
+            "Metang",
+            "Vanillish",
+            "Golbat",
+            "Porygon"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Golbat",
+            "Tangela",
+            "Nidorino",
+            "Nidorina",
+            "Yanma",
+            "Gloom",
+            "Weepinbell",
+            "Skiploom",
+            "Piloswine",
+            "Abomasnow",
+            "Bouffalant",
+            "Solrock",
+            "Lunatone",
+            "Metang",
+            "Ditto",
+            "Deoxys",
+            "Giratina",
+            "Reshiram",
+            "Zekrom"
+          ],
+          "note": "Rare legendary/special (1%): Deoxys; Rare legendary/special (1%): Giratina; Volt White only: Reshiram; Blaze Black only: Zekrom"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Tangrowth",
+            "Crobat",
+            "Nidoking",
+            "Nidoqueen",
+            "Clefable",
+            "Wigglytuff",
+            "Mamoswine",
+            "Metagross"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Woobat",
+            "Jynx",
+            "Glalie",
+            "Beartic",
+            "Slowbro",
+            "Piloswine",
+            "Graveler",
+            "Boldore",
+            "Dialga",
+            "Palkia"
+          ],
+          "note": "Rare legendary/special (1%): Dialga; Rare legendary/special (1%): Palkia"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Seel",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Basculin",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Walrein",
+            "Poliwhirl",
+            "Basculin",
+            "Poliwrath"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Town",
+      "loc": "Undella Town",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/undella-town/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Shellder",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Shellder",
+            "Luvdisc",
+            "Octillery",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Bay",
+      "loc": "Undella Bay",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/undella-bay/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Mantyke",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Shellder",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Mantine",
+            "Wailord",
+            "Shellder",
+            "Luvdisc",
+            "Octillery",
+            "Cloyster",
+            "Kyogre"
+          ],
+          "note": "Rare legendary/special (1%): Kyogre"
+        }
+      ]
+    },
+    {
+      "name": "Route 14",
+      "loc": "Route 14",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-14/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Gothorita",
+            "Duosion",
+            "Kirlia",
+            "Lombre",
+            "Shuckle",
+            "Luxio",
+            "Carnivine",
+            "Skiploom"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Altaria",
+            "Mienshao",
+            "Beheeyem",
+            "Grumpig",
+            "Drifblim",
+            "Breloom",
+            "Tropius",
+            "Galvantula"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Chansey",
+            "Blissey"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Seaking",
+            "Lumineon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Politoed",
+            "Milotic",
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Abundant Shrine",
+      "loc": "Abundant Shrine",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/abundant-shrine/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Landorus"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Chimecho",
+            "Vulpix",
+            "Growlithe",
+            "Cottonee",
+            "Petilil",
+            "Bronzor",
+            "Murkrow",
+            "Misdreavus"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Eevee",
+            "Bronzong",
+            "Girafarig",
+            "Stantler",
+            "Hypno",
+            "Mightyena",
+            "Mr. Mime",
+            "Sudowoodo"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Arcanine",
+            "Ninetales",
+            "Whimsicott",
+            "Lilligant",
+            "Ho-Oh"
+          ],
+          "note": "Rare legendary/special (1%): Ho-Oh"
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Slowking",
+            "Slowbro",
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 15",
+      "loc": "Route 15",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/route-15/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Throh",
+            "Sawk",
+            "Tyrogue",
+            "Graveler",
+            "Gabite",
+            "Pupitar",
+            "Kangaskhan",
+            "Marowak"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Machoke",
+            "Gurdurr",
+            "Pupitar",
+            "Gligar",
+            "Kangaskhan",
+            "Donphan",
+            "Ursaring",
+            "Marowak",
+            "Groudon"
+          ],
+          "note": "Rare legendary/special (1%): Groudon"
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Tyranitar",
+            "Gliscor",
+            "Machamp",
+            "Conkeldurr"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marvelous Bridge",
+      "loc": "Marvelous Bridge",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/marvelous-bridge/",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Swanna",
+            "Pelipper",
+            "Altaria",
+            "Fearow",
+            "Skiploom",
+            "Rayquaza"
+          ],
+          "note": "Rare legendary/special (1%): Rayquaza"
+        }
+      ]
+    },
+    {
+      "name": "Challenger's Cave",
+      "loc": "Challenger's Cave",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/challengers-cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Mawile",
+            "Sableye",
+            "Lickitung",
+            "Graveler",
+            "Woobat",
+            "Boldore",
+            "Marowak",
+            "Hariyama",
+            "Magneton",
+            "Golbat",
+            "Wobbuffet",
+            "Parasect",
+            "Electrode",
+            "Kadabra",
+            "Zweilous",
+            "Medicham",
+            "Ursaring",
+            "Donphan",
+            "Genesect",
+            "Mewtwo",
+            "Darkrai",
+            "Arceus"
+          ],
+          "note": "Rare legendary/special (1%): Genesect; Rare legendary/special (1%): Mewtwo; Rare legendary/special (1%): Darkrai; Rare legendary/special (1%): Arceus"
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Dugtrio"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Tentacruel",
+            "Golduck",
+            "Starmie",
+            "Seaking",
+            "Gyarados",
+            "Poliwrath",
+            "Politoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rumination Field",
+      "loc": "Rumination Field",
+      "url": "https://scottjdaley.github.io/bbvw-docs/routes/pinwheel-forest/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Virizion"
+          ]
+        }
+      ]
+    }
+  ]
+}

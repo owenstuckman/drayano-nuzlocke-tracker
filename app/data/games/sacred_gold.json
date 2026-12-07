@@ -1,0 +1,4383 @@
+{
+  "id": "sacred_gold",
+  "name": "Sacred Gold",
+  "base": "HGSS",
+  "version_note": "Drayano's Sacred Gold / Storm Silver v1.05 - the latest official release found (no Drayano v1.2 was found; later builds are speed-up patches or fan continuations). Wild tables (morning/day/night, Hoenn/Sinnoh radio, swarms, surf, rods, Rock Smash) are the v1.05 ROM data as extracted by the lockstep project and cross-checked against Drayano's Wild Pokemon doc; level caps are the highest level in each boss team from ROM-extracted trainer data. Headbutt trees are not included. Eggs, roamers (Raikou/Entei) and the Tohjo Falls shiny pseudo-legendary gift are omitted; gifts/statics are listed under the met location the game writes for them (e.g. the Kanto starter gift records Route 12, the Hoenn starter National Park).",
+  "docs": [
+    {
+      "label": "Official release thread + bundled documentation download (GBAtemp, Drayano)",
+      "url": "https://gbatemp.net/threads/pokemon-sacred-gold-storm-silver.327567/"
+    },
+    {
+      "label": "Wild encounter data read from the v1.05 ROMs (lockstep, Sacred Gold)",
+      "url": "https://github.com/smiei/lockstep/tree/master/data/games/sacred-gold"
+    },
+    {
+      "label": "Wild Pokemon doc tables, Sacred Gold (sacred-gold-wiki, from Drayano's docs)",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/data/pokemon_locations.json"
+    },
+    {
+      "label": "Trainer teams extracted from the ROM (Dynamic Calc, sgss)",
+      "url": "https://github.com/hzla/Dynamic-Calc/blob/master/backups/sgss.js"
+    },
+    {
+      "label": "nuzlocke.app route + boss data (sacredgold / stormsilv)",
+      "url": "https://github.com/Bassel-T/nuzlocke.app/blob/main/src/lib/data/routes.json"
+    },
+    {
+      "label": "Wild encounter documentation mirror (Emulator Hacks blog)",
+      "url": "https://emulatorhacks.blogspot.com/2021/08/sacred-gold-and-storm-silver-pokemon-locations.html"
+    }
+  ],
+  "level_caps": [
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 5,
+      "location": "Cherrygrove City"
+    },
+    {
+      "name": "Elder Li",
+      "kind": "boss",
+      "level": 14,
+      "location": "Sprout Tower"
+    },
+    {
+      "name": "Falkner",
+      "kind": "gym",
+      "badge": 1,
+      "level": 15,
+      "location": "Violet City"
+    },
+    {
+      "name": "Executive Proton",
+      "kind": "boss",
+      "level": 18,
+      "location": "Slowpoke Well"
+    },
+    {
+      "name": "Bugsy",
+      "kind": "gym",
+      "badge": 2,
+      "level": 21,
+      "location": "Azalea Town"
+    },
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 21,
+      "location": "Azalea Town"
+    },
+    {
+      "name": "Whitney",
+      "kind": "gym",
+      "badge": 3,
+      "level": 24,
+      "location": "Goldenrod City"
+    },
+    {
+      "name": "Lyra/Ethan",
+      "kind": "boss",
+      "level": 23,
+      "location": "Goldenrod Tunnel",
+      "unverified": true
+    },
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 27,
+      "location": "Burned Tower"
+    },
+    {
+      "name": "Morty",
+      "kind": "gym",
+      "badge": 4,
+      "level": 29,
+      "location": "Ecruteak City"
+    },
+    {
+      "name": "Eusine",
+      "kind": "boss",
+      "level": 34,
+      "location": "Cianwood City"
+    },
+    {
+      "name": "Chuck",
+      "kind": "gym",
+      "badge": 5,
+      "level": 35,
+      "location": "Cianwood City"
+    },
+    {
+      "name": "Jasmine",
+      "kind": "gym",
+      "badge": 6,
+      "level": 40,
+      "location": "Olivine City"
+    },
+    {
+      "name": "Executive Ariana",
+      "kind": "boss",
+      "level": 38,
+      "location": "Route 47",
+      "unverified": true
+    },
+    {
+      "name": "Executive Petrel",
+      "kind": "boss",
+      "level": 37,
+      "location": "Cliff Cave",
+      "unverified": true
+    },
+    {
+      "name": "Executive Archer",
+      "kind": "boss",
+      "level": 39,
+      "location": "Safari Zone Gate",
+      "unverified": true
+    },
+    {
+      "name": "Executive Ariana & Petrel",
+      "kind": "boss",
+      "level": 43,
+      "location": "Team Rocket HQ"
+    },
+    {
+      "name": "Pryce",
+      "kind": "gym",
+      "badge": 7,
+      "level": 44,
+      "location": "Mahogany Town"
+    },
+    {
+      "name": "Executive Petrel",
+      "kind": "boss",
+      "level": 45,
+      "location": "Radio Tower"
+    },
+    {
+      "name": "Executive Proton",
+      "kind": "boss",
+      "level": 46,
+      "location": "Radio Tower"
+    },
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 46,
+      "location": "Goldenrod Underground"
+    },
+    {
+      "name": "Executive Ariana",
+      "kind": "boss",
+      "level": 47,
+      "location": "Radio Tower"
+    },
+    {
+      "name": "Executive Archer",
+      "kind": "boss",
+      "level": 48,
+      "location": "Radio Tower"
+    },
+    {
+      "name": "Giovanni",
+      "kind": "boss",
+      "level": 50,
+      "location": "Radio Tower",
+      "unverified": true
+    },
+    {
+      "name": "Kimono Girls",
+      "kind": "boss",
+      "level": 50,
+      "location": "Ecruteak City"
+    },
+    {
+      "name": "Clair",
+      "kind": "gym",
+      "badge": 8,
+      "level": 50,
+      "location": "Blackthorn City"
+    },
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 53,
+      "location": "Victory Road"
+    },
+    {
+      "name": "Will",
+      "kind": "e4",
+      "level": 55,
+      "location": "Indigo Plateau"
+    },
+    {
+      "name": "Koga",
+      "kind": "e4",
+      "level": 55,
+      "location": "Indigo Plateau"
+    },
+    {
+      "name": "Bruno",
+      "kind": "e4",
+      "level": 55,
+      "location": "Indigo Plateau"
+    },
+    {
+      "name": "Karen",
+      "kind": "e4",
+      "level": 55,
+      "location": "Indigo Plateau"
+    },
+    {
+      "name": "Lance",
+      "kind": "champion",
+      "level": 60,
+      "location": "Indigo Plateau"
+    },
+    {
+      "name": "Silver",
+      "kind": "rival",
+      "level": 60,
+      "location": "Mt. Moon"
+    },
+    {
+      "name": "Brock",
+      "kind": "gym",
+      "badge": 9,
+      "level": 61,
+      "location": "Pewter City"
+    },
+    {
+      "name": "Misty",
+      "kind": "gym",
+      "badge": 10,
+      "level": 62,
+      "location": "Cerulean City"
+    },
+    {
+      "name": "Lt. Surge",
+      "kind": "gym",
+      "badge": 11,
+      "level": 63,
+      "location": "Vermilion City"
+    },
+    {
+      "name": "Janine",
+      "kind": "gym",
+      "badge": 12,
+      "level": 64,
+      "location": "Fuchsia City"
+    },
+    {
+      "name": "Erika",
+      "kind": "gym",
+      "badge": 13,
+      "level": 65,
+      "location": "Celadon City"
+    },
+    {
+      "name": "Sabrina",
+      "kind": "gym",
+      "badge": 14,
+      "level": 66,
+      "location": "Saffron City"
+    },
+    {
+      "name": "Blaine",
+      "kind": "gym",
+      "badge": 15,
+      "level": 68,
+      "location": "Cinnabar Island"
+    },
+    {
+      "name": "Blue",
+      "kind": "gym",
+      "badge": 16,
+      "level": 70,
+      "location": "Viridian City"
+    },
+    {
+      "name": "Red",
+      "kind": "boss",
+      "level": 94,
+      "location": "Mt. Silver"
+    }
+  ],
+  "routes": [
+    {
+      "name": "New Bark Town",
+      "loc": "New Bark Town",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/new_bark_town.md",
+      "encounters": [
+        {
+          "method": "Starter",
+          "species": [
+            "Chikorita",
+            "Cyndaquil",
+            "Totodile"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Rotom",
+            "Darkrai"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Shellder",
+            "Magikarp",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Chinchou",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Shellder",
+            "Lanturn",
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 29",
+      "loc": "Route 29",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_29.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidgey",
+            "Sentret",
+            "Starly",
+            "Rattata",
+            "Zigzagoon",
+            "Bidoof",
+            "Hoppip",
+            "Wurmple",
+            "Hoothoot",
+            "Poochyena",
+            "Furret",
+            "Raticate",
+            "Plusle",
+            "Minun"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 46",
+      "loc": "Route 46",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_46.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Geodude",
+            "Spearow",
+            "Spoink",
+            "Swablu",
+            "Rattata",
+            "Numel",
+            "Jigglypuff",
+            "Phanpy",
+            "Clefairy",
+            "Houndour",
+            "Shinx",
+            "Igglybuff",
+            "Graveler",
+            "Fearow"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cherrygrove City",
+      "loc": "Cherrygrove City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/cherrygrove_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Krabby",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Krabby",
+            "Finneon",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Lumineon",
+            "Kingler",
+            "Crawdaunt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 30",
+      "loc": "Route 30",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_30.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Eevee"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Ledyba",
+            "Taillow",
+            "Lotad",
+            "Seedot",
+            "Caterpie",
+            "Weedle",
+            "Kricketot",
+            "Surskit",
+            "Ralts",
+            "Metapod",
+            "Kakuna",
+            "Spinarak",
+            "Hoothoot",
+            "Lombre",
+            "Nuzleaf"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Lotad",
+            "Poliwhirl",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Poliwag",
+            "Goldeen",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Psyduck",
+            "Goldeen",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl",
+            "Seaking",
+            "Golduck"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mr. Pokémon's Egg",
+      "loc": "Mr. Pokémon (Egg)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Mr._Pok%C3%A9mon%27s_house",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Togepi"
+          ],
+          "note": "Egg - recorded by where you got it"
+        }
+      ]
+    },
+    {
+      "name": "Route 31",
+      "loc": "Route 31",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_31.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Ledyba",
+            "Bellsprout",
+            "Buizel",
+            "Shinx",
+            "Abra",
+            "Natu",
+            "Exeggcute",
+            "Psyduck",
+            "Metapod",
+            "Kakuna",
+            "Butterfree",
+            "Beedrill",
+            "Wurmple",
+            "Budew",
+            "Silcoon",
+            "Cascoon",
+            "Spinarak",
+            "Beautifly",
+            "Dustox"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Surskit",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Slowpoke",
+            "Tentacool",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Slowpoke",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dark Cave",
+      "loc": "Dark Cave",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/dark_cave_violet_side.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Registeel"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Teddiursa",
+            "Slugma",
+            "Wobbuffet",
+            "Ursaring",
+            "Quagsire",
+            "Golem",
+            "Geodude",
+            "Zubat",
+            "Bronzor",
+            "Makuhita",
+            "Sandshrew",
+            "Larvitar",
+            "Dunsparce",
+            "Chingling",
+            "Wynaut"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Larvitar"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Wooper",
+            "Gastrodon",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Goldeen",
+            "Barboach",
+            "Wooper"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Barboach",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seaking",
+            "Whiscash",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Dunsparce",
+            "Geodude"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Violet City",
+      "loc": "Violet City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/violet_city.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Bulbasaur",
+            "Charmander",
+            "Squirtle"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag",
+            "Staryu",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl",
+            "Staryu",
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sprout Tower",
+      "loc": "Sprout Tower",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/sprout_tower_2f.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Zigzagoon",
+            "Rattata",
+            "Pidgey",
+            "Bidoof",
+            "Starly",
+            "Meditite",
+            "Spinda",
+            "Chatot",
+            "Gastly",
+            "Bellsprout",
+            "Glameow",
+            "Stunky",
+            "Drifloon",
+            "Bibarel",
+            "Linoone"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 32",
+      "loc": "Route 32",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_32.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Mareep",
+            "Bellsprout",
+            "Nincada",
+            "Hoppip",
+            "Magnemite",
+            "Ekans",
+            "Pachirisu",
+            "Wooper",
+            "Drifloon",
+            "Flaaffy",
+            "Magneton"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Tentacool",
+            "Quagsire",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Psyduck",
+            "Tentacool",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Psyduck",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Qwilfish",
+            "Tentacruel",
+            "Golduck"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ruins of Alph",
+      "loc": "Ruins of Alph",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/ruins_of_alph.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Natu",
+            "Smeargle",
+            "Girafarig",
+            "Xatu",
+            "Togepi",
+            "Unown"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Dratini",
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Relicanth",
+            "Dragonair",
+            "Octillery"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Geodude",
+            "Nosepass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Union Cave",
+      "loc": "Union Cave",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/union_cave_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Zubat",
+            "Sandshrew",
+            "Geodude",
+            "Whismur",
+            "Makuhita",
+            "Machop",
+            "Aron",
+            "Cubone",
+            "Gible",
+            "Sandslash",
+            "Loudred",
+            "Onix",
+            "Bronzor",
+            "Bagon",
+            "Golbat",
+            "Steelix",
+            "Graveler",
+            "Sableye",
+            "Mawile",
+            "Machoke",
+            "Lickitung",
+            "Kangaskhan",
+            "Lickilicky",
+            "Exploud"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Shellos",
+            "Quagsire",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking",
+            "Whiscash",
+            "Krabby",
+            "Corsola",
+            "Kingler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 33",
+      "loc": "Route 33",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_33.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Croagunk",
+            "Ekans",
+            "Skorupi",
+            "Slakoth",
+            "Swablu",
+            "Aipom",
+            "Hoppip",
+            "Rhyhorn",
+            "Meowth",
+            "Lombre",
+            "Toxicroak",
+            "Drapion"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Slowpoke Well",
+      "loc": "SLOWPOKE Well",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/slowpoke_well_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Spiritomb"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Zubat",
+            "Slowpoke",
+            "Snorunt",
+            "Shellos",
+            "Shellder",
+            "Swinub",
+            "Gastly",
+            "Bronzor",
+            "Slowbro",
+            "Wynaut",
+            "Golbat",
+            "Haunter",
+            "Gastrodon",
+            "Piloswine",
+            "Bronzong",
+            "Wobbuffet",
+            "Glalie"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke",
+            "Slowbro"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Slowpoke",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach",
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash",
+            "Slowbro"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Azalea Town",
+      "loc": "Azalea Town",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Azalea_Town",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Spiritomb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ilex Forest",
+      "loc": "Ilex Forest",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/ilex_forest.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Celebi"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Shroomish",
+            "Ledyba",
+            "Pineco",
+            "Exeggcute",
+            "Buneary",
+            "Budew",
+            "Pikachu",
+            "Roselia",
+            "Beedrill",
+            "Butterfree",
+            "Wurmple",
+            "Dustox",
+            "Beautifly",
+            "Paras",
+            "Spinarak",
+            "Oddish",
+            "Venonat",
+            "Carnivine",
+            "Misdreavus",
+            "Murkrow",
+            "Pichu",
+            "Gloom",
+            "Venomoth"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwhirl",
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl",
+            "Gyarados",
+            "Poliwrath",
+            "Politoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 34",
+      "loc": "Route 34",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_34.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Drowzee",
+            "Gulpin",
+            "Electrike",
+            "Bonsly",
+            "Mime Jr.",
+            "Abra",
+            "Ditto",
+            "Snubbull",
+            "Kadabra",
+            "Manectric",
+            "Hypno",
+            "Ralts",
+            "Kirlia"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Kadabra"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Goldeen",
+            "Chinchou",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Chinchou",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seaking",
+            "Staryu",
+            "Lanturn",
+            "Starmie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Goldenrod City",
+      "loc": "Goldenrod City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Goldenrod_City",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Turtwig",
+            "Chimchar",
+            "Piplup",
+            "Castform",
+            "Spearow"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 35",
+      "loc": "Route 35",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_35.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Nidoran♀",
+            "Nidoran♂",
+            "Pidgeotto",
+            "Stunky",
+            "Glameow",
+            "Staravia",
+            "Ditto",
+            "Yanma",
+            "Illumise",
+            "Volbeat",
+            "Meowth",
+            "Noctowl",
+            "Skuntank",
+            "Purugly"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Illumise"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc",
+            "Magikarp",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Psyduck",
+            "Luvdisc",
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "National Park",
+      "loc": "National Park",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/national_park.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Treecko",
+            "Torchic",
+            "Mudkip"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Shaymin"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Metapod",
+            "Kakuna",
+            "Combee",
+            "Taillow",
+            "Nincada",
+            "Burmy",
+            "Scyther",
+            "Pinsir",
+            "Heracross",
+            "Kricketune",
+            "Sunkern",
+            "Poochyena",
+            "Butterfree",
+            "Beedrill",
+            "Weedle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 36",
+      "loc": "Route 36",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_36.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Sudowoodo"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Growlithe",
+            "Vulpix",
+            "Nidorina",
+            "Plusle",
+            "Minun",
+            "Nidorino",
+            "Combee",
+            "Staravia",
+            "Stantler",
+            "Noctowl",
+            "Vespiquen",
+            "Bonsly",
+            "Mime Jr."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 37",
+      "loc": "Route 37",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_37.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Growlithe",
+            "Vulpix",
+            "Nidorino",
+            "Ledian",
+            "Pidgeotto",
+            "Nidorina",
+            "Stantler",
+            "Zangoose",
+            "Seviper",
+            "Linoone",
+            "Ariados",
+            "Noctowl",
+            "Mightyena",
+            "Arcanine",
+            "Ninetales"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ecruteak City",
+      "loc": "Ecruteak City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/ecruteak_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Poliwhirl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Burned Tower",
+      "loc": "Burned Tower",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/burned_tower_1f.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Rattata",
+            "Koffing",
+            "Zigzagoon",
+            "Cubone",
+            "Magby",
+            "Grimer",
+            "Duskull",
+            "Shuppet",
+            "Chimecho",
+            "Raticate",
+            "Marowak",
+            "Linoone",
+            "Weezing",
+            "Magmar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bell Tower",
+      "loc": "Bell Tower",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/bell_tower_2f_3f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Ho-Oh"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Rattata",
+            "Zigzagoon",
+            "Golbat",
+            "Gastly",
+            "Duskull",
+            "Shuppet",
+            "Haunter",
+            "Linoone",
+            "Raticate",
+            "Ditto",
+            "Dusclops",
+            "Banette",
+            "Swablu",
+            "Natu",
+            "Bronzor",
+            "Altaria",
+            "Xatu",
+            "Claydol",
+            "Bronzong",
+            "Solrock",
+            "Lunatone",
+            "Gengar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 38",
+      "loc": "Route 38",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_38.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Doduo",
+            "Luxio",
+            "Magnemite",
+            "Mankey",
+            "Voltorb",
+            "Elekid",
+            "Miltank",
+            "Tauros",
+            "Farfetch’d",
+            "Cherubi",
+            "Meowth",
+            "Skitty",
+            "Dodrio",
+            "Electabuzz"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Farfetch’d"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 39",
+      "loc": "Route 39",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_39.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Raticate",
+            "Ponyta",
+            "Elekid",
+            "Mankey",
+            "Voltorb",
+            "Cherubi",
+            "Miltank",
+            "Tauros",
+            "Farfetch’d",
+            "Pidgeotto",
+            "Meowth",
+            "Skitty",
+            "Rapidash",
+            "Primeape"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Olivine City",
+      "loc": "Olivine City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/olivine_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Wingull",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Staryu",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Staryu",
+            "Chinchou",
+            "Lanturn",
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Whirl Islands",
+      "loc": "Whirl Islands",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/whirl_islands_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Lugia"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Krabby",
+            "Seel",
+            "Psyduck",
+            "Spheal",
+            "Golbat",
+            "Shellder",
+            "Staryu",
+            "Kingler",
+            "Dewgong",
+            "Golduck",
+            "Sealeo",
+            "Cloyster",
+            "Crobat",
+            "Starmie"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Horsea",
+            "Seadra"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seadra",
+            "Horsea",
+            "Kingdra"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 40",
+      "loc": "Route 40",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_40.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel",
+            "Phione"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Tentacool",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Finneon",
+            "Staryu",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Krabby",
+            "Corsola",
+            "Kingler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 41",
+      "loc": "Route 41",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_41.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Mantyke",
+            "Mantine",
+            "Tentacruel",
+            "Phione"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Tentacool",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Wailmer",
+            "Horsea",
+            "Chinchou",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seadra",
+            "Corsola",
+            "Lanturn",
+            "Wailord"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cianwood City",
+      "loc": "Cianwood City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/cianwood_city.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Pikachu",
+            "Shuckle"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Carvanha",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Clamperl",
+            "Carvanha"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Carvanha",
+            "Clamperl",
+            "Sharpedo"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Shuckle",
+            "Kingler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 47",
+      "loc": "Route 47",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_47.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Farfetch’d",
+            "Ditto",
+            "Miltank",
+            "Gloom",
+            "Weepinbell",
+            "Raticate",
+            "Fearow",
+            "Swellow",
+            "Venomoth",
+            "Noctowl",
+            "Yanma",
+            "Bellossom",
+            "Victreebel"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Altaria"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Seel",
+            "Spheal",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Shellder",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Shellder",
+            "Tentacool",
+            "Tentacruel",
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cliff Cave",
+      "loc": "Cliff Cave",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/the_cliff_cave.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Baltoy",
+            "Trapinch",
+            "Machoke",
+            "Kingler",
+            "Quagsire",
+            "Hippopotas",
+            "Steelix",
+            "Claydol",
+            "Hippowdon",
+            "Onix",
+            "Misdreavus"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Krabby",
+            "Graveler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 48",
+      "loc": "Route 48",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_48.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Farfetch’d",
+            "Tangela",
+            "Diglett",
+            "Gloom",
+            "Weepinbell",
+            "Girafarig",
+            "Tropius",
+            "Absol",
+            "Chansey",
+            "Kecleon",
+            "Happiny",
+            "Tangrowth",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Safari Zone",
+      "loc": "Safari Zone",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Johto_Safari_Zone",
+      "encounters": [],
+      "unverified": true
+    },
+    {
+      "name": "Route 42",
+      "loc": "Route 42",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_42.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Flaaffy",
+            "Fearow",
+            "Hippopotas",
+            "Cacnea",
+            "Arbok",
+            "Sandslash",
+            "Munchlax",
+            "Trapinch",
+            "Golbat",
+            "Tyrogue",
+            "Cacturne",
+            "Vibrava"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Carvanha",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Goldeen",
+            "Carvanha",
+            "Seaking",
+            "Sharpedo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Mortar",
+      "loc": "Mt. Mortar",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/mt_mortar_1f.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Tyrogue"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Regirock",
+            "Jirachi"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Rhyhorn",
+            "Lairon",
+            "Meditite",
+            "Marill",
+            "Azurill",
+            "Rhydon",
+            "Medicham",
+            "Hariyama",
+            "Clefairy",
+            "Lunatone",
+            "Solrock",
+            "Azumarill",
+            "Cleffa",
+            "Golem",
+            "Clefable",
+            "Machoke",
+            "Metang",
+            "Pupitar",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Solrock"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Barboach",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Goldeen",
+            "Barboach",
+            "Seaking",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lake of Rage",
+      "loc": "Lake of Rage",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/lake_of_rage.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Gyarados",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Feebas",
+            "Gyarados",
+            "Milotic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Team Rocket HQ",
+      "loc": "Team Rocket HQ",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Team_Rocket_HQ",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Electrode"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 43",
+      "loc": "Route 43",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_43.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidgeotto",
+            "Girafarig",
+            "Exeggcute",
+            "Kirlia",
+            "Swablu",
+            "Bibarel",
+            "Linoone",
+            "Manectric",
+            "Venomoth",
+            "Altaria",
+            "Happiny",
+            "Chansey"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 44",
+      "loc": "Route 44",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_44.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Lickitung",
+            "Butterfree",
+            "Beedrill",
+            "Beautifly",
+            "Skiploom",
+            "Nuzleaf",
+            "Cherrim",
+            "Altaria",
+            "Vespiquen",
+            "Tangrowth",
+            "Lickilicky",
+            "Combee",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Lotad",
+            "Poliwag",
+            "Poliwhirl",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Remoraid",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Gyarados",
+            "Octillery"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ice Path",
+      "loc": "Ice Path",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/ice_path_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Regice"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Golbat",
+            "Swinub",
+            "Snover",
+            "Spheal",
+            "Seel",
+            "Smoochum",
+            "Piloswine",
+            "Shellder",
+            "Delibird",
+            "Sealeo",
+            "Dewgong",
+            "Snorunt",
+            "Jynx",
+            "Glalie",
+            "Froslass",
+            "Sneasel",
+            "Mamoswine",
+            "Walrein"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blackthorn City",
+      "loc": "Blackthorn City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/blackthorn_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dragon's Den",
+      "loc": "Dragon’s Den",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Dragon%27s_Den",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp",
+            "Dratini",
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Dratini",
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Dratini",
+            "Gyarados",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 45",
+      "loc": "Route 45",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_45.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Graveler",
+            "Grumpig",
+            "Donphan",
+            "Camerupt",
+            "Torkoal",
+            "Gligar",
+            "Vibrava",
+            "Skarmory",
+            "Gliscor",
+            "Golem",
+            "Rhyhorn"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Rhydon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Dratini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 27",
+      "loc": "Route 27",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_27.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Doduo",
+            "Skiploom",
+            "Ponyta",
+            "Dodrio",
+            "Rapidash",
+            "Sandslash",
+            "Arbok",
+            "Wooper",
+            "Houndour",
+            "Jumpluff",
+            "Grumpig"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Luvdisc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tohjo Falls",
+      "loc": "Tohjo Falls",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/tohjo_falls.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Raticate",
+            "Azumarill",
+            "Slowbro",
+            "Golbat",
+            "Dewgong",
+            "Bronzong",
+            "Quagsire",
+            "Crobat",
+            "Azurill",
+            "Chingling"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Goldeen",
+            "Slowpoke",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Goldeen",
+            "Gyarados",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 26",
+      "loc": "Route 26",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_26.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Dodrio",
+            "Skiploom",
+            "Rapidash",
+            "Magneton",
+            "Kangaskhan",
+            "Sandslash",
+            "Arbok",
+            "Quagsire",
+            "Houndoom",
+            "Jumpluff",
+            "Granbull"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Lanturn",
+            "Luvdisc",
+            "Tentacruel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "loc": "Victory Road",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/victory_road_1f.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Golbat",
+            "Graveler",
+            "Rhydon",
+            "Ursaring",
+            "Donphan",
+            "Marowak",
+            "Steelix",
+            "Bronzong",
+            "Crobat",
+            "Golem",
+            "Chimecho",
+            "Machoke",
+            "Hariyama",
+            "Lairon",
+            "Loudred",
+            "Medicham",
+            "Magneton",
+            "Venomoth",
+            "Kadabra",
+            "Exploud",
+            "Aggron",
+            "Mawile",
+            "Sableye",
+            "Gabite",
+            "Metang",
+            "Alakazam"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Geodude",
+            "Graveler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Vermilion City",
+      "loc": "Vermilion City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/vermilion_city.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Latias",
+            "Latios"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Chinchou",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Shellder",
+            "Tentacruel",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Diglett",
+            "Shuckle"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 6",
+      "loc": "Route 6",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_66.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidgeotto",
+            "Kadabra",
+            "Raticate",
+            "Weepinbell",
+            "Cherrim",
+            "Persian",
+            "Gloom",
+            "Whismur",
+            "Linoone",
+            "Buizel",
+            "Bidoof"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp",
+            "Poliwhirl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Saffron City",
+      "loc": "Saffron City",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Saffron_City",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Chikorita",
+            "Cyndaquil",
+            "Totodile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 7",
+      "loc": "Route 7",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_77.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Weepinbell",
+            "Pidgeotto",
+            "Staravia",
+            "Growlithe",
+            "Vulpix",
+            "Jigglypuff",
+            "Raticate",
+            "Kadabra",
+            "Gloom",
+            "Houndour",
+            "Persian",
+            "Houndoom",
+            "Bellossom",
+            "Linoone",
+            "Bibarel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celadon City",
+      "loc": "Celadon City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/celadon_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Grimer",
+            "Muk"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 16",
+      "loc": "Route 16",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_16.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Grimer",
+            "Gulpin",
+            "Skorupi",
+            "Muk",
+            "Magcargo",
+            "Drapion",
+            "Ninjask",
+            "Swalot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 17",
+      "loc": "Route 17",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_17.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Grimer",
+            "Gulpin",
+            "Fearow",
+            "Muk",
+            "Magcargo",
+            "Dodrio",
+            "Misdreavus",
+            "Swalot",
+            "Mismagius",
+            "Dusclops",
+            "Drifblim"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 18",
+      "loc": "Route 18",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_18.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Grimer",
+            "Fearow",
+            "Gulpin",
+            "Muk",
+            "Magcargo",
+            "Dodrio",
+            "Murkrow",
+            "Ninjask",
+            "Swalot",
+            "Honchkrow"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fuchsia City",
+      "loc": "Fuchsia City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/fuchsia_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 15",
+      "loc": "Route 15",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_15.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Nidorino",
+            "Nidorina",
+            "Swellow",
+            "Skiploom",
+            "Chansey",
+            "Venomoth",
+            "Jumpluff",
+            "Ditto"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 14",
+      "loc": "Route 14",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_14.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Nidorina",
+            "Nidorino",
+            "Swellow",
+            "Skiploom",
+            "Chansey",
+            "Venomoth",
+            "Jumpluff",
+            "Bonsly",
+            "Mime Jr."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 13",
+      "loc": "Route 13",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_13.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Nidorina",
+            "Nidorino",
+            "Swellow",
+            "Skiploom",
+            "Farfetch’d",
+            "Quagsire",
+            "Noctowl",
+            "Jumpluff",
+            "Bonsly",
+            "Mime Jr."
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Chansey"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke",
+            "Slowbro"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag",
+            "Goldeen",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seadra",
+            "Poliwhirl",
+            "Qwilfish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 12",
+      "loc": "Route 12",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_12.md",
+      "encounters": [
+        {
+          "method": "Swarm",
+          "species": [
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Slowpoke",
+            "Slowbro"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag",
+            "Goldeen",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seadra",
+            "Poliwhirl",
+            "Qwilfish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 8",
+      "loc": "Route 8",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_8.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Growlithe",
+            "Vulpix",
+            "Kadabra",
+            "Xatu",
+            "Staravia",
+            "Haunter",
+            "Banette",
+            "Arcanine",
+            "Alakazam",
+            "Duskull",
+            "Shuppet"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 5",
+      "loc": "Route 5",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_5.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidgeotto",
+            "Raticate",
+            "Kadabra",
+            "Jigglypuff",
+            "Machop",
+            "Meditite",
+            "Weepinbell",
+            "Chatot",
+            "Mightyena",
+            "Persian",
+            "Medicham",
+            "Staravia",
+            "Swellow"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 9",
+      "loc": "Route 9",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_99.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Primeape",
+            "Fearow",
+            "Arbok",
+            "Nidorino",
+            "Nidorina",
+            "Marowak",
+            "Nidoqueen",
+            "Nidoking",
+            "Kangaskhan"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Flaaffy"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 10",
+      "loc": "Route 10",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_10.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Zapdos"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Luxio",
+            "Electrode",
+            "Flaaffy",
+            "Raticate",
+            "Manectric",
+            "Electabuzz",
+            "Pikachu",
+            "Luxray",
+            "Ampharos",
+            "Pichu",
+            "Elekid"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Fearow",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Chinchou",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 24",
+      "loc": "Route 24",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_24.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Weepinbell",
+            "Kirlia",
+            "Skiploom",
+            "Staravia",
+            "Pidgeotto",
+            "Roselia",
+            "Surskit",
+            "Gloom",
+            "Mightyena",
+            "Noctowl",
+            "Jumpluff"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Hoppip",
+            "Goldeen",
+            "Skiploom",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Staryu",
+            "Seaking",
+            "Dratini",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 25",
+      "loc": "Route 25",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_25.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Suicune"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Sunkern",
+            "Buneary",
+            "Vigoroth",
+            "Combee",
+            "Weepinbell",
+            "Exeggcute",
+            "Venomoth",
+            "Sunflora",
+            "Lopunny",
+            "Venonat",
+            "Slakoth"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Lairon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Hoppip",
+            "Goldeen",
+            "Skiploom",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Staryu",
+            "Seaking",
+            "Dratini",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cerulean City",
+      "loc": "Cerulean City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/cerulean_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Hoppip",
+            "Goldeen",
+            "Skiploom",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Staryu",
+            "Seaking",
+            "Dratini",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rock Tunnel",
+      "loc": "Rock Tunnel",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/rock_tunnel_1f.md",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Lairon",
+            "Makuhita",
+            "Cubone",
+            "Ditto",
+            "Mankey",
+            "Magnemite",
+            "Hariyama",
+            "Magneton",
+            "Absol",
+            "Kangaskhan",
+            "Marowak",
+            "Primeape",
+            "Onix",
+            "Aggron",
+            "Steelix"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Nosepass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 4",
+      "loc": "Route 4",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_4.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Raticate",
+            "Arbok",
+            "Purugly",
+            "Skuntank",
+            "Jigglypuff",
+            "Wigglytuff",
+            "Sandslash"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 11",
+      "loc": "Route 11",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_11.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Snorlax"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Hypno",
+            "Raticate",
+            "Plusle",
+            "Minun",
+            "Linoone",
+            "Luxray",
+            "Tangela",
+            "Munchlax"
+          ]
+        }
+      ],
+      "unverified": true
+    },
+    {
+      "name": "Diglett's Cave",
+      "loc": "DIGLETT’s Cave",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Diglett%27s_Cave",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Diglett",
+            "Hippopotas",
+            "Dugtrio",
+            "Hippowdon",
+            "Dunsparce"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 3",
+      "loc": "Route 3",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_3.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Deoxys"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Staravia",
+            "Pidgeotto",
+            "Primeape",
+            "Nidorina",
+            "Nidorino",
+            "Jigglypuff",
+            "Noctowl",
+            "Wigglytuff",
+            "Staraptor",
+            "Growlithe",
+            "Vulpix"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Spinda"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Moon",
+      "loc": "Mt. Moon",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/mt_moon_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Cresselia"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Golbat",
+            "Clefairy",
+            "Graveler",
+            "Sandslash",
+            "Parasect",
+            "Chimecho",
+            "Crobat",
+            "Golem",
+            "Solrock",
+            "Lunatone",
+            "Clefable"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Poliwhirl",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Viridian Forest",
+      "loc": "Viridian Forest",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/viridian_forest.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Mew"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Weepinbell",
+            "Gloom",
+            "Nuzleaf",
+            "Ledian",
+            "Scyther",
+            "Pinsir",
+            "Wormadam",
+            "Mothim",
+            "Tropius",
+            "Parasect",
+            "Carnivine",
+            "Ariados",
+            "Murkrow",
+            "Misdreavus",
+            "Shiftry",
+            "Vileplume",
+            "Ambipom",
+            "Raichu"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Heracross"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 2",
+      "loc": "Route 2",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_2_north.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Butterfree",
+            "Beedrill",
+            "Ledian",
+            "Pidgeotto",
+            "Pachirisu",
+            "Cherrim",
+            "Ariados",
+            "Noctowl",
+            "Yanma",
+            "Pidgeot",
+            "Sunkern",
+            "Budew",
+            "Beautifly",
+            "Dustox",
+            "Staravia",
+            "Bibarel",
+            "Pikachu",
+            "Burmy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Viridian City",
+      "loc": "Viridian City",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/viridian_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Goldeen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 1",
+      "loc": "Route 1",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_1.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidgey",
+            "Rattata",
+            "Sentret",
+            "Zigzagoon",
+            "Bidoof",
+            "Starly",
+            "Pidgeotto",
+            "Raticate",
+            "Furret",
+            "Staravia",
+            "Hoothoot",
+            "Ponyta",
+            "Shinx",
+            "Noctowl",
+            "Rapidash",
+            "Luxio",
+            "Staraptor",
+            "Bibarel",
+            "Skiploom"
+          ]
+        },
+        {
+          "method": "Swarm",
+          "species": [
+            "Linoone"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pallet Town",
+      "loc": "Pallet Town",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/pallet_town.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Marill"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Finneon"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Staryu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 21",
+      "loc": "Route 21",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_21.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Mr. Mime",
+            "Raticate",
+            "Pelipper",
+            "Gastrodon",
+            "Tangrowth",
+            "Floatzel",
+            "Lickitung"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Wailmer",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Chinchou",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Shellder",
+            "Tentacruel",
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cinnabar Island",
+      "loc": "Cinnabar Island",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/cinnabar_island.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Moltres",
+            "Heatran"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Tentacruel",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Tentacool",
+            "Chinchou",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Shellder",
+            "Tentacruel",
+            "Lanturn"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 20",
+      "loc": "Route 20",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_20.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Wingull",
+            "Pelipper",
+            "Tentacruel",
+            "Wailord"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Finneon",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Lumineon",
+            "Seaking",
+            "Huntail",
+            "Gorebyss"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seafoam Islands",
+      "loc": "Seafoam Islands",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/seafoam_islands_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Articuno"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Zubat",
+            "Psyduck",
+            "Slowpoke",
+            "Golbat",
+            "Staryu",
+            "Golduck",
+            "Slowbro",
+            "Seel",
+            "Piloswine",
+            "Snorunt",
+            "Glalie",
+            "Froslass",
+            "Kingler",
+            "Dewgong",
+            "Sealeo",
+            "Walrein",
+            "Mamoswine",
+            "Slowking",
+            "Delibird",
+            "Sneasel",
+            "Jynx",
+            "Weavile",
+            "Lapras",
+            "Crobat"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Spheal",
+            "Tentacool",
+            "Staryu",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Horsea",
+            "Krabby"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Krabby",
+            "Horsea",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seadra",
+            "Shellder",
+            "Kingler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 19",
+      "loc": "Route 19",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_19.md",
+      "encounters": [
+        {
+          "method": "Swarm",
+          "species": [
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Wingull",
+            "Pelipper",
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Finneon",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Lumineon",
+            "Seaking",
+            "Huntail",
+            "Gorebyss"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Kingler",
+            "Krabby"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 22",
+      "loc": "Route 22",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_22.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Dodrio",
+            "Raticate",
+            "Primeape",
+            "Rapidash",
+            "Poliwhirl",
+            "Lombre",
+            "Nuzleaf"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Buizel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl",
+            "Politoed"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 28",
+      "loc": "Route 28",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/route_28.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Ponyta",
+            "Donphan",
+            "Ursaring",
+            "Rapidash",
+            "Manectric",
+            "Dodrio",
+            "Quagsire",
+            "Sneasel",
+            "Tangrowth",
+            "Arbok"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwag",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Luvdisc",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc",
+            "Poliwag",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwag",
+            "Magikarp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Silver",
+      "loc": "Mt. Silver",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/mt_silver_outside.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Manectric",
+            "Dodrio",
+            "Donphan",
+            "Ursaring",
+            "Rapidash",
+            "Dusclops",
+            "Quagsire",
+            "Sneasel",
+            "Tangrowth",
+            "Arbok"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwhirl",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Luvdisc",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc",
+            "Poliwag",
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Poliwhirl",
+            "Luvdisc",
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Silver Cave",
+      "loc": "Mt. Silver Cave",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/mt_silver_1f_entrance_room.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Regigigas"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Phanpy",
+            "Teddiursa",
+            "Donphan",
+            "Ursaring",
+            "Quagsire",
+            "Magmar",
+            "Larvitar",
+            "Graveler",
+            "Golbat",
+            "Golduck",
+            "Misdreavus",
+            "Pupitar",
+            "Abomasnow",
+            "Medicham",
+            "Loudred",
+            "Sneasel",
+            "Piloswine",
+            "Snover",
+            "Absol",
+            "Weavile",
+            "Mamoswine",
+            "Onix",
+            "Gligar",
+            "Lairon",
+            "Machoke",
+            "Vibrava",
+            "Skarmory",
+            "Gliscor",
+            "Flygon",
+            "Parasect",
+            "Shelgon",
+            "Bagon",
+            "Paras",
+            "Steelix",
+            "Rhydon",
+            "Rhyperior",
+            "Magneton",
+            "Mawile",
+            "Sableye",
+            "Solrock",
+            "Dusclops",
+            "Lunatone",
+            "Magnezone",
+            "Gabite",
+            "Bronzong",
+            "Machamp"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Golbat",
+            "Seadra",
+            "Horsea",
+            "Seaking",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Goldeen",
+            "Krabby",
+            "Corphish",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Krabby",
+            "Corphish",
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Seaking",
+            "Kingler",
+            "Crawdaunt",
+            "Goldeen",
+            "Magikarp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Embedded Tower",
+      "loc": "Embedded Tower",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Embedded_Tower",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Kyogre",
+            "Groudon",
+            "Rayquaza"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sinjoh Ruins",
+      "loc": "Sinjoh Ruins",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sinjoh_Ruins",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Uxie",
+            "Mesprit",
+            "Azelf",
+            "Dialga",
+            "Palkia",
+            "Giratina",
+            "Arceus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cliff Edge Gate",
+      "loc": "Cliff Edge Gate",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Cliff_Edge_Gate",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cerulean Cave",
+      "loc": "Cerulean Cave",
+      "url": "https://github.com/alaspoorhenry/sacred-gold-wiki/blob/master/docs/wild_pokemon/cerulean_cave_1f.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Mewtwo"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Golbat",
+            "Graveler",
+            "Sandslash",
+            "Gloom",
+            "Weepinbell",
+            "Venomoth",
+            "Parasect",
+            "Ditto",
+            "Haunter",
+            "Kadabra",
+            "Machoke",
+            "Electrode",
+            "Wobbuffet",
+            "Bronzong",
+            "Magneton",
+            "Hypno",
+            "Arbok",
+            "Rapidash",
+            "Raichu",
+            "Exploud",
+            "Alakazam",
+            "Porygon",
+            "Rhyhorn",
+            "Rhydon",
+            "Solrock",
+            "Lunatone",
+            "Dodrio",
+            "Marowak",
+            "Wigglytuff",
+            "Chansey",
+            "Rhyperior",
+            "Lickitung",
+            "Dusclops",
+            "Chimecho",
+            "Banette",
+            "Magcargo",
+            "Magmar",
+            "Electabuzz",
+            "Steelix",
+            "Dusknoir",
+            "Lickilicky",
+            "Clefairy"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Golduck",
+            "Slowbro",
+            "Psyduck",
+            "Gyarados",
+            "Tentacruel",
+            "Lanturn",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Goldeen",
+            "Poliwag",
+            "Magikarp",
+            "Whiscash",
+            "Lumineon",
+            "Seadra",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Krabby",
+            "Slowbro",
+            "Seadra",
+            "Seaking",
+            "Poliwag",
+            "Poliwhirl",
+            "Gyarados",
+            "Lumineon",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rock Smash",
+          "species": [
+            "Nosepass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Riley's Egg",
+      "loc": "Riley (Egg)",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Riley",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Riolu"
+          ],
+          "note": "Egg"
+        }
+      ]
+    }
+  ]
+}

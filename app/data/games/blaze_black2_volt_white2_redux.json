@@ -1,0 +1,3902 @@
+{
+  "id": "blaze_black2_volt_white2_redux",
+  "name": "Blaze Black 2 / Volt White 2 Redux",
+  "base": "B2W2",
+  "version_note": "Redux v1.4.1. Level caps are Challenge Mode (highest level on each mandatory boss team, from the Redux wiki level-cap list; optional Hoenn leaders/Subway Bosses omitted). Normal Mode gym caps for reference: Cheren 13, Roxie 20, Burgh 27, Elesa 36, Clay 43, Skyla 52, Drayden 60, Marlon 64, Ghetsis 68, Elite Four 74, Iris 75. Lenora & Hawes is a Challenge-Mode-only double battle. Encounters from the Redux wiki wild-area pages (seasons merged); route order follows the wiki Nuzlocke split table, then postgame areas. Route 8 and Moor of Icirrus share one wiki table.",
+  "docs": [
+    {
+      "label": "Redux Wiki (SmilingZero)",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/"
+    },
+    {
+      "label": "Redux Wiki: Nuzlocke info & encounter splits",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/nuzlocke/"
+    },
+    {
+      "label": "Redux Wiki: Gift Pokémon & special encounters",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/giftPokemon/"
+    },
+    {
+      "label": "Redux Wiki: Legendary guide",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/legendary/"
+    },
+    {
+      "label": "Redux Wiki: Pokémon League (trainers)",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/trainers/thepok%C3%A9monleague/"
+    },
+    {
+      "label": "Redux Wiki source (GitHub)",
+      "url": "https://github.com/SmilingZero/BlazeBlack2ReduxWiki"
+    }
+  ],
+  "level_caps": [
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 11,
+      "location": "Floccesy Ranch"
+    },
+    {
+      "name": "Cheren",
+      "kind": "gym",
+      "badge": 1,
+      "level": 14,
+      "location": "Aspertia City"
+    },
+    {
+      "name": "Roxie",
+      "kind": "gym",
+      "badge": 2,
+      "level": 21,
+      "location": "Virbank City"
+    },
+    {
+      "name": "Brycen",
+      "kind": "boss",
+      "level": 23,
+      "location": "Virbank City"
+    },
+    {
+      "name": "Burgh",
+      "kind": "gym",
+      "badge": 3,
+      "level": 29,
+      "location": "Castelia City"
+    },
+    {
+      "name": "Colress",
+      "kind": "boss",
+      "level": 30,
+      "location": "Route 4"
+    },
+    {
+      "name": "Lenora & Hawes",
+      "kind": "boss",
+      "level": 33,
+      "location": "Nimbasa City"
+    },
+    {
+      "name": "Elesa",
+      "kind": "gym",
+      "badge": 4,
+      "level": 38,
+      "location": "Nimbasa City"
+    },
+    {
+      "name": "Charles",
+      "kind": "boss",
+      "level": 39,
+      "location": "Route 5"
+    },
+    {
+      "name": "Rood",
+      "kind": "boss",
+      "level": 41,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "Clay",
+      "kind": "gym",
+      "badge": 5,
+      "level": 45,
+      "location": "Driftveil City"
+    },
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 47,
+      "location": "Route 6"
+    },
+    {
+      "name": "Colress",
+      "kind": "boss",
+      "level": 53,
+      "location": "Twist Mountain"
+    },
+    {
+      "name": "Skyla",
+      "kind": "gym",
+      "badge": 6,
+      "level": 55,
+      "location": "Mistralton City"
+    },
+    {
+      "name": "Bianca",
+      "kind": "boss",
+      "level": 56,
+      "location": "Reversal Mountain"
+    },
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 58,
+      "location": "Undella Town"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 60,
+      "location": "Lacunosa Town"
+    },
+    {
+      "name": "Benga",
+      "kind": "boss",
+      "level": 62,
+      "location": "Route 12"
+    },
+    {
+      "name": "Drayden",
+      "kind": "gym",
+      "badge": 7,
+      "level": 64,
+      "location": "Opelucid City"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 64,
+      "location": "Opelucid City"
+    },
+    {
+      "name": "Marlon",
+      "kind": "gym",
+      "badge": 8,
+      "level": 68,
+      "location": "Humilau City"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 68,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Zinzolin",
+      "kind": "boss",
+      "level": 70,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Colress",
+      "kind": "boss",
+      "level": 70,
+      "location": "Plasma Frigate"
+    },
+    {
+      "name": "Ghetsis",
+      "kind": "boss",
+      "level": 72,
+      "location": "Giant Chasm"
+    },
+    {
+      "name": "Lance",
+      "kind": "boss",
+      "level": 76,
+      "location": "Victory Road"
+    },
+    {
+      "name": "Hugh",
+      "kind": "rival",
+      "level": 77,
+      "location": "Victory Road"
+    },
+    {
+      "name": "Shauntal",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Grimsley",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Caitlin",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Marshal",
+      "kind": "e4",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Iris",
+      "kind": "champion",
+      "level": 79,
+      "location": "Pokémon League"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Aspertia City",
+      "loc": "Aspertia City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Aspertia_City/",
+      "encounters": [
+        {
+          "method": "Starter",
+          "species": [
+            "Snivy",
+            "Tepig",
+            "Oshawott"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Ducklett",
+            "Surskit"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Surskit",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Ducklett",
+            "Surskit",
+            "Remoraid",
+            "Feebas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 19",
+      "loc": "Route 19",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_19/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Patrat",
+            "Purrloin",
+            "Starly",
+            "Pidgey",
+            "Kricketot",
+            "Sentret",
+            "Venonat",
+            "Bidoof",
+            "Ledyba",
+            "Hoppip"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Surskit"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Basculin",
+            "Surskit",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Surskit",
+            "Azumarill",
+            "Basculin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Floccesy Town",
+      "loc": "Floccesy Town",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/giftPokemon/#elemental-monkey-gift",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Pansage",
+            "Pansear",
+            "Panpour"
+          ],
+          "note": "Elemental Monkey gift: the one weak to your starter"
+        }
+      ]
+    },
+    {
+      "name": "Route 20",
+      "loc": "Route 20",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_20/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pidove",
+            "Sewaddle",
+            "Cubone",
+            "Lotad",
+            "Seedot",
+            "Bellsprout",
+            "Ralts",
+            "Shroomish",
+            "Mankey",
+            "Bagon",
+            "Meowth",
+            "Cherubi",
+            "Swinub",
+            "Vanillite"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Sunkern",
+            "Venipede",
+            "Wurmple",
+            "Caterpie",
+            "Weedle",
+            "Sewaddle",
+            "Bonsly",
+            "Mime Jr.",
+            "Shroomish",
+            "Budew",
+            "Bagon",
+            "Cherubi",
+            "Swinub",
+            "Vanillite"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Azurill",
+            "Surskit",
+            "Dratini",
+            "Dragonair",
+            "Seel",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Basculin",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Surskit",
+            "Marill",
+            "Dratini",
+            "Basculin",
+            "Seel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Floccesy Ranch",
+      "loc": "Floccesy Ranch",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Floccesy_Ranch/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Pichu",
+            "Igglybuff",
+            "Teddiursa",
+            "Slugma",
+            "Tyrogue",
+            "Smoochum",
+            "Elekid",
+            "Magby",
+            "Carvanha",
+            "Spheal",
+            "Budew",
+            "Munna",
+            "Blitzle",
+            "Vanillite",
+            "Litwick",
+            "Elgyem",
+            "Cubchoo"
+          ],
+          "note": "Random baby Pokémon Egg from the Daycare Woman"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Lillipup",
+            "Azurill",
+            "Machop",
+            "Mareep",
+            "Riolu",
+            "Ponyta",
+            "Psyduck",
+            "Taillow",
+            "Poochyena",
+            "Houndour"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Teddiursa",
+            "Happiny",
+            "Togepi"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Poliwag",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Magikarp",
+            "Basculin",
+            "Goldeen",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Azumarill",
+            "Herdier",
+            "Quagsire",
+            "Swellow",
+            "Zebstrika",
+            "Watchog",
+            "Dunsparce",
+            "Ponyta",
+            "Houndour",
+            "Miltank",
+            "Tauros"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virbank City",
+      "loc": "Virbank City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Virbank_City/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Bulbasaur",
+            "Charmander",
+            "Squirtle",
+            "Meditite"
+          ],
+          "note": "Kanto starter from the Juggler (house by the Gym); Meditite Egg from Brawly after beating him"
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Krabby",
+            "Horsea",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Jellicent",
+            "Tentacruel",
+            "Krabby",
+            "Chinchou",
+            "Horsea",
+            "Finneon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virbank Complex",
+      "loc": "Virbank Complex",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Virbank_Complex_-_Outside/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Spearow",
+            "Ekans",
+            "Electrike",
+            "Zigzagoon",
+            "Nidoran♂",
+            "Nidoran♀",
+            "Shellos",
+            "Makuhita",
+            "Tyrogue",
+            "Buizel",
+            "Magnemite",
+            "Growlithe",
+            "Voltorb",
+            "Elekid",
+            "Magby",
+            "Croagunk",
+            "Shinx",
+            "Wooper",
+            "Pawniard",
+            "Klink"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Croagunk",
+            "Growlithe",
+            "Voltorb",
+            "Elekid",
+            "Magby",
+            "Koffing",
+            "Shinx",
+            "Magnemite",
+            "Slugma",
+            "Pichu"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Voltorb",
+            "Porygon",
+            "Castform",
+            "Beldum"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Tentacool"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Qwilfish",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Corphish",
+            "Qwilfish",
+            "Finneon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castelia City",
+      "loc": "Castelia City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Castelia_City_Gardens/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Eevee",
+            "Chikorita",
+            "Cyndaquil",
+            "Totodile",
+            "Bonsly",
+            "Mime Jr.",
+            "Glameow",
+            "Stunky"
+          ],
+          "note": "Eevee from Amanita (Easy/Normal only; postgame on Challenge Mode); Johto starter from the Juggler (Battle Company top floor); Random Sinnoh Egg after clearing the Battle Company"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Eevee",
+            "Munna",
+            "Buneary",
+            "Snubbull",
+            "Skitty",
+            "Roselia",
+            "Burmy",
+            "Abra"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Roselia",
+            "Oddish",
+            "Snubbull",
+            "Skitty",
+            "Butterfree",
+            "Beedrill",
+            "Jigglypuff",
+            "Abra"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Liberty Garden",
+      "loc": "Liberty Garden",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/legendary/#the-victory-pokemon-victini",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Victini"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 4",
+      "loc": "Route 4",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_4/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Mandibuzz",
+            "Braviary"
+          ],
+          "note": "Blaze Black 2 only: Mandibuzz; Volt White 2 only: Braviary"
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Dwebble",
+            "Darumaka",
+            "Sandile",
+            "Scraggy",
+            "Numel",
+            "Sandshrew",
+            "Hippopotas",
+            "Cacnea",
+            "Elgyem",
+            "Trapinch"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Frillish"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Relicanth",
+            "Luvdisc",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Relicanth",
+            "Luvdisc",
+            "Clamperl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castelia Sewers",
+      "loc": "Castelia Sewers",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Castelia_Sewers/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Grimer",
+            "Koffing",
+            "Rattata",
+            "Zubat",
+            "Gulpin",
+            "Trubbish",
+            "Spinarak",
+            "Gastly",
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Grimer",
+            "Stunfisk",
+            "Palpitoad"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Grimer",
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Palpitoad",
+            "Seismitoad",
+            "Muk",
+            "Grimer"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relic Passage",
+      "loc": "Relic Passage",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Relic_Passage/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Rhyhorn",
+            "Geodude",
+            "Timburr",
+            "Whismur",
+            "Woobat",
+            "Paras",
+            "Roggenrola",
+            "Clefairy",
+            "Gible",
+            "Larvitar",
+            "Boldore",
+            "Gurdurr",
+            "Loudred",
+            "Graveler",
+            "Meditite",
+            "Parasect",
+            "Machoke",
+            "Mawile",
+            "Sableye",
+            "Gabite",
+            "Pupitar",
+            "Swoobat"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Diglett",
+            "Onix",
+            "Nincada",
+            "Aron",
+            "Drilbur",
+            "Dugtrio",
+            "Excadrill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Basculin",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellos",
+            "Basculin",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Desert Resort",
+      "loc": "Desert Resort",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Desert_Resort/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Scraggy",
+            "Darumaka",
+            "Sandile",
+            "Vullaby",
+            "Rufflet",
+            "Sandshrew",
+            "Cacnea",
+            "Numel",
+            "Trapinch",
+            "Elgyem"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Dwebble",
+            "Darumaka",
+            "Sigilyph",
+            "Maractus",
+            "Drifloon",
+            "Sandile",
+            "Hippopotas",
+            "Skarmory",
+            "Trapinch",
+            "Skorupi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Relic Castle",
+      "loc": "Relic Castle",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Relic_Castle/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Omanyte",
+            "Kabuto",
+            "Lileep",
+            "Anorith",
+            "Cranidos",
+            "Shieldon",
+            "Tirtouga",
+            "Archen"
+          ],
+          "note": "Random fossil from Roark, revived on the upper floor"
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Volcarona"
+          ],
+          "note": "Gift Pokémon doc places the Volcarona encounter in the Relic Passage back chambers; wild-area page lists it here"
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Baltoy",
+            "Yamask",
+            "Elgyem",
+            "Numel",
+            "Bronzor",
+            "Golett",
+            "Chingling",
+            "Cubone",
+            "Onix",
+            "Litwick",
+            "Krokorok",
+            "Unown",
+            "Lileep",
+            "Anorith",
+            "Omanyte",
+            "Kabuto",
+            "Cofagrigus",
+            "Cranidos",
+            "Shieldon",
+            "Tirtouga",
+            "Archen",
+            "Aerodactyl",
+            "Darmanitan",
+            "Claydol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Anville Town",
+      "loc": "Anville Town",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/giftPokemon/#treeko-torchic-or-mudkip",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Treecko",
+            "Torchic",
+            "Mudkip"
+          ],
+          "note": "Hoenn starter from the Juggler"
+        }
+      ]
+    },
+    {
+      "name": "Route 16",
+      "loc": "Route 16",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_16/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Stunky",
+            "Glameow",
+            "Drowzee",
+            "Hoothoot",
+            "Shroomish",
+            "Tympole",
+            "Minccino",
+            "Pineco"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Sawk",
+            "Throh",
+            "Drowzee",
+            "Lickitung",
+            "Chatot",
+            "Noctowl",
+            "Illumise",
+            "Volbeat"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Cinccino",
+            "Lickilicky"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lostlorn Forest",
+      "loc": "Lostlorn Forest",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Lostlorn_Forest/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Combee",
+            "Exeggcute",
+            "Pinsir",
+            "Slakoth",
+            "Carnivine",
+            "Roselia",
+            "Heracross",
+            "Murkrow",
+            "Scyther",
+            "Misdreavus"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Combee",
+            "Exeggcute",
+            "Murkrow",
+            "Misdreavus",
+            "Vigoroth",
+            "Carnivine",
+            "Heracross",
+            "Pinsir",
+            "Scyther",
+            "Breloom"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Pansage",
+            "Pansear",
+            "Panpour",
+            "Vespiquen",
+            "Nidorina",
+            "Nidorino",
+            "Roserade"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Psyduck",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Pansage",
+            "Pansear",
+            "Panpour",
+            "Burmy",
+            "Heracross",
+            "Pinsir",
+            "Goldeen",
+            "Exeggcute",
+            "Bulbasaur",
+            "Treecko",
+            "Scyther"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 5",
+      "loc": "Route 5",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_5/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Ponyta",
+            "Doduo",
+            "Blitzle",
+            "Natu",
+            "Plusle",
+            "Minun",
+            "Bouffalant",
+            "Pachirisu"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Solosis",
+            "Gothita",
+            "Ponyta",
+            "Stantler",
+            "Blitzle",
+            "Farfetch’d",
+            "Miltank",
+            "Bouffalant",
+            "Pikachu",
+            "Smeargle"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Stantler"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Pachirisu",
+            "Liepard",
+            "Minccino",
+            "Sigilyph",
+            "Nidorina",
+            "Nidorino",
+            "Gothorita",
+            "Duosion",
+            "Squirtle",
+            "Totodile",
+            "Stantler"
+          ],
+          "note": "Stantler is a guaranteed grotto encounter during the Hidden Grotto demonstration"
+        }
+      ]
+    },
+    {
+      "name": "Driftveil Drawbridge",
+      "loc": "Driftveil Drawbridge",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Driftveil_Drawbridge,_Charizard_Bridge/",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Ducklett",
+            "Hoppip",
+            "Swablu"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Driftveil City",
+      "loc": "Driftveil City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/giftPokemon/#turtwig-chimchar-or-piplup",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Turtwig",
+            "Chimchar",
+            "Piplup",
+            "Zorua"
+          ],
+          "note": "Sinnoh starter from the Juggler; N's Zorua from Rood (Plasma safehouse)"
+        }
+      ]
+    },
+    {
+      "name": "Route 6",
+      "loc": "Route 6",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_6/",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Corsola"
+          ],
+          "note": "Shiny Corsola from the Season Research Lab scientist"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Deerling",
+            "Foongus",
+            "Yanma",
+            "Shelmet",
+            "Karrablast",
+            "Pidgeotto",
+            "Tranquill",
+            "Marill",
+            "Bonsly",
+            "Mime Jr.",
+            "Vanillite",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Deerling",
+            "Foongus",
+            "Tranquill",
+            "Shelmet",
+            "Karrablast",
+            "Pidgeotto",
+            "Sudowoodo",
+            "Mr. Mime",
+            "Marill",
+            "Yanma",
+            "Vanillite",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Dunsparce",
+            "Unfezant",
+            "Castform",
+            "Yanmega",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Chinchou",
+            "Tentacool",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Azumarill",
+            "Tentacool",
+            "Chinchou",
+            "Barboach",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Shroomish",
+            "Hoothoot",
+            "Natu",
+            "Mankey",
+            "Tympole",
+            "Mime Jr.",
+            "Bonsly",
+            "Yanma",
+            "Snover",
+            "Chikorita",
+            "Turtwig",
+            "Rhyhorn",
+            "Onix",
+            "Whismur",
+            "Geodude",
+            "Gurdurr",
+            "Aron",
+            "Nosepass",
+            "Tyrogue",
+            "Gible",
+            "Cyndaquil",
+            "Torchic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Clay Tunnel",
+      "loc": "Clay Tunnel",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Clay_Tunnel/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Sandshrew",
+            "Woobat",
+            "Golbat",
+            "Lairon",
+            "Diglett",
+            "Golett",
+            "Onix",
+            "Azumarill",
+            "Palpitoad"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Sandslash",
+            "Shuckle",
+            "Onix"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Seel",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Seel",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seel",
+            "Feebas",
+            "Barboach"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mistralton Cave",
+      "loc": "Mistralton Cave",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Mistralton_Cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Aron",
+            "Kangaskhan",
+            "Wynaut",
+            "Axew",
+            "Teddiursa",
+            "Deino",
+            "Bagon",
+            "Larvitar",
+            "Wobbuffet",
+            "Lairon",
+            "Ursaring",
+            "Shelgon",
+            "Pupitar"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Kangaskhan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Chargestone Cave",
+      "loc": "Chargestone Cave",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Chargestone_Cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Nosepass",
+            "Klink",
+            "Ferroseed",
+            "Boldore",
+            "Magnemite",
+            "Joltik",
+            "Tynamo",
+            "Durant",
+            "Heatmor",
+            "Voltorb",
+            "Magneton",
+            "Electrode"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Nosepass",
+            "Geodude",
+            "Diglett",
+            "Graveler",
+            "Dugtrio",
+            "Probopass"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 7",
+      "loc": "Route 7",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_7/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Yanma",
+            "Zebstrika",
+            "Deerling",
+            "Watchog",
+            "Phanpy",
+            "Aipom",
+            "Furret",
+            "Kecleon",
+            "Zangoose",
+            "Seviper",
+            "Spinda",
+            "Cubchoo",
+            "Snorunt",
+            "Sneasel"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Yanma",
+            "Zebstrika",
+            "Sawsbuck",
+            "Watchog",
+            "Donphan",
+            "Aipom",
+            "Furret",
+            "Kecleon",
+            "Zangoose",
+            "Seviper",
+            "Spinda",
+            "Beartic",
+            "Snorunt",
+            "Sneasel"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Swinub",
+            "Snorunt",
+            "Phanpy",
+            "Aipom",
+            "Cubchoo",
+            "Spinda",
+            "Zangoose",
+            "Seviper",
+            "Sneasel",
+            "Charmander",
+            "Chimchar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestial Tower",
+      "loc": "Celestial Tower",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Celestial_Tower/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Litwick",
+            "Cubone",
+            "Chingling",
+            "Shuppet",
+            "Duskull",
+            "Elgyem",
+            "Bronzor",
+            "Murkrow",
+            "Misdreavus",
+            "Chimecho",
+            "Haunter",
+            "Marowak",
+            "Dusclops",
+            "Banette",
+            "Lampent",
+            "Noctowl",
+            "Drifblim",
+            "Beheeyem",
+            "Bronzong"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Reversal Mountain",
+      "loc": "Reversal Mountain",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Reversal_Mountain/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Spoink",
+            "Cacturne",
+            "Drifblim",
+            "Skorupi",
+            "Numel",
+            "Rhyhorn",
+            "Torkoal",
+            "Gligar",
+            "Trapinch",
+            "Skarmory"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Grumpig",
+            "Camerupt",
+            "Drifblim",
+            "Drapion",
+            "Rhydon",
+            "Skarmory",
+            "Cacturne"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Cacturne"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Mienfoo",
+            "Wooper",
+            "Spoink",
+            "Numel",
+            "Boldore",
+            "Quagsire",
+            "Druddigon",
+            "Magcargo",
+            "Throh",
+            "Sawk",
+            "Grumpig",
+            "Camerupt",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Grumpig"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Strange House",
+      "loc": "Strange House",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Strange_House/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Litwick",
+            "Shuppet",
+            "Gothorita",
+            "Duosion",
+            "Duskull",
+            "Drowzee",
+            "Kirlia",
+            "Bronzong",
+            "Spiritomb",
+            "Banette",
+            "Dusclops",
+            "Hypno"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Town",
+      "loc": "Undella Town",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Undella_Town/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Basculin",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Tentacool",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Staryu",
+            "Basculin",
+            "Jellicent",
+            "Tentacool",
+            "Luvdisc",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Undella Bay",
+      "loc": "Undella Bay",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Undella_Bay/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Jellicent"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Mantyke",
+            "Wailmer",
+            "Spheal"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Remoraid",
+            "Chinchou",
+            "Horsea"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Mantyke",
+            "Wailmer",
+            "Wailord",
+            "Horsea",
+            "Octillery",
+            "Lanturn",
+            "Sealeo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 14",
+      "loc": "Route 14",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_14/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Golduck",
+            "Swablu",
+            "Absol",
+            "Drifblim",
+            "Mienfoo",
+            "Tropius",
+            "Jigglypuff",
+            "Altaria",
+            "Chansey"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Golduck",
+            "Altaria",
+            "Absol",
+            "Drifblim",
+            "Mienfoo",
+            "Tropius",
+            "Jigglypuff"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Wigglytuff",
+            "Altaria"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Psyduck",
+            "Golduck"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Abundant Shrine",
+      "loc": "Abundant Shrine",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Abundant_Shrine/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Golduck",
+            "Gloom",
+            "Marill",
+            "Swablu",
+            "Pineco",
+            "Eevee",
+            "Vulpix",
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Cottonee",
+            "Petilil",
+            "Golduck",
+            "Altaria",
+            "Marill",
+            "Gloom",
+            "Pineco",
+            "Eevee"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Whimsicott",
+            "Lilligant",
+            "Vileplume",
+            "Bellossom",
+            "Ninetales",
+            "Emolga"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Goldeen",
+            "Qwilfish",
+            "Slowpoke"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Corphish",
+            "Basculin",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seaking",
+            "Qwilfish",
+            "Corphish",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Oddish",
+            "Psyduck",
+            "Pineco",
+            "Swablu",
+            "Qwilfish",
+            "Corphish",
+            "Budew",
+            "Marill",
+            "Eevee",
+            "Slowpoke",
+            "Vulpix",
+            "Abra",
+            "Alomomola",
+            "Krabby",
+            "Carvanha",
+            "Dratini",
+            "Poliwag"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 13",
+      "loc": "Route 13",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_13/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Cobalion"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Hoppip",
+            "Wingull",
+            "Linoone"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Skiploom",
+            "Linoone"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Jumpluff",
+            "Crobat",
+            "Tangrowth"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Luvdisc",
+            "Frillish",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Staryu",
+            "Luvdisc",
+            "Starmie"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Jellicent",
+            "Corsola",
+            "Staryu",
+            "Kingler",
+            "Luvdisc"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Hoppip",
+            "Zigzagoon",
+            "Lunatone",
+            "Solrock",
+            "Zubat",
+            "Taillow",
+            "Luvdisc",
+            "Wingull",
+            "Mudkip",
+            "Piplup",
+            "Staryu",
+            "Kecleon",
+            "Farfetch’d",
+            "Shellos",
+            "Seel",
+            "Spheal",
+            "Snorunt",
+            "Horsea",
+            "Feebas",
+            "Drifloon",
+            "Togepi",
+            "Happiny"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 12",
+      "loc": "Route 12",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_12/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Ponyta",
+            "Combee",
+            "Beautifly",
+            "Dustox",
+            "Girafarig",
+            "Cherubi",
+            "Heracross",
+            "Pinsir",
+            "Doduo",
+            "Staravia"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Rapidash",
+            "Combee",
+            "Beautifly",
+            "Dustox",
+            "Girafarig",
+            "Cherrim",
+            "Heracross",
+            "Pinsir",
+            "Dodrio",
+            "Staravia"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Dunsparce",
+            "Staraptor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Village Bridge",
+      "loc": "Village Bridge",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Village_Bridge/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Lapras"
+          ],
+          "note": "Lapras swimming in the water behind the bridge"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Exeggcute",
+            "Ducklett",
+            "Bibarel",
+            "Rufflet",
+            "Vullaby",
+            "Volbeat",
+            "Illumise",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Exeggcute",
+            "Ducklett",
+            "Bibarel",
+            "Rufflet",
+            "Vullaby",
+            "Volbeat",
+            "Illumise",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Dunsparce",
+            "Exeggutor",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Carvanha",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Swanna",
+            "Lapras",
+            "Azumarill",
+            "Basculin",
+            "Carvanha",
+            "Sharpedo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 11",
+      "loc": "Route 11",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_11/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Virizion"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Shelmet",
+            "Karrablast",
+            "Golduck",
+            "Fearow",
+            "Zangoose",
+            "Seviper",
+            "Marill",
+            "Amoonguss",
+            "Gligar"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Shelmet",
+            "Karrablast",
+            "Golduck",
+            "Fearow",
+            "Zangoose",
+            "Seviper",
+            "Marill",
+            "Amoonguss"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Buizel",
+            "Basculin",
+            "Floatzel",
+            "Finneon",
+            "Lumineon"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 9",
+      "loc": "Route 9",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_9/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Poochyena",
+            "Houndour",
+            "Garbodor",
+            "Gothorita",
+            "Duosion",
+            "Swalot",
+            "Bisharp",
+            "Weepinbell",
+            "Kirlia",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mightyena",
+            "Houndoom",
+            "Garbodor",
+            "Gothorita",
+            "Duosion",
+            "Swalot",
+            "Kirlia",
+            "Victreebel"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Gothitelle",
+            "Reuniclus"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Croagunk",
+            "Scraggy",
+            "Poochyena",
+            "Gulpin",
+            "Bellsprout",
+            "Druddigon",
+            "Houndour",
+            "Grimer",
+            "Ralts",
+            "Magnemite",
+            "Golett",
+            "Munchlax"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Shopping Mall",
+      "loc": "Shopping Mall",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/giftPokemon/#rotom",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Rotom"
+          ],
+          "note": "Shopping Mall Nine back room (Challenge Mode: beat Winona first)"
+        }
+      ]
+    },
+    {
+      "name": "Seaside Cave",
+      "loc": "Seaside Cave",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Seaside_Cave/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Crustle"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Woobat",
+            "Golduck",
+            "Gurdurr",
+            "Machoke",
+            "Tynamo",
+            "Seel",
+            "Boldore",
+            "Shuckle",
+            "Dwebble",
+            "Spheal",
+            "Eelektrik",
+            "Dewgong",
+            "Crustle",
+            "Sealeo"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Stunfisk"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Seel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc",
+            "Shellder",
+            "Cloyster"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seel",
+            "Jellicent",
+            "Dewgong",
+            "Shellder",
+            "Luvdisc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 21",
+      "loc": "Route 21",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_21/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Shellder",
+            "Staryu",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Shellder",
+            "Staryu",
+            "Cloyster"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellder",
+            "Basculin",
+            "Cloyster",
+            "Relicanth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 22",
+      "loc": "Route 22",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_22/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Terrakion"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Mienfoo",
+            "Amoonguss",
+            "Weepinbell",
+            "Gloom",
+            "Venomoth",
+            "Piloswine",
+            "Ledian",
+            "Ariados",
+            "Parasect",
+            "Delibird"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Mienshao",
+            "Amoonguss",
+            "Weepinbell",
+            "Gloom",
+            "Venomoth",
+            "Piloswine",
+            "Ledian",
+            "Ariados",
+            "Parasect",
+            "Delibird"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Vileplume",
+            "Victreebel",
+            "Bellossom",
+            "Mamoswine"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Lotad",
+            "Surskit"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Lombre",
+            "Masquerain",
+            "Goldeen",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Watchog",
+            "Nidorino",
+            "Nidorina",
+            "Granbull",
+            "Primeape",
+            "Herdier",
+            "Dunsparce",
+            "Kricketune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Humilau City",
+      "loc": "Humilau City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Humilau_City/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Clamperl",
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Luvdisc",
+            "Clamperl",
+            "Huntail",
+            "Gorebyss"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Clamperl",
+            "Luvdisc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Giant Chasm",
+      "loc": "Giant Chasm",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Giants_Chasm/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Kyurem"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Clefairy",
+            "Vanillish",
+            "Piloswine",
+            "Ditto",
+            "Metang",
+            "Snorunt",
+            "Delibird",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tangela",
+            "Swellow",
+            "Golbat",
+            "Lunatone",
+            "Solrock",
+            "Clefairy",
+            "Vanillish",
+            "Piloswine",
+            "Ditto",
+            "Metang",
+            "Abomasnow",
+            "Delibird",
+            "Snover"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Vanilluxe",
+            "Mamoswine",
+            "Clefable",
+            "Crobat"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Piloswine",
+            "Golbat",
+            "Delibird",
+            "Boldore",
+            "Jynx",
+            "Vanillish",
+            "Cryogonal",
+            "Sneasel",
+            "Solrock",
+            "Lunatone"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Lunatone",
+            "Solrock"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Seel",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Shellder",
+            "Shellos"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Seel",
+            "Gastrodon",
+            "Cloyster"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Clefairy",
+            "Absol",
+            "Drowzee",
+            "Castform",
+            "Porygon",
+            "Jynx",
+            "Buneary",
+            "Vanillish",
+            "Drilbur",
+            "Beldum",
+            "Ditto",
+            "Roggenrola"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 23",
+      "loc": "Route 23",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_23/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Bouffalant",
+            "Mienfoo",
+            "Sawk",
+            "Throh",
+            "Vullaby",
+            "Rufflet",
+            "Tropius",
+            "Amoonguss",
+            "Gligar",
+            "Tauros"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Bouffalant",
+            "Mienshao",
+            "Sawk",
+            "Throh",
+            "Mandibuzz",
+            "Braviary",
+            "Tropius",
+            "Amoonguss"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Shellos",
+            "Gastrodon",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Krabby",
+            "Basculin",
+            "Kingler"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Shellos",
+            "Quagsire",
+            "Gastrodon",
+            "Krabby",
+            "Basculin",
+            "Kingler"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Watchog",
+            "Nidorino",
+            "Nidorina",
+            "Granbull",
+            "Primeape",
+            "Herdier",
+            "Dunsparce",
+            "Kricketune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "loc": "Victory Road",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Victory_Road/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Tranquill",
+            "Altaria",
+            "Persian",
+            "Scrafty",
+            "Onix",
+            "Skarmory",
+            "Fearow",
+            "Mandibuzz",
+            "Braviary",
+            "Cottonee",
+            "Petilil",
+            "Nuzleaf",
+            "Lombre",
+            "Carnivine",
+            "Roselia",
+            "Exeggcute",
+            "Vigoroth",
+            "Venomoth",
+            "Forretress",
+            "Gurdurr",
+            "Machoke",
+            "Throh",
+            "Sawk",
+            "Nidorino",
+            "Nidorina",
+            "Medicham",
+            "Primeape",
+            "Heatmor",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Altaria",
+            "Persian",
+            "Scrafty",
+            "Onix",
+            "Skarmory",
+            "Mandibuzz",
+            "Braviary",
+            "Fearow",
+            "Cottonee",
+            "Petilil",
+            "Nuzleaf",
+            "Lombre",
+            "Carnivine",
+            "Roselia",
+            "Exeggcute",
+            "Vigoroth",
+            "Venomoth",
+            "Forretress",
+            "Gurdurr",
+            "Machoke",
+            "Throh",
+            "Sawk",
+            "Nidorino",
+            "Nidorina",
+            "Medicham",
+            "Primeape",
+            "Heatmor",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Unfezant",
+            "Panpour",
+            "Pansear",
+            "Pansage",
+            "Roserade",
+            "Slaking",
+            "Ludicolo",
+            "Shiftry",
+            "Nidoqueen",
+            "Nidoking",
+            "Lucario"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Absol",
+            "Golurk",
+            "Banette",
+            "Dusclops",
+            "Hypno",
+            "Lampent",
+            "Gothorita",
+            "Duosion",
+            "Boldore",
+            "Lairon",
+            "Magneton",
+            "Kadabra",
+            "Rhydon",
+            "Durant",
+            "Donphan",
+            "Ursaring",
+            "Graveler",
+            "Parasect",
+            "Wobbuffet",
+            "Mawile",
+            "Sableye",
+            "Golbat",
+            "Electrode",
+            "Ditto",
+            "Excadrill",
+            "Druddigon",
+            "Magmar",
+            "Electabuzz",
+            "Kangaskhan",
+            "Arbok",
+            "Shelgon",
+            "Zweilous",
+            "Fraxure",
+            "Gabite",
+            "Woobat",
+            "Gurdurr",
+            "Pupitar",
+            "Hariyama",
+            "Loudred",
+            "Bisharp"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Donphan",
+            "Durant",
+            "Heatmor",
+            "Parasect",
+            "Ursaring",
+            "Druddigon",
+            "Steelix",
+            "Kangaskhan",
+            "Magmar",
+            "Electabuzz",
+            "Swoobat",
+            "Hariyama"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Marill",
+            "Azumarill",
+            "Buizel",
+            "Floatzel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Frillish",
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Frillish",
+            "Buizel",
+            "Floatzel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Twist Mountain",
+      "loc": "Twist Mountain",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Twist_Mountain/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Woobat",
+            "Donphan",
+            "Ursaring",
+            "Heatmor",
+            "Durant",
+            "Graveler",
+            "Golbat",
+            "Azumarill",
+            "Onix",
+            "Cryogonal",
+            "Beartic",
+            "Glalie",
+            "Vanillish"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Steelix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Icirrus City",
+      "loc": "Icirrus City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Icirrus_City/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 8",
+      "loc": "Route 8",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_8,_Moor_of_Icirrus/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Stunfisk",
+            "Karrablast",
+            "Shelmet",
+            "Toxicroak",
+            "Gastrodon"
+          ],
+          "note": "Wiki lists Route 8 and Moor of Icirrus together"
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Moor of Icirrus",
+      "loc": "Moor of Icirrus",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_8,_Moor_of_Icirrus/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Palpitoad",
+            "Quagsire",
+            "Stunfisk",
+            "Karrablast",
+            "Shelmet",
+            "Toxicroak",
+            "Gastrodon"
+          ],
+          "note": "Wiki lists Route 8 and Moor of Icirrus together"
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Stunfisk",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Stunfisk",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Stunfisk",
+            "Gastrodon",
+            "Seismitoad",
+            "Barboach",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dragonspiral Tower",
+      "loc": "Dragonspiral Tower",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Dragonspiral_Tower/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Zekrom",
+            "Reshiram"
+          ],
+          "note": "Blaze Black 2 only: Zekrom; Volt White 2 only: Reshiram"
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Tranquill",
+            "Mienshao",
+            "Sawsbuck",
+            "Druddigon",
+            "Kadabra",
+            "Altaria",
+            "Vanillish",
+            "Beartic"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Tranquill",
+            "Mienshao",
+            "Sawsbuck",
+            "Druddigon",
+            "Kadabra",
+            "Altaria",
+            "Vanillish",
+            "Beartic"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Alakazam",
+            "Unfezant",
+            "Vanilluxe"
+          ]
+        },
+        {
+          "method": "Cave",
+          "species": [
+            "Golett",
+            "Golurk",
+            "Druddigon",
+            "Mienshao",
+            "Bronzong"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Dratini",
+            "Basculin",
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Lapras",
+            "Dragonair",
+            "Dragonite"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Underground Ruins",
+      "loc": "Underground Ruins",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Underground_Ruins/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Sandslash",
+            "Lairon",
+            "Durant",
+            "Nosepass",
+            "Lunatone",
+            "Solrock",
+            "Claydol",
+            "Dusclops"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Excadrill",
+            "Onix",
+            "Steelix"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marvelous Bridge",
+      "loc": "Marvelous Bridge",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Marvellous_Bridge/",
+      "encounters": [
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Swanna",
+            "Pelipper",
+            "Fearow",
+            "Skiploom",
+            "Pidgeotto",
+            "Farfetch’d",
+            "Chatot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 15",
+      "loc": "Route 15",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_15/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sandslash",
+            "Gligar",
+            "Sawk",
+            "Throh",
+            "Scrafty",
+            "Pupitar",
+            "Skarmory",
+            "Fearow",
+            "Primeape",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Sandslash",
+            "Gligar",
+            "Sawk",
+            "Throh",
+            "Scrafty",
+            "Pupitar",
+            "Skarmory",
+            "Fearow",
+            "Primeape",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Emolga",
+            "Snorlax",
+            "Tyranitar",
+            "Gliscor"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pinwheel Forest",
+      "loc": "Pinwheel Forest",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Pinwheel_Forest_-_Outside/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Gurdurr",
+            "Palpitoad",
+            "Throh",
+            "Sawk",
+            "Ariados",
+            "Ledian",
+            "Medicham",
+            "Machoke",
+            "Toxicroak",
+            "Yanma",
+            "Swadloon",
+            "Whirlipede",
+            "Exeggcute",
+            "Shroomish",
+            "Gloom",
+            "Weepinbell",
+            "Carnivine",
+            "Roselia",
+            "Vigoroth",
+            "Pikachu"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Ariados",
+            "Ledian",
+            "Wormadam",
+            "Mothim",
+            "Gurdurr",
+            "Palpitoad",
+            "Throh",
+            "Sawk",
+            "Hariyama",
+            "Medicham",
+            "Swadloon",
+            "Whirlipede",
+            "Heracross",
+            "Pinsir",
+            "Scyther",
+            "Parasect",
+            "Murkrow",
+            "Misdreavus",
+            "Vigoroth",
+            "Venomoth"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Seismitoad",
+            "Yanmega",
+            "Simisage",
+            "Simisear",
+            "Simipour",
+            "Scizor",
+            "Slaking",
+            "Raichu",
+            "Scolipede"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Basculin",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Marill",
+            "Basculin",
+            "Azumarill",
+            "Goldeen",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Poliwhirl",
+            "Hariyama",
+            "Medicham",
+            "Shelgon",
+            "Wormadam",
+            "Mothim",
+            "Ledian",
+            "Ariados",
+            "Amoonguss",
+            "Murkrow",
+            "Pinsir",
+            "Scyther",
+            "Beedrill",
+            "Butterfree",
+            "Breloom",
+            "Scolipede"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 3",
+      "loc": "Route 3",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_3/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Herdier",
+            "Tranquill",
+            "Zebstrika",
+            "Liepard",
+            "Watchog",
+            "Yanma",
+            "Flaaffy",
+            "Growlithe",
+            "Nuzleaf",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Herdier",
+            "Tranquill",
+            "Zebstrika",
+            "Liepard",
+            "Watchog",
+            "Yanma",
+            "Flaaffy",
+            "Growlithe",
+            "Nuzleaf",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Yanmega",
+            "Ludicolo",
+            "Shiftry",
+            "Arcanine"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Lotad",
+            "Basculin",
+            "Lombre"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Corphish",
+            "Basculin",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Lotad",
+            "Basculin",
+            "Lombre",
+            "Corphish",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Pachirisu",
+            "Manectric",
+            "Zebstrika",
+            "Luxray",
+            "Lombre",
+            "Nuzleaf",
+            "Ninetales",
+            "Arcanine",
+            "Bibarel",
+            "Venonat",
+            "Masquerain",
+            "Basculin",
+            "Lanturn",
+            "Flaaffy",
+            "Mightyena"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wellspring Cave",
+      "loc": "Wellspring Cave",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Wellspring_Cave/",
+      "encounters": [
+        {
+          "method": "Cave",
+          "species": [
+            "Boldore",
+            "Swoobat",
+            "Golbat",
+            "Loudred"
+          ]
+        },
+        {
+          "method": "Dust Cloud",
+          "species": [
+            "Dugtrio",
+            "Excadrill",
+            "Onix"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Basculin",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Barboach",
+            "Shellder",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Wooper",
+            "Basculin",
+            "Quagsire",
+            "Shellder",
+            "Whiscash",
+            "Cloyster"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Striaton City",
+      "loc": "Striaton City",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Striation_City/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Goldeen",
+            "Psyduck"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Crawdaunt",
+            "Psyduck",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dreamyard",
+      "loc": "Dreamyard",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Dreamyard/",
+      "encounters": [
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Watchog",
+            "Munna",
+            "Liepard",
+            "Raticate",
+            "Hypno",
+            "Jigglypuff",
+            "Ledian",
+            "Ariados",
+            "Venomoth",
+            "Golbat",
+            "Kirlia",
+            "Persian",
+            "Lunatone",
+            "Solrock"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Watchog",
+            "Liepard",
+            "Munna",
+            "Raticate",
+            "Jigglypuff",
+            "Venomoth",
+            "Ledian",
+            "Ariados",
+            "Hypno",
+            "Audino",
+            "Dunsparce",
+            "Wigglytuff",
+            "Musharna"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 2",
+      "loc": "Route 2",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_2/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Watchog",
+            "Herdier",
+            "Liepard",
+            "Mightyena",
+            "Primeape",
+            "Beautifly",
+            "Dustox",
+            "Butterfree",
+            "Beedrill"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Stoutland"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Watchog",
+            "Nidorino",
+            "Nidorina",
+            "Granbull",
+            "Primeape",
+            "Herdier",
+            "Dunsparce",
+            "Kricketune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 1",
+      "loc": "Route 1",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_1/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Lillipup",
+            "Pidgey",
+            "Bidoof",
+            "Sentret",
+            "Patrat",
+            "Zigzagoon",
+            "Starly",
+            "Hoothoot",
+            "Jigglypuff"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Herdier",
+            "Pidgeotto",
+            "Bibarel",
+            "Furret",
+            "Watchog",
+            "Linoone",
+            "Staravia",
+            "Noctowl",
+            "Scrafty"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Pidgeot",
+            "Stoutland",
+            "Staraptor",
+            "Wigglytuff"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Basculin"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Basculin",
+            "Feebas"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Basculin",
+            "Feebas",
+            "Milotic"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 17",
+      "loc": "Route 17",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_17/",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Mantyke",
+            "Phione"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Seadra",
+            "Lumineon",
+            "Kingdra"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Phione",
+            "Mantine",
+            "Jellicent",
+            "Seadra",
+            "Qwilfish"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 18",
+      "loc": "Route 18",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/Route_18/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Scrafty",
+            "Crustle",
+            "Throh",
+            "Sawk",
+            "Watchog",
+            "Kangaskhan",
+            "Carnivine",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Scrafty",
+            "Crustle",
+            "Throh",
+            "Sawk",
+            "Watchog",
+            "Kangaskhan",
+            "Carnivine",
+            "Tropius"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Chinchou",
+            "Seadra",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Lumineon",
+            "Qwilfish",
+            "Kingdra"
+          ]
+        },
+        {
+          "method": "Hidden Grotto",
+          "species": [
+            "Kingler",
+            "Crawdaunt",
+            "Chatot",
+            "Dragonite",
+            "Feebas",
+            "Crustle",
+            "Galvantula",
+            "Maractus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "P2 Laboratory",
+      "loc": "P2 Laboratory",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/P2_Laboratory/",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Watchog",
+            "Herdier",
+            "Weezing",
+            "Magneton",
+            "Klang",
+            "Scrafty",
+            "Electrode",
+            "Klink",
+            "Magnemite"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Porygon",
+            "Klinklang",
+            "Magnezone",
+            "Stoutland",
+            "Porygon2"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Frillish",
+            "Tentacool",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Finneon",
+            "Chinchou",
+            "Seadra",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Alomomola",
+            "Tentacruel",
+            "Jellicent",
+            "Lumineon",
+            "Qwilfish",
+            "Kingdra"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Nature Preserve",
+      "loc": "Nature Preserve",
+      "url": "https://smilingzero.github.io/BlazeBlack2ReduxWiki/wildareas/The_Nature_Preserve/",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Arceus"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Servine",
+            "Pignite",
+            "Dewott",
+            "Chansey",
+            "Fraxure",
+            "Kecleon",
+            "Girafarig",
+            "Nuzleaf"
+          ]
+        },
+        {
+          "method": "Dark Grass",
+          "species": [
+            "Eevee",
+            "Leafeon",
+            "Vaporeon",
+            "Jolteon",
+            "Flareon",
+            "Umbreon",
+            "Espeon",
+            "Glaceon"
+          ]
+        },
+        {
+          "method": "Shaking Grass",
+          "species": [
+            "Audino",
+            "Dunsparce",
+            "Serperior",
+            "Samurott",
+            "Emboar",
+            "Blissey"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Dratini",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Fishing",
+          "species": [
+            "Magikarp",
+            "Feebas",
+            "Gyarados",
+            "Milotic"
+          ]
+        },
+        {
+          "method": "Rippling Water",
+          "species": [
+            "Golduck",
+            "Dragonair",
+            "Dragonite",
+            "Magikarp",
+            "Feebas"
+          ]
+        }
+      ]
+    }
+  ]
+}

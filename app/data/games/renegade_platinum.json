@@ -1,0 +1,3308 @@
+{
+  "id": "renegade_platinum",
+  "name": "Renegade Platinum",
+  "base": "Pt",
+  "version_note": "Renegade Platinum v1.3.0 (16 Apr 2019), the latest official release by Drayano; encounters, trainers and gifts are taken from its bundled documentation (Wild Pokemon.txt, Trainer Pokemon.txt, Special Events.txt v1.3.0). Poke Radar-only encounters are omitted; no Rock Smash or swarm tables are documented by the hack.",
+  "docs": [
+    {
+      "label": "Wild Pokemon.txt (v1.3.0, mirror)",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Wild%20Pokemon.txt"
+    },
+    {
+      "label": "Trainer Pokemon.txt (v1.3.0, mirror)",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Trainer%20Pokemon.txt"
+    },
+    {
+      "label": "Pokemon Changes.txt (v1.3.0, mirror)",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Pokemon%20Changes.txt"
+    },
+    {
+      "label": "Special Events.txt (gifts and statics)",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Special%20Events.txt"
+    },
+    {
+      "label": "Trade Changes.txt",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Trade%20Changes.txt"
+    },
+    {
+      "label": "Changelog.txt",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/data/documentation/Changelog.txt"
+    },
+    {
+      "label": "Renegade Platinum documentation index (pastebin links)",
+      "url": "https://emulatorhacks.blogspot.com/2021/06/pokemon-renegade-platinum-documentation.html"
+    },
+    {
+      "label": "Nuzlocke tracker route data (domtronn/nuzlocke.data)",
+      "url": "https://github.com/domtronn/nuzlocke.data/blob/main/routes/renplat.txt"
+    }
+  ],
+  "level_caps": [
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 5,
+      "location": "Route 201"
+    },
+    {
+      "name": "Dawn/Lucas",
+      "kind": "rival",
+      "level": 9,
+      "location": "Route 202"
+    },
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 11,
+      "location": "Route 203"
+    },
+    {
+      "name": "Roark",
+      "kind": "gym",
+      "badge": 1,
+      "level": 16,
+      "location": "Oreburgh City"
+    },
+    {
+      "name": "Dawn/Lucas",
+      "kind": "rival",
+      "level": 14,
+      "location": "Jubilife City"
+    },
+    {
+      "name": "Commander Mars",
+      "kind": "boss",
+      "level": 19,
+      "location": "Valley Windworks"
+    },
+    {
+      "name": "Gardenia",
+      "kind": "gym",
+      "badge": 2,
+      "level": 26,
+      "location": "Eterna City"
+    },
+    {
+      "name": "Commander Jupiter",
+      "kind": "boss",
+      "level": 27,
+      "location": "Team Galactic Eterna Building"
+    },
+    {
+      "name": "Dawn/Lucas",
+      "kind": "rival",
+      "level": 30,
+      "location": "Route 207"
+    },
+    {
+      "name": "Elite Four Aaron",
+      "kind": "boss",
+      "level": 32,
+      "location": "Route 208"
+    },
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 33,
+      "location": "Hearthome City"
+    },
+    {
+      "name": "Fantina",
+      "kind": "gym",
+      "badge": 3,
+      "level": 33,
+      "location": "Hearthome City"
+    },
+    {
+      "name": "Commander Saturn",
+      "kind": "boss",
+      "level": 34,
+      "location": "Route 212 (North)"
+    },
+    {
+      "name": "Maylene",
+      "kind": "gym",
+      "badge": 4,
+      "level": 39,
+      "location": "Veilstone City"
+    },
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 42,
+      "location": "Pastoria City"
+    },
+    {
+      "name": "Crasher Wake",
+      "kind": "gym",
+      "badge": 5,
+      "level": 44,
+      "location": "Pastoria City"
+    },
+    {
+      "name": "Dawn/Lucas",
+      "kind": "rival",
+      "level": 45,
+      "location": "Route 210 (North)"
+    },
+    {
+      "name": "Cyrus",
+      "kind": "boss",
+      "level": 46,
+      "location": "Celestic Town"
+    },
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 49,
+      "location": "Canalave City"
+    },
+    {
+      "name": "Byron",
+      "kind": "gym",
+      "badge": 6,
+      "level": 53,
+      "location": "Canalave City"
+    },
+    {
+      "name": "Commander Saturn",
+      "kind": "boss",
+      "level": 53,
+      "location": "Lake Valor"
+    },
+    {
+      "name": "Commander Mars",
+      "kind": "boss",
+      "level": 53,
+      "location": "Lake Verity"
+    },
+    {
+      "name": "Candice",
+      "kind": "gym",
+      "badge": 7,
+      "level": 56,
+      "location": "Snowpoint City"
+    },
+    {
+      "name": "Commander Saturn",
+      "kind": "boss",
+      "level": 57,
+      "location": "Galactic HQ"
+    },
+    {
+      "name": "Cyrus",
+      "kind": "boss",
+      "level": 58,
+      "location": "Galactic HQ"
+    },
+    {
+      "name": "Commanders Mars & Jupiter",
+      "kind": "boss",
+      "level": 58,
+      "location": "Spear Pillar"
+    },
+    {
+      "name": "Cyrus",
+      "kind": "boss",
+      "level": 60,
+      "location": "Distortion World"
+    },
+    {
+      "name": "Volkner",
+      "kind": "gym",
+      "badge": 8,
+      "level": 62,
+      "location": "Sunyshore City"
+    },
+    {
+      "name": "Dawn/Lucas",
+      "kind": "rival",
+      "level": 70,
+      "location": "Route 224"
+    },
+    {
+      "name": "Barry",
+      "kind": "rival",
+      "level": 71,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Aaron",
+      "kind": "e4",
+      "level": 72,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Bertha",
+      "kind": "e4",
+      "level": 73,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Flint",
+      "kind": "e4",
+      "level": 74,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Lucian",
+      "kind": "e4",
+      "level": 75,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Cynthia",
+      "kind": "champion",
+      "level": 78,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Flint & Volkner (tag battle)",
+      "kind": "boss",
+      "level": 75,
+      "location": "Fight Area"
+    },
+    {
+      "name": "Commanders Mars & Jupiter",
+      "kind": "boss",
+      "level": 78,
+      "location": "Stark Mountain"
+    },
+    {
+      "name": "Aaron (rematch)",
+      "kind": "e4",
+      "level": 84,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Bertha (rematch)",
+      "kind": "e4",
+      "level": 85,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Flint (rematch)",
+      "kind": "e4",
+      "level": 86,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Lucian (rematch)",
+      "kind": "e4",
+      "level": 87,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Cynthia (rematch)",
+      "kind": "champion",
+      "level": 89,
+      "location": "Pokémon League"
+    },
+    {
+      "name": "Steven",
+      "kind": "boss",
+      "level": 89,
+      "location": "Oreburgh City"
+    }
+  ],
+  "routes": [
+    {
+      "name": "Twinleaf Town",
+      "loc": "Twinleaf Town",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/twinleaf_town.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Eevee"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Poliwhirl"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 201",
+      "loc": "Route 201",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_201.md",
+      "encounters": [
+        {
+          "method": "Starter",
+          "species": [
+            "Turtwig",
+            "Chimchar",
+            "Piplup"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Starly",
+            "Bidoof",
+            "Pidgey",
+            "Kricketot",
+            "Nidoran♂",
+            "Nidoran♀",
+            "Hoothoot"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Mew"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sandgem Town",
+      "loc": "Sandgem Town",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Sandgem_Town",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Turtwig",
+            "Chimchar",
+            "Piplup"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lake Verity",
+      "loc": "Lake Verity",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/lake_verity.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Starly",
+            "Bidoof",
+            "Surskit",
+            "Azurill",
+            "Psyduck",
+            "Wingull"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Surskit",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 202",
+      "loc": "Route 202",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_202.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Shinx",
+            "Zigzagoon",
+            "Sentret",
+            "Rattata",
+            "Poochyena",
+            "Growlithe",
+            "Burmy",
+            "Hoothoot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 204",
+      "loc": "Route 204",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_204.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Starly",
+            "Budew",
+            "Bellsprout",
+            "Ralts",
+            "Caterpie",
+            "Weedle",
+            "Wurmple",
+            "Ledyba",
+            "Sunkern",
+            "Oddish",
+            "Spinarak"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking",
+            "Crawdaunt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jubilife City",
+      "loc": "Jubilife City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/jubilife_city.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Bulbasaur",
+            "Charmander",
+            "Squirtle",
+            "Pichu",
+            "Cleffa",
+            "Igglybuff",
+            "Togepi",
+            "Tyrogue",
+            "Smoochum",
+            "Elekid",
+            "Magby",
+            "Azurill",
+            "Wynaut",
+            "Budew",
+            "Chingling",
+            "Bonsly",
+            "Mime Jr.",
+            "Happiny",
+            "Munchlax",
+            "Riolu",
+            "Mantyke"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ravaged Path",
+      "loc": "Ravaged Path",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/ravaged_path.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Zubat",
+            "Geodude",
+            "Wooper",
+            "Psyduck",
+            "Sandshrew",
+            "Makuhita"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 203",
+      "loc": "Route 203",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_203.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Starly",
+            "Bidoof",
+            "Spearow",
+            "Seedot",
+            "Lotad",
+            "Cubone",
+            "Abra"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Crawdaunt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oreburgh City",
+      "loc": "Oreburgh City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/oreburgh_city.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Beldum",
+            "Treecko",
+            "Torchic",
+            "Mudkip"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oreburgh Gate",
+      "loc": "Oreburgh Gate",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/oreburgh_gate.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Zubat",
+            "Geodude",
+            "Diglett",
+            "Riolu"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Zubat",
+            "Golbat"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Mewtwo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 207",
+      "loc": "Route 207",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_207.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Machop",
+            "Rhyhorn",
+            "Ponyta",
+            "Phanpy",
+            "Larvitar"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Aipom",
+            "Slakoth",
+            "Metapod",
+            "Kakuna",
+            "Munchlax"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Oreburgh Mine",
+      "loc": "Oreburgh Mine",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/oreburgh_mine.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Geodude",
+            "Zubat",
+            "Whismur",
+            "Aron",
+            "Onix",
+            "Trapinch"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Valley Windworks",
+      "loc": "Valley Windworks",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/valley_windworks.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Magnemite",
+            "Elekid",
+            "Electrike",
+            "Voltorb",
+            "Drifloon",
+            "Pachirisu"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Tentacool",
+            "Gastrodon",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Shellder",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Shellder",
+            "Chinchou"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Cloyster",
+            "Lanturn"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Aipom",
+            "Slakoth",
+            "Caterpie",
+            "Weedle",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Zapdos"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Floaroma Town",
+      "loc": "Floaroma Town",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/floaroma_town.md",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Chikorita",
+            "Cyndaquil",
+            "Totodile"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Floaroma Meadow",
+      "loc": "Floaroma Meadow",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/floaroma_meadow.md",
+      "encounters": [
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Cherubi",
+            "Shroomish",
+            "Exeggcute",
+            "Seedot",
+            "Tangela"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 205",
+      "loc": "Route 205",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_205.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Shellos",
+            "Mareep",
+            "Buizel",
+            "Hoppip",
+            "Pachirisu",
+            "Venonat",
+            "Bidoof",
+            "Slowpoke",
+            "Marill",
+            "Croagunk",
+            "Exeggcute",
+            "Volbeat",
+            "Illumise"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Tentacool",
+            "Gastrodon",
+            "Tentacruel",
+            "Marill",
+            "Azumarill"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Shellder",
+            "Chinchou",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Shellder",
+            "Chinchou",
+            "Corphish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Cloyster",
+            "Lanturn",
+            "Crawdaunt"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Combee",
+            "Burmy",
+            "Pineco",
+            "Wurmple",
+            "Heracross",
+            "Starly",
+            "Pidgey",
+            "Hoothoot",
+            "Taillow",
+            "Farfetch’d"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eterna Forest",
+      "loc": "Eterna Forest",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/eterna_forest.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Buneary",
+            "Shroomish",
+            "Paras",
+            "Slakoth",
+            "Nincada",
+            "Taillow",
+            "Murkrow",
+            "Misdreavus"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Beedrill"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Celebi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Old Chateau",
+      "loc": "Old Chateau",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/old_chateau.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Gastly",
+            "Rattata",
+            "Duskull",
+            "Shuppet",
+            "Raticate",
+            "Haunter"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Rotom",
+            "Gengar"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Eterna City",
+      "loc": "Eterna City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/eterna_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Poliwhirl",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Team Galactic Eterna Building",
+      "loc": "T.G. Eterna Bldg",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Team_Galactic%27s_Eterna_Building",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Porygon"
+          ]
+        }
+      ],
+      "unverified": true
+    },
+    {
+      "name": "Oreburgh Mining Museum (fossils from Eterna City)",
+      "loc": "Mining Museum",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Oreburgh_Mining_Museum",
+      "encounters": [
+        {
+          "method": "Gift",
+          "species": [
+            "Omanyte",
+            "Kabuto",
+            "Aerodactyl",
+            "Lileep",
+            "Anorith",
+            "Cranidos",
+            "Shieldon"
+          ]
+        }
+      ],
+      "unverified": true
+    },
+    {
+      "name": "Route 211",
+      "loc": "Route 211",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_211.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Meditite",
+            "Machop",
+            "Swablu",
+            "Teddiursa",
+            "Natu",
+            "Chingling",
+            "Bagon"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Aipom",
+            "Slakoth",
+            "Metapod",
+            "Kakuna",
+            "Munchlax"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Entei"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mt. Coronet",
+      "loc": "Mt. Coronet",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/mt_coronet.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Geodude",
+            "Bronzor",
+            "Cleffa",
+            "Nosepass",
+            "Chingling",
+            "Zubat",
+            "Beldum",
+            "Solrock",
+            "Lunatone",
+            "Clefairy",
+            "Chimecho",
+            "Metang",
+            "Golbat",
+            "Graveler",
+            "Bronzong",
+            "Abomasnow",
+            "Medicham",
+            "Loudred",
+            "Absol",
+            "Donphan",
+            "Ursaring"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Spheal",
+            "Seel",
+            "Sealeo",
+            "Zubat",
+            "Golbat"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Feebas",
+            "Magikarp",
+            "Barboach",
+            "Horsea",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Feebas",
+            "Magikarp",
+            "Barboach",
+            "Horsea",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Feebas",
+            "Gyarados",
+            "Whiscash",
+            "Seadra",
+            "Dragonair"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Articuno",
+            "Regice",
+            "Kyogre"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 216",
+      "loc": "Route 216",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_216.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Snover",
+            "Swinub",
+            "Smoochum",
+            "Snorunt",
+            "Sneasel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 206",
+      "loc": "Route 206",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_206.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Stunky",
+            "Slugma",
+            "Mankey",
+            "Magby",
+            "Spoink",
+            "Numel",
+            "Gligar"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Combee",
+            "Burmy",
+            "Pineco",
+            "Silcoon",
+            "Cascoon",
+            "Heracross"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Wayward Cave",
+      "loc": "Wayward Cave",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/wayward_cave.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Zubat",
+            "Geodude",
+            "Gible",
+            "Baltoy",
+            "Sandshrew",
+            "Onix",
+            "Sableye",
+            "Mawile"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Gabite"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 208",
+      "loc": "Route 208",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_208.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Bibarel",
+            "Roselia",
+            "Skitty",
+            "Jigglypuff",
+            "Kirlia",
+            "Zangoose",
+            "Seviper",
+            "Smeargle"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking",
+            "Octillery"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Cherubi",
+            "Shroomish",
+            "Exeggcute",
+            "Seedot",
+            "Tangela"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Raikou"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 212",
+      "loc": "Route 212",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_212.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Staravia",
+            "Marill",
+            "Roselia",
+            "Weepinbell",
+            "Gloom",
+            "Kirlia",
+            "Smeargle",
+            "Croagunk",
+            "Grimer",
+            "Koffing",
+            "Ekans",
+            "Lombre",
+            "Arbok",
+            "Toxicroak"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Marill",
+            "Azumarill",
+            "Shellos",
+            "Wooper",
+            "Gastrodon",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Barboach",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen",
+            "Barboach",
+            "Remoraid"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking",
+            "Whiscash",
+            "Octillery"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Cherubi",
+            "Shroomish",
+            "Exeggcute",
+            "Nuzleaf",
+            "Tangela",
+            "Cherrim"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Trophy Garden",
+      "loc": "Trophy Garden",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/trophy_garden.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pichu",
+            "Pikachu",
+            "Cleffa",
+            "Igglybuff",
+            "Togepi",
+            "Porygon",
+            "Happiny",
+            "Eevee"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 209",
+      "loc": "Route 209",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_209.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Staravia",
+            "Glameow",
+            "Vulpix",
+            "Bonsly",
+            "Mime Jr.",
+            "Snubbull",
+            "Meowth",
+            "Chansey",
+            "Shuppet",
+            "Duskull",
+            "Golbat",
+            "Haunter",
+            "Murkrow",
+            "Misdreavus",
+            "Dusclops",
+            "Banette"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Staravia",
+            "Pidgeotto",
+            "Noctowl",
+            "Swellow",
+            "Farfetch’d"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Spiritomb",
+            "Ho-Oh"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Solaceon Ruins",
+      "loc": "Solaceon Ruins",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/solaceon_ruins.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Unown"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Jirachi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 210",
+      "loc": "Route 210",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_210.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Kricketune",
+            "Nuzleaf",
+            "Scyther",
+            "Pinsir",
+            "Miltank",
+            "Tauros",
+            "Pidgeotto",
+            "Rapidash",
+            "Noctowl",
+            "Swablu",
+            "Fearow",
+            "Machoke",
+            "Drifblim",
+            "Zangoose",
+            "Seviper",
+            "Skarmory",
+            "Shelgon"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Combee",
+            "Pineco",
+            "Silcoon",
+            "Cascoon",
+            "Wormadam",
+            "Mothim",
+            "Heracross",
+            "Staravia",
+            "Pidgeotto",
+            "Noctowl",
+            "Swellow",
+            "Farfetch’d"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Horsea",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Horsea",
+            "Dratini"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seadra",
+            "Dragonair"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 215",
+      "loc": "Route 215",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_215.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Marill",
+            "Drowzee",
+            "Lickitung",
+            "Kadabra",
+            "Mightyena",
+            "Linoone",
+            "Hypno"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Aipom",
+            "Vigoroth",
+            "Metapod",
+            "Kakuna",
+            "Munchlax"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 214",
+      "loc": "Route 214",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_214.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Graveler",
+            "Houndour",
+            "Rhyhorn",
+            "Numel",
+            "Spoink",
+            "Cacnea"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Aipom",
+            "Vigoroth",
+            "Butterfree",
+            "Beedrill",
+            "Munchlax"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maniac Tunnel",
+      "loc": "Maniac Tunnel",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/maniac_tunnel.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Diglett",
+            "Whismur",
+            "Hippopotas",
+            "Trapinch",
+            "Loudred",
+            "Ditto",
+            "Dugtrio"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Valor Lakefront",
+      "loc": "Valor Lakefront",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/valor_lakefront.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Girafarig",
+            "Bibarel",
+            "Nidorina",
+            "Nidorino",
+            "Kricketune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 213",
+      "loc": "Route 213",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_213.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Gastrodon",
+            "Floatzel",
+            "Pelipper",
+            "Swellow",
+            "Chatot",
+            "Shuckle"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Wingull",
+            "Tentacruel",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Octillery",
+            "Wailord"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Staravia",
+            "Pidgeotto",
+            "Noctowl",
+            "Swellow",
+            "Farfetch’d"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Suicune"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pastoria City",
+      "loc": "Pastoria City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/pastoria_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Shellos",
+            "Tentacruel",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Carvanha"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Poliwag",
+            "Carvanha"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Poliwhirl",
+            "Sharpedo"
+          ]
+        },
+        {
+          "method": "Gift",
+          "species": [
+            "Lapras"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Great Marsh",
+      "loc": "Great Marsh",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/great_marsh.md",
+      "encounters": [
+        {
+          "method": "Great Marsh",
+          "species": [
+            "Bibarel",
+            "Quagsire",
+            "Tropius",
+            "Tangela",
+            "Carnivine",
+            "Parasect",
+            "Exeggcute",
+            "Croagunk",
+            "Toxicroak",
+            "Kangaskhan",
+            "Yanma",
+            "Skorupi",
+            "Gulpin",
+            "Shroomish",
+            "Swalot",
+            "Breloom",
+            "Drapion"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wooper",
+            "Quagsire"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach",
+            "Carvanha"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach",
+            "Carvanha"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash",
+            "Sharpedo"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestic Town",
+      "loc": "Celestic Town",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/celestic_town.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Psyduck",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Relicanth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 219",
+      "loc": "Route 219",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_219.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Krabby",
+            "Horsea",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Krabby",
+            "Horsea",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Kingler",
+            "Horsea",
+            "Huntail",
+            "Gorebyss"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 220",
+      "loc": "Route 220",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_220.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Mantyke",
+            "Pelipper",
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Luvdisc",
+            "Horsea",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Luvdisc",
+            "Horsea",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Luvdisc",
+            "Seadra",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Lugia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 221",
+      "loc": "Route 221",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_221.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sudowoodo",
+            "Skuntank",
+            "Nidorina",
+            "Nidorino",
+            "Farfetch’d",
+            "Girafarig",
+            "Dodrio"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Krabby",
+            "Horsea",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Krabby",
+            "Horsea",
+            "Clamperl"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Kingler",
+            "Horsea",
+            "Huntail",
+            "Gorebyss"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Cherrim",
+            "Shroomish",
+            "Exeggcute",
+            "Nuzleaf",
+            "Tangela"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fuego Ironworks",
+      "loc": "Fuego Ironworks",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/fuego_ironworks.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Magnemite",
+            "Magmar",
+            "Magneton",
+            "Manectric",
+            "Forretress"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Shellos",
+            "Tentacool",
+            "Gastrodon",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Finneon"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Lumineon",
+            "Shellder"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Combee",
+            "Forretress",
+            "Wormadam",
+            "Mothim",
+            "Beautifly",
+            "Dustox",
+            "Heracross",
+            "Vespiquen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 218",
+      "loc": "Route 218",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_218.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Floatzel",
+            "Gastrodon",
+            "Purugly",
+            "Mr. Mime",
+            "Electrode",
+            "Ditto",
+            "Electabuzz",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Shellos",
+            "Tentacruel",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Lumineon",
+            "Starmie"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Combee",
+            "Forretress",
+            "Wormadam",
+            "Mothim",
+            "Beautifly",
+            "Dustox",
+            "Heracross",
+            "Vespiquen"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Canalave City",
+      "loc": "Canalave City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/canalave_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Shellos",
+            "Tentacruel",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Lumineon",
+            "Starmie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Iron Island",
+      "loc": "Iron Island",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/iron_island.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Wingull",
+            "Tentacool",
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Finneon",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Lumineon",
+            "Qwilfish"
+          ]
+        },
+        {
+          "method": "Grass",
+          "species": [
+            "Graveler",
+            "Golbat",
+            "Lairon",
+            "Mawile",
+            "Sableye",
+            "Nosepass",
+            "Rhydon",
+            "Steelix"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Registeel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 217",
+      "loc": "Route 217",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_217.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Piloswine",
+            "Snorunt",
+            "Sneasel",
+            "Jynx",
+            "Abomasnow",
+            "Glalie",
+            "Delibird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Acuity Lakefront",
+      "loc": "Acuity Lakefront",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/acuity_lakefront.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Piloswine",
+            "Snorunt",
+            "Sneasel",
+            "Jynx",
+            "Abomasnow",
+            "Glalie",
+            "Delibird"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Snowpoint Temple",
+      "loc": "Snowpoint Temple",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/snowpoint_temple.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Golbat",
+            "Graveler",
+            "Sneasel",
+            "Steelix",
+            "Jynx",
+            "Glalie",
+            "Froslass",
+            "Weavile"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Regigigas"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lake Acuity",
+      "loc": "Lake Acuity",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/lake_acuity.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Sneasel",
+            "Abomasnow",
+            "Piloswine",
+            "Jynx",
+            "Glalie"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Sealeo",
+            "Dewgong",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Acuity Cavern",
+      "loc": "Acuity Cavern",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Acuity_Cavern",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Uxie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sendoff Spring",
+      "loc": "Sendoff Spring",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/sendoff_spring.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Staravia",
+            "Bibarel",
+            "Chimecho",
+            "Solrock",
+            "Lunatone",
+            "Dusclops"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lake Valor",
+      "loc": "Lake Valor",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/lake_valor.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Staravia",
+            "Bibarel",
+            "Masquerain",
+            "Lickitung",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Surskit",
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Valor Cavern",
+      "loc": "Valor Cavern",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Valor_Cavern",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Azelf"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Turnback Cave",
+      "loc": "Turnback Cave",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/turnback_cave.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Haunter",
+            "Golbat",
+            "Bronzong",
+            "Chimecho",
+            "Dusclops",
+            "Banette",
+            "Lunatone",
+            "Solrock"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Giratina"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spear Pillar",
+      "loc": "Spear Pillar",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/spear_pillar.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Dialga",
+            "Palkia"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Distortion World",
+      "loc": "Distortion World",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/distortion_world.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Giratina"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Verity Cavern",
+      "loc": "Verity Cavern",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Verity_Cavern",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Mesprit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 222",
+      "loc": "Route 222",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_222.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Electabuzz",
+            "Floatzel",
+            "Luxio",
+            "Purugly",
+            "Pelipper",
+            "Flaaffy",
+            "Mr. Mime",
+            "Chatot"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacool",
+            "Wingull",
+            "Tentacruel",
+            "Pelipper"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Wailmer",
+            "Octillery",
+            "Wailord"
+          ]
+        },
+        {
+          "method": "Honey Tree",
+          "species": [
+            "Tangela",
+            "Heracross",
+            "Farfetch’d",
+            "Snorlax"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sunyshore City",
+      "loc": "Sunyshore City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/sunyshore_city.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacruel",
+            "Pelipper",
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Krabby",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Krabby",
+            "Staryu"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Kingler",
+            "Starmie"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 223",
+      "loc": "Route 223",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_223.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacruel",
+            "Pelipper",
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Remoraid",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Wailmer",
+            "Octillery",
+            "Wailord"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pokémon League",
+      "loc": "Pokémon League",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/pokmon_league.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacruel",
+            "Pelipper",
+            "Mantine"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Rayquaza"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Victory Road",
+      "loc": "Victory Road",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/victory_road.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Machoke",
+            "Golbat",
+            "Graveler",
+            "Medicham",
+            "Hariyama",
+            "Gabite",
+            "Rhydon",
+            "Steelix",
+            "Magneton",
+            "Kadabra",
+            "Lickitung",
+            "Marowak",
+            "Azumarill",
+            "Floatzel",
+            "Mawile",
+            "Sableye",
+            "Dewgong"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Floatzel",
+            "Golbat",
+            "Sealeo",
+            "Dewgong",
+            "Lapras"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Moltres"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 224",
+      "loc": "Route 224",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_224.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Beautifly",
+            "Dustox",
+            "Weepinbell",
+            "Chatot",
+            "Roselia",
+            "Gastrodon",
+            "Shuckle",
+            "Xatu",
+            "Gloom"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Tentacruel",
+            "Pelipper",
+            "Gastrodon"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Luvdisc",
+            "Corsola"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Luvdisc",
+            "Corsola"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Pokémon Mansion",
+      "loc": "Pokémon Mansion",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Pokémon_Mansion_(Sinnoh)",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Manaphy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 225",
+      "loc": "Route 225",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_225.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Machoke",
+            "Graveler",
+            "Raticate",
+            "Primeape",
+            "Hariyama",
+            "Grumpig"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwhirl",
+            "Golduck"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 226",
+      "loc": "Route 226",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_226.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Raticate",
+            "Fearow",
+            "Arbok",
+            "Sandslash",
+            "Rapidash",
+            "Dodrio",
+            "Kingler"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Pelipper",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Horsea",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Horsea",
+            "Relicanth"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seadra",
+            "Relicanth"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 227",
+      "loc": "Route 227",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_227.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Rhydon",
+            "Camerupt",
+            "Skarmory",
+            "Gligar",
+            "Weezing",
+            "Torkoal",
+            "Spinda"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 228",
+      "loc": "Route 228",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_228.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Cacturne",
+            "Sandslash",
+            "Dugtrio",
+            "Vibrava",
+            "Claydol",
+            "Hippowdon",
+            "Metang",
+            "Gabite"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Poliwhirl"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Barboach"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Whiscash"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Regirock"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 229",
+      "loc": "Route 229",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_229.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Scyther",
+            "Pinsir",
+            "Ledian",
+            "Roselia",
+            "Venomoth",
+            "Illumise",
+            "Volbeat",
+            "Weepinbell",
+            "Sunkern",
+            "Ariados"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Masquerain"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Goldeen"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Seaking"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Resort Area",
+      "loc": "Resort Area",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/resort_area.md",
+      "encounters": [
+        {
+          "method": "Surf",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Magikarp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Route 230",
+      "loc": "Route 230",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/route_230.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Pelipper",
+            "Floatzel",
+            "Gastrodon",
+            "Golduck",
+            "Tropius",
+            "Zangoose",
+            "Seviper",
+            "Togetic"
+          ]
+        },
+        {
+          "method": "Surf",
+          "species": [
+            "Sealeo",
+            "Tentacruel"
+          ]
+        },
+        {
+          "method": "Old Rod",
+          "species": [
+            "Magikarp",
+            "Corsola",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Good Rod",
+          "species": [
+            "Magikarp",
+            "Corsola",
+            "Wailmer"
+          ]
+        },
+        {
+          "method": "Super Rod",
+          "species": [
+            "Gyarados",
+            "Corsola",
+            "Wailord"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Stark Mountain",
+      "loc": "Stark Mountain",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/stark_mountain.md",
+      "encounters": [
+        {
+          "method": "Grass",
+          "species": [
+            "Fearow",
+            "Rhydon",
+            "Camerupt",
+            "Machoke",
+            "Skarmory",
+            "Gligar",
+            "Magmar",
+            "Torkoal",
+            "Golbat",
+            "Magcargo",
+            "Graveler",
+            "Weezing",
+            "Muk"
+          ]
+        },
+        {
+          "method": "Static",
+          "species": [
+            "Groudon",
+            "Heatran"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Fullmoon Island",
+      "loc": "Fullmoon Island",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Fullmoon_Island",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Cresselia",
+            "Latias",
+            "Latios"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Newmoon Island",
+      "loc": "Newmoon Island",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Newmoon_Island",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Darkrai"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Flower Paradise",
+      "loc": "Flower Paradise",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Flower_Paradise",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Shaymin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hall of Origin",
+      "loc": "Hall of Origin",
+      "url": "https://bulbapedia.bulbagarden.net/wiki/Hall_of_Origin",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Arceus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Veilstone City",
+      "loc": "Veilstone City",
+      "url": "https://github.com/zhenga8533-archive/renegade-platinum-wiki/blob/main/docs/locations/data/veilstone_city.md",
+      "encounters": [
+        {
+          "method": "Static",
+          "species": [
+            "Deoxys"
+          ]
+        }
+      ]
+    }
+  ]
+}
