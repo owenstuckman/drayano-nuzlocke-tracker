@@ -201,3 +201,4 @@ a.info { font-size: 13px; margin-left: 4px; }
 #docLinks { display: flex; gap: 6px; flex-wrap: wrap; }
 a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   background: #23324a; border-radius: 6px; padding: 3px 8px; font-size: 11px; }
+.brand-icon { width: 48px; height: 48px; image-rendering: pixelated; margin-bottom: 6px; }

@@ -310,9 +310,14 @@ async function start(apiImpl) {
   await refresh(true);
   setInterval(() => refresh(false).catch(() => {}), 1500);
 }
+window.addEventListener("error", (e) => (window.__err = String(e.message)));
+window.addEventListener("unhandledrejection", (e) => (window.__err = String(e.reason)));
 window.addEventListener("pywebviewready", () => start(window.pywebview.api));
-// Browser mode (app/devserver.py): proxy API calls over HTTP
-if (location.protocol.startsWith("http")) {
+if (window.pywebview && window.pywebview.api && window.pywebview.api.get_rev) start(window.pywebview.api);
+// Browser mode (app/devserver.py): proxy API calls over HTTP. pywebview also serves the page
+// over http, so only fall back to the proxy when the native bridge never shows up.
+setTimeout(() => {
+  if (started || window.pywebview) return;
   start(new Proxy({}, { get: (_, name) => (...args) =>
     fetch("/api/" + name, { method: "POST", body: JSON.stringify(args) }).then((r) => r.json()) }));
-}
+}, 1200);

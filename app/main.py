@@ -16,6 +16,8 @@ SAVE_EXT = (".sav", ".dsv")
 SKIP_DIRS = {"GitHub", "node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
              "My Music", "My Pictures", "My Videos", "WindowsPowerShell"}
 UI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "index.html")
+ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "icon.ico")
+APP_ID = "Drayano.NuzlockeTracker"
 
 
 class Watcher(threading.Thread):
@@ -179,14 +181,32 @@ class Api:
         return True
 
 
+def _set_window_icon(win):
+    """pywebview's WinForms backend has no icon option; set it on the native Form."""
+    try:
+        from System import Action  # pythonnet, bundled with pywebview on Windows
+        from System.Drawing import Icon
+        form = win.native
+        form.Invoke(Action(lambda: setattr(form, "Icon", Icon(ICON))))
+    except Exception:
+        pass
+
+
 def main():
+    if sys.platform == "win32":
+        try:  # own taskbar group + icon instead of Python's
+            import ctypes
+            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID(APP_ID)
+        except Exception:
+            pass
     store = Store()
     watcher = Watcher(store)
     watcher.start()
     api = Api(store, watcher)
-    webview.create_window("Drayano Nuzlocke Tracker", UI, js_api=api,
-                          width=1360, height=880, min_size=(980, 640), background_color="#1d1d1f")
-    webview.start(debug="--debug" in sys.argv)
+    win = webview.create_window("Drayano Nuzlocke Tracker", UI, js_api=api,
+                                width=1360, height=880, min_size=(980, 640), background_color="#1d1d1f")
+    win.events.shown += lambda: _set_window_icon(win)
+    webview.start(debug="--debug" in sys.argv, icon=ICON)
 
 
 if __name__ == "__main__":
