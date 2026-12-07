@@ -5,3 +5,4 @@ __pycache__/
 *.dsv
 .claude/settings.local.json
 .claude/worktrees/
+*.stackdump
