@@ -211,3 +211,4 @@ a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: 
 .poss .sp img { width: 32px; height: 26px; }
 .pct { font-size: 9px; color: #c9c9cf; line-height: 1; font-variant-numeric: tabular-nums; }
 .caught .pct { font-size: 11px; color: var(--yellow); }
+.rnote { color: #9cc6ff; font-size: 12px; cursor: help; margin-left: 4px; }

@@ -194,7 +194,7 @@ function renderEncounters(run) {
           return sp.id ? `<span class="sp" title="${esc(tip)}"><img src="${dexIcon(sp.id)}">${pct}</span>`
                        : `<span class="sp-txt" title="${esc(tip)}">${esc(sp.name)} ${pct}</span>`;
         }).join("")}
-        ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}${p.rates_note ? `<span class="tiny"> · ${esc(p.rates_note)}</span>` : ""}</div>`).join("")
+        ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}${p.rates_note ? `<span class="rnote" title="${esc(p.rates_note)}">ⓘ</span>` : ""}</div>`).join("")
         || '<span class="muted tiny">no encounter data</span>';
       return `<tr class="st-none"><td class="idx">${i + 1}</td>${locCell}
         <td colspan="3">${poss}</td>

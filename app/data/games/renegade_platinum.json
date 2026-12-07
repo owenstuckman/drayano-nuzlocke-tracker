@@ -322,6 +322,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -329,6 +333,10 @@
           "species": [
             "Magikarp",
             "Poliwag"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -336,6 +344,10 @@
           "species": [
             "Magikarp",
             "Poliwag"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -343,6 +355,10 @@
           "species": [
             "Gyarados",
             "Poliwhirl"
+          ],
+          "rates": [
+            65,
+            35
           ]
         }
       ]
@@ -370,7 +386,17 @@
             "Nidoran♂",
             "Nidoran♀",
             "Hoothoot"
-          ]
+          ],
+          "rates": [
+            30,
+            30,
+            20,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Kricketot: morning only; Hoothoot: night only"
         },
         {
           "method": "Static",
@@ -409,6 +435,14 @@
             "Azurill",
             "Psyduck",
             "Wingull"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -416,24 +450,37 @@
           "species": [
             "Surskit",
             "Masquerain"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -454,7 +501,18 @@
             "Growlithe",
             "Burmy",
             "Hoothoot"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20
+          ],
+          "rates_note": "Hoothoot: night only"
         }
       ]
     },
@@ -477,13 +535,31 @@
             "Sunkern",
             "Oddish",
             "Spinarak"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Ledyba: morning only; Oddish: night only; Spinarak: night only"
         },
         {
           "method": "Surf",
           "species": [
             "Marill",
             "Azumarill"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -492,6 +568,11 @@
             "Magikarp",
             "Goldeen",
             "Corphish"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -500,6 +581,11 @@
             "Magikarp",
             "Goldeen",
             "Corphish"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -508,6 +594,11 @@
             "Gyarados",
             "Seaking",
             "Crawdaunt"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -559,6 +650,14 @@
             "Psyduck",
             "Sandshrew",
             "Makuhita"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -566,6 +665,10 @@
           "species": [
             "Wooper",
             "Quagsire"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -573,6 +676,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -580,6 +687,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -587,6 +698,10 @@
           "species": [
             "Gyarados",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            35
           ]
         }
       ]
@@ -606,6 +721,15 @@
             "Lotad",
             "Cubone",
             "Abra"
+          ],
+          "rates": [
+            25,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -613,6 +737,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -620,6 +748,10 @@
           "species": [
             "Magikarp",
             "Corphish"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -627,6 +759,10 @@
           "species": [
             "Magikarp",
             "Corphish"
+          ],
+          "rates": [
+            60,
+            35
           ]
         },
         {
@@ -634,6 +770,10 @@
           "species": [
             "Gyarados",
             "Crawdaunt"
+          ],
+          "rates": [
+            60,
+            35
           ]
         }
       ]
@@ -666,6 +806,12 @@
             "Geodude",
             "Diglett",
             "Riolu"
+          ],
+          "rates": [
+            35,
+            35,
+            20,
+            10
           ]
         },
         {
@@ -673,6 +819,10 @@
           "species": [
             "Zubat",
             "Golbat"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -680,6 +830,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -687,6 +841,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -694,6 +852,10 @@
           "species": [
             "Gyarados",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -717,6 +879,13 @@
             "Ponyta",
             "Phanpy",
             "Larvitar"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -727,6 +896,13 @@
             "Metapod",
             "Kakuna",
             "Munchlax"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -745,6 +921,14 @@
             "Aron",
             "Onix",
             "Trapinch"
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -763,6 +947,14 @@
             "Voltorb",
             "Drifloon",
             "Pachirisu"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            20,
+            10,
+            10
           ]
         },
         {
@@ -772,6 +964,12 @@
             "Tentacool",
             "Gastrodon",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -780,6 +978,11 @@
             "Magikarp",
             "Shellder",
             "Chinchou"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -788,6 +991,11 @@
             "Magikarp",
             "Shellder",
             "Chinchou"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -796,6 +1004,11 @@
             "Gyarados",
             "Cloyster",
             "Lanturn"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -806,6 +1019,13 @@
             "Caterpie",
             "Weedle",
             "Munchlax"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -844,6 +1064,13 @@
             "Exeggcute",
             "Seedot",
             "Tangela"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -869,7 +1096,23 @@
             "Exeggcute",
             "Volbeat",
             "Illumise"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10,
+            20,
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in South: Shellos, Mareep, Buizel, Hoppip, Pachirisu, Venonat | North: Bidoof, Slowpoke, Marill, Croagunk, Exeggcute, Volbeat, Illumise; Venonat: night only"
         },
         {
           "method": "Surf",
@@ -880,7 +1123,16 @@
             "Tentacruel",
             "Marill",
             "Azumarill"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5,
+            90,
+            10
+          ],
+          "rates_note": "highest in South: Shellos, Tentacool, Gastrodon, Tentacruel | North: Marill, Azumarill"
         },
         {
           "method": "Old Rod",
@@ -889,7 +1141,14 @@
             "Shellder",
             "Chinchou",
             "Corphish"
-          ]
+          ],
+          "rates": [
+            65,
+            30,
+            10,
+            35
+          ],
+          "rates_note": "highest in North: Magikarp, Corphish | South: Shellder, Chinchou"
         },
         {
           "method": "Good Rod",
@@ -898,7 +1157,14 @@
             "Shellder",
             "Chinchou",
             "Corphish"
-          ]
+          ],
+          "rates": [
+            65,
+            30,
+            10,
+            35
+          ],
+          "rates_note": "highest in North: Magikarp, Corphish | South: Shellder, Chinchou"
         },
         {
           "method": "Super Rod",
@@ -907,7 +1173,14 @@
             "Cloyster",
             "Lanturn",
             "Crawdaunt"
-          ]
+          ],
+          "rates": [
+            65,
+            30,
+            10,
+            35
+          ],
+          "rates_note": "highest in North: Gyarados, Crawdaunt | South: Cloyster, Lanturn"
         },
         {
           "method": "Honey Tree",
@@ -922,7 +1195,20 @@
             "Hoothoot",
             "Taillow",
             "Farfetch’d"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10,
+            30,
+            20,
+            20,
+            20,
+            10
+          ],
+          "rates_note": "highest in South: Combee, Burmy, Pineco, Wurmple, Heracross | North: Starly, Pidgey, Hoothoot, Taillow, Farfetch’d"
         }
       ]
     },
@@ -942,12 +1228,26 @@
             "Taillow",
             "Murkrow",
             "Misdreavus"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Murkrow: night only; Misdreavus: night only"
         },
         {
           "method": "Honey Tree",
           "species": [
             "Beedrill"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -972,6 +1272,14 @@
             "Shuppet",
             "Raticate",
             "Haunter"
+          ],
+          "rates": [
+            40,
+            30,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -993,6 +1301,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1001,6 +1313,11 @@
             "Magikarp",
             "Poliwag",
             "Dratini"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1009,6 +1326,11 @@
             "Magikarp",
             "Poliwag",
             "Dratini"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1017,6 +1339,11 @@
             "Gyarados",
             "Poliwhirl",
             "Dragonair"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -1070,7 +1397,17 @@
             "Natu",
             "Chingling",
             "Bagon"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in West: Chingling | East: Bagon"
         },
         {
           "method": "Honey Tree",
@@ -1080,6 +1417,13 @@
             "Metapod",
             "Kakuna",
             "Munchlax"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -1119,7 +1463,31 @@
             "Absol",
             "Donphan",
             "Ursaring"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in Route 211 Entrance: Geodude, Bronzor, Cleffa, Nosepass, Chingling, Zubat, Beldum, Solrock, Lunatone | Tunnel to Route 211 Entrance: Clefairy, Chimecho | B1F: Metang | Route 207 Entrance: Golbat | 2F: Graveler, Bronzong | Snow Area: Abomasnow, Medicham, Loudred, Absol, Donphan, Ursaring"
         },
         {
           "method": "Surf",
@@ -1129,7 +1497,15 @@
             "Sealeo",
             "Zubat",
             "Golbat"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            90,
+            10
+          ],
+          "rates_note": "highest in B1F: Spheal, Seel, Sealeo | Route 207 Entrance: Zubat, Golbat"
         },
         {
           "method": "Old Rod",
@@ -1139,7 +1515,15 @@
             "Barboach",
             "Horsea",
             "Dratini"
-          ]
+          ],
+          "rates": [
+            100,
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in B1F: Feebas | Route 207 Entrance: Magikarp, Barboach | 4F: Horsea, Dratini"
         },
         {
           "method": "Good Rod",
@@ -1149,7 +1533,15 @@
             "Barboach",
             "Horsea",
             "Dratini"
-          ]
+          ],
+          "rates": [
+            100,
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in B1F: Feebas | Route 207 Entrance: Magikarp, Barboach | 4F: Horsea, Dratini"
         },
         {
           "method": "Super Rod",
@@ -1159,7 +1551,15 @@
             "Whiscash",
             "Seadra",
             "Dragonair"
-          ]
+          ],
+          "rates": [
+            100,
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in B1F: Feebas | Route 207 Entrance: Gyarados, Whiscash | 4F: Seadra, Dragonair"
         },
         {
           "method": "Static",
@@ -1184,6 +1584,13 @@
             "Smoochum",
             "Snorunt",
             "Sneasel"
+          ],
+          "rates": [
+            30,
+            25,
+            20,
+            15,
+            10
           ]
         }
       ]
@@ -1203,6 +1610,15 @@
             "Spoink",
             "Numel",
             "Gligar"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -1214,6 +1630,14 @@
             "Silcoon",
             "Cascoon",
             "Heracross"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -1234,6 +1658,16 @@
             "Onix",
             "Sableye",
             "Mawile"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -1260,6 +1694,16 @@
             "Zangoose",
             "Seviper",
             "Smeargle"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -1267,6 +1711,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1275,6 +1723,11 @@
             "Magikarp",
             "Goldeen",
             "Remoraid"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1283,6 +1736,11 @@
             "Magikarp",
             "Goldeen",
             "Remoraid"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1291,6 +1749,11 @@
             "Gyarados",
             "Seaking",
             "Octillery"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1301,6 +1764,13 @@
             "Exeggcute",
             "Seedot",
             "Tangela"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -1333,7 +1803,24 @@
             "Lombre",
             "Arbok",
             "Toxicroak"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            15,
+            15,
+            10,
+            5,
+            5
+          ],
+          "rates_note": "highest in North: Staravia, Marill, Roselia, Gloom, Kirlia, Smeargle | South: Croagunk, Grimer, Koffing, Ekans, Lombre, Arbok, Toxicroak"
         },
         {
           "method": "Surf",
@@ -1344,7 +1831,16 @@
             "Wooper",
             "Gastrodon",
             "Quagsire"
-          ]
+          ],
+          "rates": [
+            90,
+            10,
+            60,
+            30,
+            5,
+            5
+          ],
+          "rates_note": "highest in North: Marill, Azumarill | South: Shellos, Wooper, Gastrodon, Quagsire"
         },
         {
           "method": "Old Rod",
@@ -1353,7 +1849,14 @@
             "Goldeen",
             "Barboach",
             "Remoraid"
-          ]
+          ],
+          "rates": [
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in North: Magikarp, Goldeen | South: Barboach, Remoraid"
         },
         {
           "method": "Good Rod",
@@ -1362,7 +1865,14 @@
             "Goldeen",
             "Barboach",
             "Remoraid"
-          ]
+          ],
+          "rates": [
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in North: Magikarp, Goldeen | South: Barboach, Remoraid"
         },
         {
           "method": "Super Rod",
@@ -1371,7 +1881,14 @@
             "Seaking",
             "Whiscash",
             "Octillery"
-          ]
+          ],
+          "rates": [
+            65,
+            35,
+            30,
+            10
+          ],
+          "rates_note": "highest in North: Gyarados, Seaking | South: Whiscash, Octillery"
         },
         {
           "method": "Honey Tree",
@@ -1382,7 +1899,16 @@
             "Nuzleaf",
             "Tangela",
             "Cherrim"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10,
+            30
+          ],
+          "rates_note": "highest in North: Cherubi | South: Cherrim"
         }
       ]
     },
@@ -1402,6 +1928,16 @@
             "Porygon",
             "Happiny",
             "Eevee"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -1430,13 +1966,36 @@
             "Misdreavus",
             "Dusclops",
             "Banette"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            5,
+            5
+          ],
+          "rates_note": "highest in Route 209: Staravia, Glameow, Vulpix, Bonsly, Mime Jr., Snubbull, Meowth, Chansey | Lost Tower: Shuppet, Duskull, Golbat, Haunter, Murkrow, Misdreavus, Dusclops, Banette"
         },
         {
           "method": "Surf",
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1444,6 +2003,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1451,6 +2014,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1458,6 +2025,10 @@
           "species": [
             "Gyarados",
             "Seaking"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1468,6 +2039,13 @@
             "Noctowl",
             "Swellow",
             "Farfetch’d"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -1488,6 +2066,9 @@
           "method": "Grass",
           "species": [
             "Unown"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -1523,7 +2104,27 @@
             "Seviper",
             "Skarmory",
             "Shelgon"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10,
+            5,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in South: Kricketune, Nuzleaf, Scyther, Pinsir, Miltank, Tauros, Pidgeotto, Rapidash, Noctowl | North: Swablu, Fearow, Machoke, Drifblim, Zangoose, Seviper, Skarmory, Shelgon; Noctowl: night only"
         },
         {
           "method": "Honey Tree",
@@ -1540,13 +2141,32 @@
             "Noctowl",
             "Swellow",
             "Farfetch’d"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            30,
+            20,
+            20,
+            20,
+            10
+          ],
+          "rates_note": "highest in South: Combee, Pineco, Silcoon, Cascoon, Wormadam, Mothim, Heracross | North: Staravia, Pidgeotto, Noctowl, Swellow, Farfetch’d"
         },
         {
           "method": "Surf",
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1555,6 +2175,11 @@
             "Magikarp",
             "Horsea",
             "Dratini"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1563,6 +2188,11 @@
             "Magikarp",
             "Horsea",
             "Dratini"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1571,6 +2201,11 @@
             "Gyarados",
             "Seadra",
             "Dragonair"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -1590,6 +2225,15 @@
             "Mightyena",
             "Linoone",
             "Hypno"
+          ],
+          "rates": [
+            25,
+            20,
+            15,
+            15,
+            10,
+            10,
+            5
           ]
         },
         {
@@ -1600,6 +2244,13 @@
             "Metapod",
             "Kakuna",
             "Munchlax"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -1618,6 +2269,14 @@
             "Numel",
             "Spoink",
             "Cacnea"
+          ],
+          "rates": [
+            30,
+            20,
+            15,
+            15,
+            10,
+            10
           ]
         },
         {
@@ -1625,6 +2284,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1632,6 +2295,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1639,6 +2306,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1646,6 +2317,10 @@
           "species": [
             "Gyarados",
             "Seaking"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -1656,6 +2331,13 @@
             "Butterfree",
             "Beedrill",
             "Munchlax"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -1675,6 +2357,15 @@
             "Loudred",
             "Ditto",
             "Dugtrio"
+          ],
+          "rates": [
+            25,
+            20,
+            15,
+            15,
+            10,
+            10,
+            5
           ]
         }
       ]
@@ -1692,6 +2383,13 @@
             "Nidorina",
             "Nidorino",
             "Kricketune"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -1710,6 +2408,14 @@
             "Swellow",
             "Chatot",
             "Shuckle"
+          ],
+          "rates": [
+            25,
+            20,
+            20,
+            20,
+            10,
+            5
           ]
         },
         {
@@ -1719,6 +2425,12 @@
             "Wingull",
             "Tentacruel",
             "Pelipper"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -1727,6 +2439,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1735,6 +2452,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1743,6 +2465,11 @@
             "Gyarados",
             "Octillery",
             "Wailord"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1753,6 +2480,13 @@
             "Noctowl",
             "Swellow",
             "Farfetch’d"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         },
         {
@@ -1775,6 +2509,12 @@
             "Shellos",
             "Tentacruel",
             "Gastrodon"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -1783,6 +2523,11 @@
             "Magikarp",
             "Poliwag",
             "Carvanha"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1791,6 +2536,11 @@
             "Magikarp",
             "Poliwag",
             "Carvanha"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1799,6 +2549,11 @@
             "Gyarados",
             "Poliwhirl",
             "Sharpedo"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1834,13 +2589,37 @@
             "Swalot",
             "Breloom",
             "Drapion"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10,
+            30,
+            20,
+            20,
+            10,
+            10,
+            10,
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in Area 1/2: Bibarel, Quagsire, Tropius, Tangela, Carnivine | Area 3/4: Parasect, Exeggcute, Croagunk, Toxicroak, Kangaskhan, Yanma | Area 5/6: Skorupi, Gulpin, Shroomish, Swalot, Breloom, Drapion"
         },
         {
           "method": "Surf",
           "species": [
             "Wooper",
             "Quagsire"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1849,6 +2628,11 @@
             "Magikarp",
             "Barboach",
             "Carvanha"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1857,6 +2641,11 @@
             "Magikarp",
             "Barboach",
             "Carvanha"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1865,6 +2654,11 @@
             "Gyarados",
             "Whiscash",
             "Sharpedo"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -1879,6 +2673,10 @@
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1886,6 +2684,10 @@
           "species": [
             "Magikarp",
             "Relicanth"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1893,6 +2695,10 @@
           "species": [
             "Magikarp",
             "Relicanth"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1900,6 +2706,10 @@
           "species": [
             "Gyarados",
             "Relicanth"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -1916,6 +2726,12 @@
             "Tentacool",
             "Pelipper",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -1924,6 +2740,11 @@
             "Krabby",
             "Horsea",
             "Clamperl"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1932,6 +2753,11 @@
             "Krabby",
             "Horsea",
             "Clamperl"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1941,6 +2767,12 @@
             "Horsea",
             "Huntail",
             "Gorebyss"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         }
       ]
@@ -1957,6 +2789,12 @@
             "Mantyke",
             "Pelipper",
             "Mantine"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -1965,6 +2803,11 @@
             "Luvdisc",
             "Horsea",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1973,6 +2816,11 @@
             "Luvdisc",
             "Horsea",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -1981,6 +2829,11 @@
             "Luvdisc",
             "Seadra",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2006,6 +2859,15 @@
             "Farfetch’d",
             "Girafarig",
             "Dodrio"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2015,6 +2877,12 @@
             "Tentacool",
             "Pelipper",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2023,6 +2891,11 @@
             "Krabby",
             "Horsea",
             "Clamperl"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2031,6 +2904,11 @@
             "Krabby",
             "Horsea",
             "Clamperl"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2040,6 +2918,12 @@
             "Horsea",
             "Huntail",
             "Gorebyss"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2050,6 +2934,13 @@
             "Exeggcute",
             "Nuzleaf",
             "Tangela"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            20,
+            10
           ]
         }
       ]
@@ -2067,6 +2958,13 @@
             "Magneton",
             "Manectric",
             "Forretress"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            15,
+            15
           ]
         },
         {
@@ -2076,12 +2974,21 @@
             "Tentacool",
             "Gastrodon",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2089,6 +2996,10 @@
           "species": [
             "Magikarp",
             "Finneon"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -2097,6 +3008,11 @@
             "Gyarados",
             "Lumineon",
             "Shellder"
+          ],
+          "rates": [
+            60,
+            35,
+            5
           ]
         },
         {
@@ -2110,6 +3026,16 @@
             "Dustox",
             "Heracross",
             "Vespiquen"
+          ],
+          "rates": [
+            30,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -2130,6 +3056,16 @@
             "Ditto",
             "Electabuzz",
             "Chatot"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2139,6 +3075,12 @@
             "Shellos",
             "Tentacruel",
             "Gastrodon"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2147,6 +3089,11 @@
             "Magikarp",
             "Finneon",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2155,6 +3102,11 @@
             "Magikarp",
             "Finneon",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2163,6 +3115,11 @@
             "Gyarados",
             "Lumineon",
             "Starmie"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2176,6 +3133,16 @@
             "Dustox",
             "Heracross",
             "Vespiquen"
+          ],
+          "rates": [
+            30,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -2192,6 +3159,12 @@
             "Shellos",
             "Tentacruel",
             "Gastrodon"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2200,6 +3173,11 @@
             "Magikarp",
             "Finneon",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2208,6 +3186,11 @@
             "Magikarp",
             "Finneon",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2216,6 +3199,11 @@
             "Gyarados",
             "Lumineon",
             "Starmie"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -2232,6 +3220,12 @@
             "Tentacool",
             "Pelipper",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2240,6 +3234,11 @@
             "Magikarp",
             "Finneon",
             "Qwilfish"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2248,6 +3247,11 @@
             "Magikarp",
             "Finneon",
             "Qwilfish"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2256,6 +3260,11 @@
             "Gyarados",
             "Lumineon",
             "Qwilfish"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2269,6 +3278,16 @@
             "Nosepass",
             "Rhydon",
             "Steelix"
+          ],
+          "rates": [
+            25,
+            20,
+            15,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
@@ -2294,6 +3313,15 @@
             "Abomasnow",
             "Glalie",
             "Delibird"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -2313,6 +3341,15 @@
             "Abomasnow",
             "Glalie",
             "Delibird"
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         }
       ]
@@ -2333,6 +3370,16 @@
             "Glalie",
             "Froslass",
             "Weavile"
+          ],
+          "rates": [
+            25,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5
           ]
         },
         {
@@ -2356,6 +3403,13 @@
             "Piloswine",
             "Jynx",
             "Glalie"
+          ],
+          "rates": [
+            30,
+            25,
+            20,
+            15,
+            10
           ]
         },
         {
@@ -2364,24 +3418,38 @@
             "Sealeo",
             "Dewgong",
             "Lapras"
+          ],
+          "rates": [
+            60,
+            35,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -2413,30 +3481,50 @@
             "Solrock",
             "Lunatone",
             "Dusclops"
+          ],
+          "rates": [
+            30,
+            20,
+            20,
+            10,
+            10,
+            10
           ]
         },
         {
           "method": "Surf",
           "species": [
             "Golduck"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -2454,6 +3542,13 @@
             "Masquerain",
             "Lickitung",
             "Golduck"
+          ],
+          "rates": [
+            30,
+            30,
+            20,
+            10,
+            10
           ]
         },
         {
@@ -2461,24 +3556,37 @@
           "species": [
             "Surskit",
             "Masquerain"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -2512,7 +3620,18 @@
             "Banette",
             "Lunatone",
             "Solrock"
-          ]
+          ],
+          "rates": [
+            30,
+            25,
+            15,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in Lv 53 - 54: Haunter, Golbat, Bronzong | Lv 65 - 66: Lunatone, Solrock"
         },
         {
           "method": "Static",
@@ -2578,6 +3697,16 @@
             "Flaaffy",
             "Mr. Mime",
             "Chatot"
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2587,6 +3716,12 @@
             "Wingull",
             "Tentacruel",
             "Pelipper"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2595,6 +3730,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2603,6 +3743,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2612,6 +3757,12 @@
             "Wailmer",
             "Octillery",
             "Wailord"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2621,6 +3772,12 @@
             "Heracross",
             "Farfetch’d",
             "Snorlax"
+          ],
+          "rates": [
+            30,
+            30,
+            30,
+            10
           ]
         }
       ]
@@ -2636,6 +3793,11 @@
             "Tentacruel",
             "Pelipper",
             "Mantine"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2644,6 +3806,11 @@
             "Magikarp",
             "Krabby",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2652,6 +3819,11 @@
             "Magikarp",
             "Krabby",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2660,6 +3832,11 @@
             "Gyarados",
             "Kingler",
             "Starmie"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -2675,6 +3852,11 @@
             "Tentacruel",
             "Pelipper",
             "Mantine"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2683,6 +3865,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2691,6 +3878,11 @@
             "Magikarp",
             "Remoraid",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2700,6 +3892,12 @@
             "Wailmer",
             "Octillery",
             "Wailord"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         }
       ]
@@ -2715,6 +3913,11 @@
             "Tentacruel",
             "Pelipper",
             "Mantine"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2723,6 +3926,11 @@
             "Magikarp",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2731,6 +3939,11 @@
             "Magikarp",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2739,6 +3952,11 @@
             "Gyarados",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2774,7 +3992,27 @@
             "Mawile",
             "Sableye",
             "Dewgong"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in 1F: Machoke, Golbat, Medicham, Hariyama, Rhydon | 2F: Steelix, Magneton, Kadabra, Lickitung, Marowak | B1F: Azumarill, Floatzel, Mawile, Sableye, Dewgong"
         },
         {
           "method": "Surf",
@@ -2784,24 +4022,41 @@
             "Sealeo",
             "Dewgong",
             "Lapras"
-          ]
+          ],
+          "rates": [
+            65,
+            35,
+            60,
+            30,
+            10
+          ],
+          "rates_note": "highest in B1F: Floatzel, Golbat | 1F Back 2: Sealeo, Dewgong, Lapras"
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2829,7 +4084,19 @@
             "Shuckle",
             "Xatu",
             "Gloom"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Gloom: night only"
         },
         {
           "method": "Surf",
@@ -2837,6 +4104,11 @@
             "Tentacruel",
             "Pelipper",
             "Gastrodon"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2845,6 +4117,11 @@
             "Magikarp",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2853,6 +4130,11 @@
             "Magikarp",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2861,6 +4143,11 @@
             "Gyarados",
             "Luvdisc",
             "Corsola"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -2893,6 +4180,15 @@
             "Primeape",
             "Hariyama",
             "Grumpig"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            15,
+            15,
+            5,
+            5
           ]
         },
         {
@@ -2900,6 +4196,10 @@
           "species": [
             "Poliwhirl",
             "Golduck"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -2907,6 +4207,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -2914,6 +4218,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -2921,6 +4229,10 @@
           "species": [
             "Gyarados",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            35
           ]
         }
       ]
@@ -2940,6 +4252,15 @@
             "Rapidash",
             "Dodrio",
             "Kingler"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            10
           ]
         },
         {
@@ -2947,6 +4268,10 @@
           "species": [
             "Pelipper",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -2955,6 +4280,11 @@
             "Magikarp",
             "Horsea",
             "Relicanth"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2963,6 +4293,11 @@
             "Magikarp",
             "Horsea",
             "Relicanth"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2971,6 +4306,11 @@
             "Gyarados",
             "Seadra",
             "Relicanth"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         }
       ]
@@ -2990,12 +4330,24 @@
             "Weezing",
             "Torkoal",
             "Spinda"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            10
           ]
         },
         {
           "method": "Surf",
           "species": [
             "Poliwhirl"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3003,6 +4355,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3010,6 +4366,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3017,6 +4377,10 @@
           "species": [
             "Gyarados",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            35
           ]
         }
       ]
@@ -3037,12 +4401,25 @@
             "Hippowdon",
             "Metang",
             "Gabite"
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5
           ]
         },
         {
           "method": "Surf",
           "species": [
             "Poliwhirl"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3050,6 +4427,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3057,6 +4438,10 @@
           "species": [
             "Magikarp",
             "Barboach"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3064,6 +4449,10 @@
           "species": [
             "Gyarados",
             "Whiscash"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3092,12 +4481,28 @@
             "Weepinbell",
             "Sunkern",
             "Ariados"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            15,
+            10,
+            5,
+            5,
+            5,
+            20,
+            20
+          ],
+          "rates_note": "Ledian: morning only; Ariados: night only"
         },
         {
           "method": "Surf",
           "species": [
             "Masquerain"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3105,6 +4510,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3112,6 +4521,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            65,
+            35
           ]
         },
         {
@@ -3119,6 +4532,10 @@
           "species": [
             "Gyarados",
             "Seaking"
+          ],
+          "rates": [
+            65,
+            35
           ]
         }
       ]
@@ -3132,24 +4549,36 @@
           "method": "Surf",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3170,6 +4599,16 @@
             "Zangoose",
             "Seviper",
             "Togetic"
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10,
+            5
           ]
         },
         {
@@ -3177,6 +4616,10 @@
           "species": [
             "Sealeo",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -3185,6 +4628,11 @@
             "Magikarp",
             "Corsola",
             "Wailmer"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -3193,6 +4641,11 @@
             "Magikarp",
             "Corsola",
             "Wailmer"
+          ],
+          "rates": [
+            65,
+            30,
+            10
           ]
         },
         {
@@ -3201,6 +4654,11 @@
             "Gyarados",
             "Corsola",
             "Wailord"
+          ],
+          "rates": [
+            65,
+            30,
+            10
           ]
         }
       ]
@@ -3226,7 +4684,23 @@
             "Graveler",
             "Weezing",
             "Muk"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "highest in Outside: Fearow, Camerupt, Skarmory, Gligar, Magmar | Entrance: Golbat, Graveler, Weezing, Muk | Interior: Magcargo"
         },
         {
           "method": "Static",

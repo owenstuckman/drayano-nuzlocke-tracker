@@ -330,6 +330,10 @@
           "species": [
             "Tentacool",
             "Tentacruel"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -338,6 +342,11 @@
             "Shellder",
             "Magikarp",
             "Chinchou"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         },
         {
@@ -345,6 +354,10 @@
           "species": [
             "Chinchou",
             "Shellder"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -353,6 +366,11 @@
             "Shellder",
             "Lanturn",
             "Gyarados"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -379,7 +397,24 @@
             "Raticate",
             "Plusle",
             "Minun"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            10,
+            10,
+            5,
+            5,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Hoothoot, Poochyena: night only; Furret, Raticate, Plusle, Minun: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -405,7 +440,24 @@
             "Igglybuff",
             "Graveler",
             "Fearow"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Clefairy, Houndour, Shinx: night only; Igglybuff, Graveler, Fearow: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -419,6 +471,10 @@
           "species": [
             "Marill",
             "Azumarill"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -427,6 +483,11 @@
             "Magikarp",
             "Krabby",
             "Corphish"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -435,6 +496,11 @@
             "Krabby",
             "Finneon",
             "Corphish"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -443,6 +509,11 @@
             "Lumineon",
             "Kingler",
             "Crawdaunt"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -476,7 +547,25 @@
             "Hoothoot",
             "Lombre",
             "Nuzleaf"
-          ]
+          ],
+          "rates": [
+            20,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            5,
+            5,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Ledyba: morning only; Spinarak, Hoothoot: night only; Kricketot: morning/night only; Lombre, Nuzleaf: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
@@ -485,6 +574,12 @@
             "Lotad",
             "Poliwhirl",
             "Lombre"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -493,6 +588,11 @@
             "Poliwag",
             "Goldeen",
             "Psyduck"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -501,6 +601,11 @@
             "Psyduck",
             "Goldeen",
             "Poliwhirl"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -509,6 +614,11 @@
             "Poliwhirl",
             "Seaking",
             "Golduck"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -554,7 +664,29 @@
             "Spinarak",
             "Beautifly",
             "Dustox"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            2,
+            5,
+            4,
+            4,
+            1,
+            1,
+            20,
+            5,
+            4,
+            4,
+            20,
+            1,
+            1
+          ],
+          "rates_note": "Ledyba, Butterfree, Beedrill: morning only; Spinarak, Beautifly, Dustox: night only; Metapod, Kakuna: morning/night only"
         },
         {
           "method": "Surf",
@@ -562,6 +694,11 @@
             "Marill",
             "Surskit",
             "Masquerain"
+          ],
+          "rates": [
+            60,
+            35,
+            5
           ]
         },
         {
@@ -570,6 +707,11 @@
             "Slowpoke",
             "Tentacool",
             "Feebas"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         },
         {
@@ -578,6 +720,11 @@
             "Tentacool",
             "Slowpoke",
             "Feebas"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -585,6 +732,10 @@
           "species": [
             "Poliwag",
             "Magikarp"
+          ],
+          "rates": [
+            84,
+            16
           ]
         }
       ]
@@ -620,13 +771,37 @@
             "Dunsparce",
             "Chingling",
             "Wynaut"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            20,
+            15,
+            5,
+            20,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10,
+            4,
+            4,
+            2,
+            10
+          ],
+          "rates_note": "Wynaut: night only; Quagsire, Golem: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Teddiursa, Slugma)"
         },
         {
           "method": "Swarm",
           "species": [
             "Larvitar"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
@@ -635,7 +810,14 @@
             "Wooper",
             "Gastrodon",
             "Magikarp"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
@@ -643,7 +825,13 @@
             "Goldeen",
             "Barboach",
             "Wooper"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
@@ -651,7 +839,13 @@
             "Goldeen",
             "Barboach",
             "Quagsire"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
@@ -659,13 +853,23 @@
             "Seaking",
             "Whiscash",
             "Quagsire"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Rock Smash",
           "species": [
             "Dunsparce",
             "Geodude"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -687,13 +891,21 @@
           "method": "Swarm",
           "species": [
             "Whiscash"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Poliwag",
             "Poliwhirl"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -702,6 +914,11 @@
             "Magikarp",
             "Poliwag",
             "Staryu"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -710,6 +927,11 @@
             "Poliwag",
             "Staryu",
             "Chinchou"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -718,6 +940,11 @@
             "Poliwhirl",
             "Staryu",
             "Lanturn"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -745,7 +972,25 @@
             "Drifloon",
             "Bibarel",
             "Linoone"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Gastly, Bellsprout, Glameow, Stunky, Drifloon: night only; Bibarel, Linoone: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Bellsprout, Drifloon)"
         }
       ]
     },
@@ -768,7 +1013,21 @@
             "Drifloon",
             "Flaaffy",
             "Magneton"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            15,
+            10,
+            5,
+            15,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Wooper, Drifloon: night only; Flaaffy, Magneton: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
@@ -777,6 +1036,12 @@
             "Tentacool",
             "Quagsire",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -785,6 +1050,11 @@
             "Psyduck",
             "Tentacool",
             "Qwilfish"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         },
         {
@@ -793,6 +1063,11 @@
             "Tentacool",
             "Psyduck",
             "Qwilfish"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -801,6 +1076,11 @@
             "Qwilfish",
             "Tentacruel",
             "Golduck"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -819,13 +1099,26 @@
             "Xatu",
             "Togepi",
             "Unown"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20,
+            20,
+            20,
+            100
+          ],
+          "rates_note": "Xatu, Togepi: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Surf",
           "species": [
             "Wooper",
             "Quagsire"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -834,6 +1127,11 @@
             "Magikarp",
             "Remoraid",
             "Dratini"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -843,6 +1141,12 @@
             "Remoraid",
             "Dratini",
             "Dragonair"
+          ],
+          "rates": [
+            40,
+            40,
+            19,
+            1
           ]
         },
         {
@@ -852,6 +1156,12 @@
             "Relicanth",
             "Dragonair",
             "Octillery"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         },
         {
@@ -859,6 +1169,10 @@
           "species": [
             "Geodude",
             "Nosepass"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -901,7 +1215,34 @@
             "Kangaskhan",
             "Lickilicky",
             "Exploud"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20,
+            10,
+            15,
+            10,
+            5,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Steelix, Lickilicky, Exploud: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Sandshrew, Aron)"
         },
         {
           "method": "Surf",
@@ -910,7 +1251,14 @@
             "Shellos",
             "Quagsire",
             "Gastrodon"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
@@ -918,7 +1266,13 @@
             "Magikarp",
             "Goldeen",
             "Barboach"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
@@ -926,7 +1280,13 @@
             "Magikarp",
             "Goldeen",
             "Barboach"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
@@ -937,7 +1297,16 @@
             "Krabby",
             "Corsola",
             "Kingler"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20,
+            56,
+            40,
+            4
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -961,7 +1330,22 @@
             "Lombre",
             "Toxicroak",
             "Drapion"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Meowth: night only; Lombre, Toxicroak, Drapion: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -996,14 +1380,39 @@
             "Bronzong",
             "Wobbuffet",
             "Glalie"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10
+          ],
+          "rates_note": "Slowbro, Wynaut, Wobbuffet, Glalie: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Slowbro)"
         },
         {
           "method": "Surf",
           "species": [
             "Slowpoke",
             "Slowbro"
-          ]
+          ],
+          "rates": [
+            90,
+            40
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Slowpoke, Slowbro)"
         },
         {
           "method": "Old Rod",
@@ -1011,7 +1420,13 @@
             "Magikarp",
             "Slowpoke",
             "Barboach"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
@@ -1019,7 +1434,13 @@
             "Magikarp",
             "Barboach",
             "Slowpoke"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
@@ -1027,7 +1448,13 @@
             "Gyarados",
             "Whiscash",
             "Slowbro"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -1081,13 +1508,43 @@
             "Pichu",
             "Gloom",
             "Venomoth"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            5,
+            5,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Ledyba, Beedrill, Butterfree: morning only; Paras, Spinarak, Oddish, Venonat, Carnivine, Misdreavus, Murkrow: night only; Pichu, Gloom, Venomoth: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1095,6 +1552,10 @@
           "species": [
             "Poliwag",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -1102,6 +1563,10 @@
           "species": [
             "Poliwhirl",
             "Gyarados"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -1111,6 +1576,12 @@
             "Gyarados",
             "Poliwrath",
             "Politoed"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         }
       ]
@@ -1136,19 +1607,43 @@
             "Hypno",
             "Ralts",
             "Kirlia"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            9,
+            9,
+            2,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Manectric, Hypno, Ralts, Kirlia: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Kadabra"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Tentacool",
             "Tentacruel"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -1157,6 +1652,11 @@
             "Goldeen",
             "Chinchou",
             "Staryu"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1165,6 +1665,11 @@
             "Goldeen",
             "Chinchou",
             "Staryu"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1174,6 +1679,12 @@
             "Staryu",
             "Lanturn",
             "Starmie"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         }
       ]
@@ -1217,19 +1728,44 @@
             "Noctowl",
             "Skuntank",
             "Purugly"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Meowth, Noctowl: night only; Skuntank, Purugly: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Illumise"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -1237,6 +1773,10 @@
           "species": [
             "Magikarp",
             "Psyduck"
+          ],
+          "rates": [
+            55,
+            45
           ]
         },
         {
@@ -1245,6 +1785,11 @@
             "Luvdisc",
             "Magikarp",
             "Psyduck"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         },
         {
@@ -1253,6 +1798,11 @@
             "Psyduck",
             "Luvdisc",
             "Gyarados"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         }
       ]
@@ -1294,7 +1844,25 @@
             "Butterfree",
             "Beedrill",
             "Weedle"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10,
+            100
+          ],
+          "rates_note": "Poochyena: night only; Nincada: morning/night only; Butterfree, Beedrill: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -1325,7 +1893,23 @@
             "Vespiquen",
             "Bonsly",
             "Mime Jr."
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Noctowl: night only; Vespiquen, Bonsly, Mime Jr.: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -1352,7 +1936,25 @@
             "Mightyena",
             "Arcanine",
             "Ninetales"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Linoone, Ariados, Noctowl, Mightyena: night only; Arcanine, Ninetales: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -1366,12 +1968,19 @@
           "species": [
             "Poliwag",
             "Poliwhirl"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -1379,6 +1988,10 @@
           "species": [
             "Poliwag",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -1386,6 +1999,10 @@
           "species": [
             "Gyarados",
             "Poliwhirl"
+          ],
+          "rates": [
+            60,
+            40
           ]
         }
       ]
@@ -1412,7 +2029,24 @@
             "Linoone",
             "Weezing",
             "Magmar"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Chimecho, Marowak, Weezing, Magmar: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -1452,7 +2086,32 @@
             "Solrock",
             "Lunatone",
             "Gengar"
-          ]
+          ],
+          "rates": [
+            35,
+            20,
+            20,
+            15,
+            5,
+            5,
+            20,
+            20,
+            30,
+            20,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20
+          ],
+          "rates_note": "Gengar: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golbat, Haunter, Raticate, Ditto)"
         }
       ]
     },
@@ -1478,13 +2137,34 @@
             "Skitty",
             "Dodrio",
             "Electabuzz"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Meowth, Skitty: night only; Dodrio, Electabuzz: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Farfetch’d"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         }
       ]
     },
@@ -1510,7 +2190,24 @@
             "Skitty",
             "Rapidash",
             "Primeape"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Meowth, Skitty: night only; Rapidash, Primeape: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -1525,6 +2222,11 @@
             "Tentacool",
             "Wingull",
             "Tentacruel"
+          ],
+          "rates": [
+            65,
+            30,
+            5
           ]
         },
         {
@@ -1532,6 +2234,10 @@
           "species": [
             "Magikarp",
             "Staryu"
+          ],
+          "rates": [
+            85,
+            15
           ]
         },
         {
@@ -1540,6 +2246,11 @@
             "Magikarp",
             "Staryu",
             "Chinchou"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1549,6 +2260,12 @@
             "Chinchou",
             "Lanturn",
             "Gyarados"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         }
       ]
@@ -1581,26 +2298,56 @@
             "Cloyster",
             "Crobat",
             "Starmie"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            20,
+            10,
+            20,
+            20,
+            20,
+            20,
+            10,
+            20,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Staryu, Cloyster, Crobat, Starmie: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Shellder, Staryu)"
         },
         {
           "method": "Surf",
           "species": [
             "Horsea",
             "Seadra"
-          ]
+          ],
+          "rates": [
+            90,
+            10
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
           "species": [
             "Horsea"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
           "species": [
             "Horsea"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
@@ -1608,7 +2355,13 @@
             "Seadra",
             "Horsea",
             "Kingdra"
-          ]
+          ],
+          "rates": [
+            60,
+            40,
+            1
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Seadra)"
         }
       ]
     },
@@ -1625,6 +2378,13 @@
             "Pelipper",
             "Tentacruel",
             "Phione"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            4,
+            1
           ]
         },
         {
@@ -1632,6 +2392,10 @@
           "species": [
             "Tentacool",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -1640,6 +2404,11 @@
             "Finneon",
             "Staryu",
             "Corsola"
+          ],
+          "rates": [
+            55,
+            40,
+            5
           ]
         },
         {
@@ -1648,6 +2417,11 @@
             "Krabby",
             "Corsola",
             "Kingler"
+          ],
+          "rates": [
+            56,
+            40,
+            4
           ]
         }
       ]
@@ -1665,6 +2439,13 @@
             "Mantine",
             "Tentacruel",
             "Phione"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            4,
+            1
           ]
         },
         {
@@ -1673,6 +2454,11 @@
             "Magikarp",
             "Tentacool",
             "Horsea"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1682,6 +2468,12 @@
             "Horsea",
             "Chinchou",
             "Corsola"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         },
         {
@@ -1691,6 +2483,12 @@
             "Corsola",
             "Lanturn",
             "Wailord"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -1714,6 +2512,12 @@
             "Tentacool",
             "Pelipper",
             "Tentacruel"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -1721,6 +2525,10 @@
           "species": [
             "Carvanha",
             "Magikarp"
+          ],
+          "rates": [
+            55,
+            45
           ]
         },
         {
@@ -1728,6 +2536,10 @@
           "species": [
             "Clamperl",
             "Carvanha"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -1736,6 +2548,11 @@
             "Carvanha",
             "Clamperl",
             "Sharpedo"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1743,6 +2560,10 @@
           "species": [
             "Shuckle",
             "Kingler"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -1768,13 +2589,33 @@
             "Yanma",
             "Bellossom",
             "Victreebel"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Venomoth, Noctowl: night only; Yanma, Bellossom, Victreebel: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Altaria"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
@@ -1783,6 +2624,12 @@
             "Seel",
             "Spheal",
             "Staryu"
+          ],
+          "rates": [
+            60,
+            30,
+            9,
+            1
           ]
         },
         {
@@ -1790,6 +2637,10 @@
           "species": [
             "Magikarp",
             "Tentacool"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -1798,6 +2649,11 @@
             "Tentacool",
             "Shellder",
             "Chinchou"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -1807,6 +2663,12 @@
             "Tentacool",
             "Tentacruel",
             "Lanturn"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -1832,13 +2694,33 @@
             "Hippowdon",
             "Onix",
             "Misdreavus"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            8,
+            2,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Claydol, Hippowdon, Onix, Misdreavus: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Rock Smash",
           "species": [
             "Krabby",
             "Graveler"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -1864,7 +2746,23 @@
             "Happiny",
             "Tangrowth",
             "Dugtrio"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Happiny, Tangrowth, Dugtrio: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -1895,19 +2793,41 @@
             "Tyrogue",
             "Cacturne",
             "Vibrava"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Golbat: night only; Tyrogue, Cacturne, Vibrava: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Goldeen"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -1915,6 +2835,10 @@
           "species": [
             "Carvanha",
             "Goldeen"
+          ],
+          "rates": [
+            55,
+            45
           ]
         },
         {
@@ -1924,6 +2848,12 @@
             "Carvanha",
             "Seaking",
             "Sharpedo"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -1970,33 +2900,75 @@
             "Metang",
             "Pupitar",
             "Riolu"
-          ]
+          ],
+          "rates": [
+            30,
+            30,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            5,
+            10,
+            5,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            20
+          ],
+          "rates_note": "Azurill, Cleffa, Golem, Clefable, Riolu: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Graveler, Golbat, Marill, Azurill)"
         },
         {
           "method": "Swarm",
           "species": [
             "Solrock"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Marill",
             "Azumarill"
-          ]
+          ],
+          "rates": [
+            95,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
           "species": [
             "Goldeen"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
           "species": [
             "Barboach",
             "Goldeen"
-          ]
+          ],
+          "rates": [
+            55,
+            45
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
@@ -2005,7 +2977,14 @@
             "Barboach",
             "Seaking",
             "Whiscash"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -2024,6 +3003,9 @@
           "method": "Surf",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2031,6 +3013,10 @@
           "species": [
             "Magikarp",
             "Feebas"
+          ],
+          "rates": [
+            85,
+            15
           ]
         },
         {
@@ -2039,6 +3025,11 @@
             "Magikarp",
             "Gyarados",
             "Feebas"
+          ],
+          "rates": [
+            45,
+            40,
+            15
           ]
         },
         {
@@ -2048,6 +3039,12 @@
             "Feebas",
             "Gyarados",
             "Milotic"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -2085,30 +3082,57 @@
             "Altaria",
             "Happiny",
             "Chansey"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Venomoth: night only; Altaria, Happiny, Chansey: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Slowpoke"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Gyarados"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -2135,13 +3159,34 @@
             "Lickilicky",
             "Combee",
             "Lombre"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            4,
+            1,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Tangrowth, Lickilicky, Combee, Lombre: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Remoraid"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
@@ -2150,6 +3195,12 @@
             "Poliwag",
             "Poliwhirl",
             "Lombre"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -2157,6 +3208,10 @@
           "species": [
             "Magikarp",
             "Remoraid"
+          ],
+          "rates": [
+            85,
+            15
           ]
         },
         {
@@ -2164,6 +3219,10 @@
           "species": [
             "Remoraid",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -2173,6 +3232,12 @@
             "Poliwag",
             "Gyarados",
             "Octillery"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -2209,7 +3274,28 @@
             "Sneasel",
             "Mamoswine",
             "Walrein"
-          ]
+          ],
+          "rates": [
+            30,
+            30,
+            15,
+            10,
+            10,
+            5,
+            30,
+            10,
+            5,
+            10,
+            10,
+            10,
+            5,
+            10,
+            10,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Froslass, Mamoswine, Walrein: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -2222,6 +3308,9 @@
           "method": "Surf",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2229,6 +3318,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         },
         {
@@ -2236,6 +3329,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         },
         {
@@ -2243,6 +3340,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         }
       ]
@@ -2264,6 +3365,11 @@
             "Magikarp",
             "Dratini",
             "Gyarados"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2271,6 +3377,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            84,
+            16
           ]
         },
         {
@@ -2279,6 +3389,11 @@
             "Magikarp",
             "Dratini",
             "Gyarados"
+          ],
+          "rates": [
+            80,
+            16,
+            4
           ]
         },
         {
@@ -2288,6 +3403,12 @@
             "Dratini",
             "Gyarados",
             "Dragonair"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -2311,18 +3432,39 @@
             "Gliscor",
             "Golem",
             "Rhyhorn"
-          ]
+          ],
+          "rates": [
+            30,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Gliscor, Golem, Rhyhorn: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Rhydon"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2330,6 +3472,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         },
         {
@@ -2337,6 +3483,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         },
         {
@@ -2344,6 +3494,10 @@
           "species": [
             "Magikarp",
             "Dratini"
+          ],
+          "rates": [
+            96,
+            4
           ]
         }
       ]
@@ -2367,37 +3521,68 @@
             "Houndour",
             "Jumpluff",
             "Grumpig"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            20,
+            20
+          ],
+          "rates_note": "Wooper, Houndour: night only; Jumpluff, Grumpig: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Feebas"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Buizel",
             "Floatzel"
+          ],
+          "rates": [
+            94,
+            6
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Luvdisc"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Luvdisc"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Luvdisc"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -2420,7 +3605,20 @@
             "Crobat",
             "Azurill",
             "Chingling"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Crobat, Azurill, Chingling: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
@@ -2428,6 +3626,11 @@
             "Goldeen",
             "Slowpoke",
             "Seaking"
+          ],
+          "rates": [
+            60,
+            30,
+            10
           ]
         },
         {
@@ -2435,6 +3638,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -2442,6 +3649,10 @@
           "species": [
             "Goldeen",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -2450,6 +3661,11 @@
             "Goldeen",
             "Gyarados",
             "Seaking"
+          ],
+          "rates": [
+            80,
+            16,
+            4
           ]
         }
       ]
@@ -2473,25 +3689,49 @@
             "Houndoom",
             "Jumpluff",
             "Granbull"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            20,
+            20
+          ],
+          "rates_note": "Quagsire, Houndoom: night only; Jumpluff, Granbull: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Buizel",
             "Floatzel"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Luvdisc"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Luvdisc"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2500,6 +3740,11 @@
             "Lanturn",
             "Luvdisc",
             "Tentacruel"
+          ],
+          "rates": [
+            45,
+            40,
+            15
           ]
         }
       ]
@@ -2538,13 +3783,46 @@
             "Gabite",
             "Metang",
             "Alakazam"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10
+          ],
+          "rates_note": "Crobat, Golem, Chimecho, Exploud, Aggron, Alakazam: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golbat, Graveler, Ursaring, Donphan)"
         },
         {
           "method": "Rock Smash",
           "species": [
             "Geodude",
             "Graveler"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -2565,19 +3843,30 @@
           "method": "Swarm",
           "species": [
             "Lanturn"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Wingull",
             "Pelipper"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Tentacool"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2586,6 +3875,11 @@
             "Tentacool",
             "Chinchou",
             "Shellder"
+          ],
+          "rates": [
+            56,
+            40,
+            4
           ]
         },
         {
@@ -2594,6 +3888,11 @@
             "Shellder",
             "Tentacruel",
             "Lanturn"
+          ],
+          "rates": [
+            44,
+            40,
+            16
           ]
         },
         {
@@ -2601,6 +3900,10 @@
           "species": [
             "Diglett",
             "Shuckle"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -2624,13 +3927,31 @@
             "Linoone",
             "Buizel",
             "Bidoof"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            20,
+            10,
+            25,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Persian, Gloom: night only; Whismur, Linoone, Buizel, Bidoof: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Psyduck",
             "Golduck"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -2638,6 +3959,10 @@
           "species": [
             "Magikarp",
             "Poliwag"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -2645,6 +3970,10 @@
           "species": [
             "Poliwag",
             "Magikarp"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -2653,6 +3982,11 @@
             "Poliwag",
             "Magikarp",
             "Poliwhirl"
+          ],
+          "rates": [
+            80,
+            16,
+            4
           ]
         }
       ]
@@ -2695,7 +4029,25 @@
             "Bellossom",
             "Linoone",
             "Bibarel"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10,
+            5,
+            20,
+            15,
+            10,
+            5,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Gloom, Houndour, Persian, Houndoom: night only; Bellossom, Linoone, Bibarel: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2709,6 +4061,10 @@
           "species": [
             "Grimer",
             "Muk"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -2729,7 +4085,18 @@
             "Drapion",
             "Ninjask",
             "Swalot"
-          ]
+          ],
+          "rates": [
+            35,
+            20,
+            20,
+            10,
+            10,
+            5,
+            20,
+            10
+          ],
+          "rates_note": "Ninjask, Swalot: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2752,7 +4119,21 @@
             "Mismagius",
             "Dusclops",
             "Drifblim"
-          ]
+          ],
+          "rates": [
+            35,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Misdreavus: night only; Swalot, Mismagius, Dusclops, Drifblim: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2774,7 +4155,20 @@
             "Ninjask",
             "Swalot",
             "Honchkrow"
-          ]
+          ],
+          "rates": [
+            35,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Murkrow: night only; Ninjask, Swalot, Honchkrow: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2787,12 +4181,18 @@
           "method": "Surf",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2800,6 +4200,10 @@
           "species": [
             "Magikarp",
             "Gyarados"
+          ],
+          "rates": [
+            96,
+            4
           ]
         },
         {
@@ -2807,6 +4211,10 @@
           "species": [
             "Magikarp",
             "Gyarados"
+          ],
+          "rates": [
+            60,
+            40
           ]
         }
       ]
@@ -2827,7 +4235,18 @@
             "Venomoth",
             "Jumpluff",
             "Ditto"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            20,
+            10,
+            20,
+            20,
+            20
+          ],
+          "rates_note": "Venomoth: night only; Jumpluff, Ditto: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2848,7 +4267,19 @@
             "Jumpluff",
             "Bonsly",
             "Mime Jr."
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            24,
+            20,
+            6,
+            20,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Venomoth: night only; Jumpluff, Bonsly, Mime Jr.: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2870,25 +4301,49 @@
             "Jumpluff",
             "Bonsly",
             "Mime Jr."
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            20,
+            10,
+            20,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Quagsire, Noctowl: night only; Jumpluff, Bonsly, Mime Jr.: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Chansey"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Slowpoke",
             "Slowbro"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2897,6 +4352,11 @@
             "Poliwag",
             "Goldeen",
             "Horsea"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -2905,6 +4365,11 @@
             "Seadra",
             "Poliwhirl",
             "Qwilfish"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -2918,19 +4383,30 @@
           "method": "Swarm",
           "species": [
             "Relicanth"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Slowpoke",
             "Slowbro"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -2939,6 +4415,11 @@
             "Poliwag",
             "Goldeen",
             "Horsea"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -2947,6 +4428,11 @@
             "Seadra",
             "Poliwhirl",
             "Qwilfish"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -2970,7 +4456,21 @@
             "Alakazam",
             "Duskull",
             "Shuppet"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Haunter, Banette: night only; Arcanine, Alakazam, Duskull, Shuppet: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -2995,7 +4495,23 @@
             "Medicham",
             "Staravia",
             "Swellow"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Mightyena, Persian: night only; Medicham, Staravia, Swellow: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -3016,19 +4532,39 @@
             "Nidoqueen",
             "Nidoking",
             "Kangaskhan"
-          ]
+          ],
+          "rates": [
+            25,
+            20,
+            20,
+            15,
+            15,
+            5,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Nidoqueen, Nidoking, Kangaskhan: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Flaaffy"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
@@ -3037,6 +4573,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3044,12 +4585,19 @@
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Seaking"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3080,19 +4628,41 @@
             "Ampharos",
             "Pichu",
             "Elekid"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10,
+            5,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Luxray, Ampharos, Pichu, Elekid: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Fearow",
             "Chinchou"
+          ],
+          "rates": [
+            60,
+            40
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Chinchou"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3100,12 +4670,19 @@
           "species": [
             "Chinchou",
             "Lanturn"
+          ],
+          "rates": [
+            84,
+            16
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Lanturn"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3129,7 +4706,21 @@
             "Mightyena",
             "Noctowl",
             "Jumpluff"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            15,
+            10,
+            5,
+            15,
+            15,
+            15,
+            20
+          ],
+          "rates_note": "Gloom, Mightyena, Noctowl: night only; Jumpluff: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
@@ -3138,6 +4729,12 @@
             "Goldeen",
             "Skiploom",
             "Masquerain"
+          ],
+          "rates": [
+            60,
+            30,
+            6,
+            4
           ]
         },
         {
@@ -3146,6 +4743,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3153,6 +4755,10 @@
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -3162,6 +4768,12 @@
             "Seaking",
             "Dratini",
             "Dragonair"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -3191,13 +4803,31 @@
             "Lopunny",
             "Venonat",
             "Slakoth"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            15,
+            15,
+            20,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Venomoth: night only; Sunflora, Lopunny, Venonat, Slakoth: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Lairon"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
@@ -3206,6 +4836,12 @@
             "Goldeen",
             "Skiploom",
             "Masquerain"
+          ],
+          "rates": [
+            60,
+            30,
+            6,
+            4
           ]
         },
         {
@@ -3214,6 +4850,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3221,6 +4862,10 @@
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -3230,6 +4875,12 @@
             "Seaking",
             "Dratini",
             "Dragonair"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -3246,6 +4897,12 @@
             "Goldeen",
             "Skiploom",
             "Masquerain"
+          ],
+          "rates": [
+            60,
+            30,
+            6,
+            4
           ]
         },
         {
@@ -3254,6 +4911,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3261,6 +4923,10 @@
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -3270,6 +4936,12 @@
             "Seaking",
             "Dratini",
             "Dragonair"
+          ],
+          "rates": [
+            40,
+            40,
+            16,
+            4
           ]
         }
       ]
@@ -3299,12 +4971,35 @@
             "Onix",
             "Aggron",
             "Steelix"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            10,
+            10,
+            5,
+            10,
+            10
+          ],
+          "rates_note": "Absol, Aggron, Steelix: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Rock Smash",
           "species": [
             "Nosepass"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3325,13 +5020,28 @@
             "Jigglypuff",
             "Wigglytuff",
             "Sandslash"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            10,
+            10,
+            9,
+            1,
+            20
+          ],
+          "rates_note": "Sandslash: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -3340,6 +5050,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3348,6 +5063,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3356,6 +5076,11 @@
             "Magikarp",
             "Goldeen",
             "Seaking"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -3382,7 +5107,18 @@
             "Luxray",
             "Tangela",
             "Munchlax"
-          ]
+          ],
+          "rates": [
+            40,
+            20,
+            15,
+            15,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Luxray, Tangela, Munchlax: with Hoenn/Sinnoh radio sound on"
         }
       ],
       "unverified": true
@@ -3400,7 +5136,15 @@
             "Dugtrio",
             "Hippowdon",
             "Dunsparce"
-          ]
+          ],
+          "rates": [
+            80,
+            10,
+            10,
+            20,
+            20
+          ],
+          "rates_note": "Hippowdon, Dunsparce: with Hoenn/Sinnoh radio sound on"
         }
       ]
     },
@@ -3430,13 +5174,32 @@
             "Staraptor",
             "Growlithe",
             "Vulpix"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            15,
+            15,
+            20,
+            15,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Jigglypuff, Noctowl: night only; Wigglytuff, Staraptor, Growlithe, Vulpix: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Spinda"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         }
       ]
     },
@@ -3465,7 +5228,21 @@
             "Solrock",
             "Lunatone",
             "Clefable"
-          ]
+          ],
+          "rates": [
+            30,
+            21,
+            20,
+            15,
+            15,
+            10,
+            10,
+            10,
+            5,
+            5,
+            1
+          ],
+          "rates_note": "Crobat, Golem: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golbat, Clefairy, Graveler, Sandslash, Parasect)"
         },
         {
           "method": "Surf",
@@ -3473,26 +5250,45 @@
             "Wooper",
             "Poliwhirl",
             "Quagsire"
-          ]
+          ],
+          "rates": [
+            64,
+            31,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
           "species": [
             "Magikarp",
             "Poliwag"
-          ]
+          ],
+          "rates": [
+            80,
+            20
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Super Rod",
           "species": [
             "Poliwhirl"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -3528,13 +5324,38 @@
             "Vileplume",
             "Ambipom",
             "Raichu"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            10,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Ledian: morning only; Parasect, Carnivine, Ariados, Murkrow, Misdreavus: night only; Shiftry, Vileplume, Ambipom, Raichu: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Heracross"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         }
       ]
     },
@@ -3564,7 +5385,28 @@
             "Bibarel",
             "Pikachu",
             "Burmy"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            20,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10,
+            20,
+            10,
+            10,
+            25,
+            25,
+            10,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Ariados, Noctowl, Yanma, Bibarel: night only; Pidgeot, Sunkern, Budew, Pikachu, Burmy: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
@@ -3577,24 +5419,36 @@
           "method": "Surf",
           "species": [
             "Poliwag"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Poliwag"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Psyduck"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Goldeen"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3626,13 +5480,39 @@
             "Staraptor",
             "Bibarel",
             "Skiploom"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            5,
+            20,
+            10,
+            10,
+            5,
+            5,
+            5,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Hoothoot, Ponyta, Shinx, Noctowl, Rapidash, Luxio: night only; Staraptor, Bibarel, Skiploom: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Swarm",
           "species": [
             "Linoone"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         }
       ]
     },
@@ -3645,24 +5525,36 @@
           "method": "Surf",
           "species": [
             "Marill"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Finneon"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Tentacool"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Super Rod",
           "species": [
             "Staryu"
+          ],
+          "rates": [
+            100
           ]
         }
       ]
@@ -3683,7 +5575,18 @@
             "Tangrowth",
             "Floatzel",
             "Lickitung"
-          ]
+          ],
+          "rates": [
+            32,
+            28,
+            15,
+            15,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Tangrowth, Floatzel, Lickitung: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
@@ -3691,12 +5594,20 @@
             "Wingull",
             "Wailmer",
             "Pelipper"
+          ],
+          "rates": [
+            64,
+            31,
+            5
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Tentacool"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3705,6 +5616,11 @@
             "Tentacool",
             "Chinchou",
             "Shellder"
+          ],
+          "rates": [
+            56,
+            40,
+            4
           ]
         },
         {
@@ -3713,6 +5629,11 @@
             "Shellder",
             "Tentacruel",
             "Lanturn"
+          ],
+          "rates": [
+            44,
+            40,
+            16
           ]
         }
       ]
@@ -3735,12 +5656,20 @@
             "Tentacool",
             "Tentacruel",
             "Relicanth"
+          ],
+          "rates": [
+            90,
+            6,
+            4
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Tentacool"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3749,6 +5678,11 @@
             "Tentacool",
             "Chinchou",
             "Shellder"
+          ],
+          "rates": [
+            56,
+            40,
+            4
           ]
         },
         {
@@ -3757,6 +5691,11 @@
             "Shellder",
             "Tentacruel",
             "Lanturn"
+          ],
+          "rates": [
+            44,
+            41,
+            15
           ]
         }
       ]
@@ -3774,6 +5713,13 @@
             "Pelipper",
             "Tentacruel",
             "Wailord"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            4,
+            1
           ]
         },
         {
@@ -3781,6 +5727,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -3789,6 +5739,11 @@
             "Goldeen",
             "Finneon",
             "Clamperl"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3798,6 +5753,12 @@
             "Seaking",
             "Huntail",
             "Gorebyss"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         }
       ]
@@ -3840,7 +5801,34 @@
             "Weavile",
             "Lapras",
             "Crobat"
-          ]
+          ],
+          "rates": [
+            30,
+            30,
+            30,
+            35,
+            20,
+            10,
+            20,
+            25,
+            20,
+            15,
+            10,
+            10,
+            10,
+            20,
+            10,
+            10,
+            10,
+            10,
+            5,
+            5,
+            5,
+            10,
+            20,
+            10
+          ],
+          "rates_note": "Staryu, Golduck, Froslass, Walrein, Mamoswine, Slowking, Weavile, Lapras, Crobat: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golbat, Slowbro, Piloswine, Glalie)"
         },
         {
           "method": "Surf",
@@ -3849,6 +5837,12 @@
             "Tentacool",
             "Staryu",
             "Lapras"
+          ],
+          "rates": [
+            60,
+            30,
+            9,
+            1
           ]
         },
         {
@@ -3857,6 +5851,11 @@
             "Magikarp",
             "Horsea",
             "Krabby"
+          ],
+          "rates": [
+            80,
+            15,
+            5
           ]
         },
         {
@@ -3866,6 +5865,12 @@
             "Krabby",
             "Horsea",
             "Shellder"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         },
         {
@@ -3875,6 +5880,12 @@
             "Seadra",
             "Shellder",
             "Kingler"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         }
       ]
@@ -3888,7 +5899,11 @@
           "method": "Swarm",
           "species": [
             "Mantine"
-          ]
+          ],
+          "rates": [
+            40
+          ],
+          "rates_note": "During a swarm (swarm slots replace the normal table)"
         },
         {
           "method": "Surf",
@@ -3897,6 +5912,12 @@
             "Wingull",
             "Pelipper",
             "Mantine"
+          ],
+          "rates": [
+            60,
+            30,
+            5,
+            5
           ]
         },
         {
@@ -3904,6 +5925,10 @@
           "species": [
             "Magikarp",
             "Goldeen"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -3912,6 +5937,11 @@
             "Goldeen",
             "Finneon",
             "Clamperl"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -3921,6 +5951,12 @@
             "Seaking",
             "Huntail",
             "Gorebyss"
+          ],
+          "rates": [
+            40,
+            40,
+            15,
+            5
           ]
         },
         {
@@ -3928,6 +5964,10 @@
           "species": [
             "Kingler",
             "Krabby"
+          ],
+          "rates": [
+            90,
+            10
           ]
         }
       ]
@@ -3948,25 +5988,46 @@
             "Poliwhirl",
             "Lombre",
             "Nuzleaf"
-          ]
+          ],
+          "rates": [
+            30,
+            30,
+            15,
+            15,
+            10,
+            20,
+            10,
+            10
+          ],
+          "rates_note": "Poliwhirl, Lombre, Nuzleaf: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Poliwag",
             "Buizel"
+          ],
+          "rates": [
+            64,
+            36
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Poliwag"
+          ],
+          "rates": [
+            100
           ]
         },
         {
           "method": "Good Rod",
           "species": [
             "Poliwag"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -3974,6 +6035,10 @@
           "species": [
             "Poliwhirl",
             "Politoed"
+          ],
+          "rates": [
+            99,
+            1
           ]
         }
       ]
@@ -3997,13 +6062,31 @@
             "Sneasel",
             "Tangrowth",
             "Arbok"
-          ]
+          ],
+          "rates": [
+            25,
+            25,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            20,
+            20
+          ],
+          "rates_note": "Quagsire, Sneasel: night only; Tangrowth, Arbok: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Poliwag",
             "Poliwhirl"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
@@ -4011,6 +6094,10 @@
           "species": [
             "Luvdisc",
             "Poliwag"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -4019,6 +6106,11 @@
             "Luvdisc",
             "Poliwag",
             "Poliwhirl"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -4026,6 +6118,10 @@
           "species": [
             "Poliwag",
             "Magikarp"
+          ],
+          "rates": [
+            84,
+            16
           ]
         }
       ]
@@ -4049,13 +6145,31 @@
             "Sneasel",
             "Tangrowth",
             "Arbok"
-          ]
+          ],
+          "rates": [
+            35,
+            25,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            5,
+            20,
+            20
+          ],
+          "rates_note": "Dusclops, Quagsire, Sneasel: night only; Tangrowth, Arbok: with Hoenn/Sinnoh radio sound on"
         },
         {
           "method": "Surf",
           "species": [
             "Poliwhirl",
             "Poliwag"
+          ],
+          "rates": [
+            70,
+            30
           ]
         },
         {
@@ -4063,6 +6177,10 @@
           "species": [
             "Luvdisc",
             "Poliwag"
+          ],
+          "rates": [
+            80,
+            20
           ]
         },
         {
@@ -4071,6 +6189,11 @@
             "Luvdisc",
             "Poliwag",
             "Poliwhirl"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         },
         {
@@ -4079,6 +6202,11 @@
             "Poliwhirl",
             "Luvdisc",
             "Gyarados"
+          ],
+          "rates": [
+            40,
+            40,
+            20
           ]
         }
       ]
@@ -4143,7 +6271,56 @@
             "Gabite",
             "Bronzong",
             "Machamp"
-          ]
+          ],
+          "rates": [
+            20,
+            20,
+            15,
+            15,
+            15,
+            10,
+            5,
+            25,
+            40,
+            20,
+            10,
+            10,
+            30,
+            20,
+            20,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            30,
+            20,
+            10,
+            10,
+            5,
+            5,
+            10,
+            10,
+            45,
+            15,
+            5,
+            10,
+            20,
+            20,
+            20,
+            20,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            20,
+            15,
+            20
+          ],
+          "rates_note": "Misdreavus, Dusclops, Lunatone: night only; Weavile, Mamoswine, Gliscor, Flygon, Paras, Rhyperior, Magnezone, Machamp: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Quagsire, Graveler, Golbat, Misdreavus, Magneton, Dusclops)"
         },
         {
           "method": "Surf",
@@ -4153,7 +6330,15 @@
             "Horsea",
             "Seaking",
             "Goldeen"
-          ]
+          ],
+          "rates": [
+            60,
+            30,
+            10,
+            90,
+            10
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Old Rod",
@@ -4162,7 +6347,14 @@
             "Krabby",
             "Corphish",
             "Magikarp"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20,
+            95
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Goldeen)"
         },
         {
           "method": "Good Rod",
@@ -4171,7 +6363,14 @@
             "Krabby",
             "Corphish",
             "Magikarp"
-          ]
+          ],
+          "rates": [
+            60,
+            40,
+            20,
+            40
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Goldeen)"
         },
         {
           "method": "Super Rod",
@@ -4181,7 +6380,15 @@
             "Crawdaunt",
             "Goldeen",
             "Magikarp"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            20,
+            80,
+            16
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Seaking)"
         }
       ]
     },
@@ -4229,12 +6436,19 @@
           "species": [
             "Wooper",
             "Quagsire"
+          ],
+          "rates": [
+            90,
+            10
           ]
         },
         {
           "method": "Old Rod",
           "species": [
             "Magikarp"
+          ],
+          "rates": [
+            100
           ]
         },
         {
@@ -4242,6 +6456,10 @@
           "species": [
             "Magikarp",
             "Poliwag"
+          ],
+          "rates": [
+            95,
+            5
           ]
         },
         {
@@ -4249,6 +6467,10 @@
           "species": [
             "Magikarp",
             "Poliwag"
+          ],
+          "rates": [
+            80,
+            20
           ]
         }
       ]
@@ -4309,7 +6531,52 @@
             "Dusknoir",
             "Lickilicky",
             "Clefairy"
-          ]
+          ],
+          "rates": [
+            40,
+            20,
+            10,
+            10,
+            10,
+            20,
+            10,
+            15,
+            10,
+            15,
+            10,
+            20,
+            10,
+            20,
+            5,
+            15,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            20,
+            15,
+            5,
+            5,
+            10,
+            5,
+            10,
+            10,
+            10,
+            5,
+            4,
+            4,
+            2,
+            10,
+            10,
+            10
+          ],
+          "rates_note": "Gloom, Weepinbell, Rhyhorn, Lickitung: morning only; Hypno, Rapidash, Raichu, Dodrio, Marowak, Wigglytuff: night only; Venomoth, Parasect, Ditto, Chansey: morning/night only; Exploud, Alakazam, Porygon, Rhyperior, Dusknoir, Lickilicky, Clefairy: with Hoenn/Sinnoh radio sound on; Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golbat, Graveler, Sandslash, Gloom, Weepinbell, Venomoth, Parasect, Ditto, Haunter, Kadabra, Electrode, Wobbuffet, Bronzong, Arbok, Raichu, Rhydon, Marowak)"
         },
         {
           "method": "Surf",
@@ -4321,7 +6588,17 @@
             "Tentacruel",
             "Lanturn",
             "Quagsire"
-          ]
+          ],
+          "rates": [
+            60,
+            40,
+            90,
+            60,
+            30,
+            5,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Golduck)"
         },
         {
           "method": "Old Rod",
@@ -4329,7 +6606,13 @@
             "Magikarp",
             "Finneon",
             "Barboach"
-          ]
+          ],
+          "rates": [
+            100,
+            60,
+            40
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         },
         {
           "method": "Good Rod",
@@ -4341,7 +6624,17 @@
             "Lumineon",
             "Seadra",
             "Seaking"
-          ]
+          ],
+          "rates": [
+            60,
+            41,
+            15,
+            40,
+            40,
+            15,
+            5
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Goldeen, Poliwag)"
         },
         {
           "method": "Super Rod",
@@ -4355,13 +6648,29 @@
             "Gyarados",
             "Lumineon",
             "Whiscash"
-          ]
+          ],
+          "rates": [
+            40,
+            40,
+            40,
+            5,
+            40,
+            40,
+            20,
+            40,
+            15
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears (highest shown for Seadra)"
         },
         {
           "method": "Rock Smash",
           "species": [
             "Nosepass"
-          ]
+          ],
+          "rates": [
+            100
+          ],
+          "rates_note": "Combines several floors/areas with separate tables; each rate is for the area(s) where it appears"
         }
       ]
     },
