@@ -10,7 +10,8 @@ import os
 import struct
 from dataclasses import dataclass, field, asdict
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+import sys
+DATA_DIR = os.path.join(getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__))), "data")
 
 
 def _load_lines(name: str) -> list[str]:

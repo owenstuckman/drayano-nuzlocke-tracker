@@ -15,8 +15,9 @@ from store import Store  # noqa: E402
 SAVE_EXT = (".sav", ".dsv")
 SKIP_DIRS = {"GitHub", "node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
              "My Music", "My Pictures", "My Videos", "WindowsPowerShell"}
-UI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "index.html")
-ICON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ui", "icon.ico")
+BASE = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))  # PyInstaller bundle or source
+UI = os.path.join(BASE, "ui", "index.html")
+ICON = os.path.join(BASE, "ui", "icon.ico")
 APP_ID = "Drayano.NuzlockeTracker"
 
 
@@ -206,7 +207,16 @@ def main():
     win = webview.create_window("Drayano Nuzlocke Tracker", UI, js_api=api,
                                 width=1360, height=880, min_size=(980, 640), background_color="#1d1d1f")
     win.events.shown += lambda: _set_window_icon(win)
-    webview.start(debug="--debug" in sys.argv, icon=ICON)
+    func = None
+    if "--selftest" in sys.argv:  # report what the page rendered, then quit (used to verify builds)
+        def func():
+            time.sleep(8)
+            res = win.evaluate_js("JSON.stringify({runs: document.querySelectorAll('.run-card').length,"
+                                  " encounters: document.querySelectorAll('#encBody tr').length})")
+            with open(os.path.join(store.path + ".selftest"), "w") as f:
+                f.write(str(res))
+            win.destroy()
+    webview.start(func, debug="--debug" in sys.argv, icon=ICON)
 
 
 if __name__ == "__main__":
