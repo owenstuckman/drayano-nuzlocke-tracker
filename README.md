@@ -60,8 +60,12 @@ Browser mode (no native window): `python app/devserver.py`, then open http://127
   show their possible encounters and a link to route info. Mark a route Missed / Failed / Dead
   from its row.
 - **Level caps:** gym leaders, rivals, the Elite Four and the Champion. The next cap is highlighted
-  from your badge count. Click a gym to set the badge count yourself (Gen 5 saves don't expose
-  badges yet). Team members over the cap show their level in red.
+  from your badge count. Team members over the cap show their level in red.
+- **Enemy teams:** click any battle in the caps strip to see the trainer's full team (moves, items,
+  abilities, natures), with tabs for starter-dependent or Normal/Challenge variants. "Mark beaten"
+  on a gym sets the badge count yourself (Gen 5 saves don't expose badges yet).
+- **Copy teams:** "Copy my team", "Copy enemy team" and "Copy both" put Showdown-format text on the
+  clipboard, ready to paste into a damage calc or Pokémon Showdown.
 - **Data** lives in `~/.drayano-nuzlocke/db.json`. Name tables come from PKHeX
   (`app/data`). Sprites come from PokeAPI.
 
