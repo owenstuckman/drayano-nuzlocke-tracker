@@ -22,183 +22,3550 @@
       "name": "N",
       "kind": "boss",
       "level": 6,
-      "location": "Accumula Town"
+      "location": "Accumula Town",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Nincada",
+              "level": 6,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Purrloin",
+              "level": 6,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Mankey",
+              "level": 6,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bianca",
       "kind": "rival",
       "level": 10,
-      "location": "Route 2"
+      "location": "Route 2",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Meowth",
+              "level": 9,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Oshawott",
+              "level": 10,
+              "item": null,
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Meowth",
+              "level": 9,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Snivy",
+              "level": 10,
+              "item": null,
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Meowth",
+              "level": 9,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Tepig",
+              "level": 10,
+              "item": null,
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 12,
-      "location": "Striaton City"
+      "location": "Striaton City",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Starly",
+              "level": 11,
+              "item": null,
+              "ability": "Keen Eye",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Tepig",
+              "level": 12,
+              "item": "Oran Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Starly",
+              "level": 11,
+              "item": null,
+              "ability": "Keen Eye",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Oshawott",
+              "level": 12,
+              "item": "Oran Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Starly",
+              "level": 11,
+              "item": null,
+              "ability": "Keen Eye",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Snivy",
+              "level": 12,
+              "item": "Oran Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cilan / Chili / Cress",
       "kind": "gym",
       "badge": 1,
       "level": 14,
-      "location": "Striaton City"
+      "location": "Striaton City",
+      "teams": [
+        {
+          "label": "If you chose Snivy (Chili)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Tepig",
+              "level": 12,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Yawn",
+                "Ember",
+                "Magnitude"
+              ]
+            },
+            {
+              "species": "Charmander",
+              "level": 12,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Scratch",
+                "Dragon Dance",
+                "Ember",
+                "Smokescreen"
+              ]
+            },
+            {
+              "species": "Cyndaquil",
+              "level": 12,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Quick Attack",
+                "Nature Power",
+                "Smokescreen",
+                "Flame Burst"
+              ]
+            },
+            {
+              "species": "Torchic",
+              "level": 12,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Low Kick",
+                "Focus Energy",
+                "Ember",
+                "Feather Dance"
+              ]
+            },
+            {
+              "species": "Chimchar",
+              "level": 12,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Assist",
+                "Fake Out",
+                "Ember",
+                "Torment"
+              ]
+            },
+            {
+              "species": "Pansear",
+              "level": 14,
+              "item": "Oran Berry",
+              "ability": "Gluttony",
+              "nature": null,
+              "moves": [
+                "Nasty Plot",
+                "Bite",
+                "Incinerate",
+                "Protect"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Cress)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Oshawott",
+              "level": 12,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Screech",
+                "Brine",
+                "Air Slash"
+              ]
+            },
+            {
+              "species": "Squirtle",
+              "level": 12,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Iron Defense",
+                "Aqua Jet",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Totodile",
+              "level": 12,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Scratch",
+                "Dragon Dance",
+                "Aqua Jet",
+                "Bite"
+              ]
+            },
+            {
+              "species": "Mudkip",
+              "level": 12,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Ice Ball",
+                "Mud Bomb",
+                "Water Gun"
+              ]
+            },
+            {
+              "species": "Piplup",
+              "level": 12,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Pound",
+                "Icy Wind",
+                "Bubble Beam",
+                "Pluck"
+              ]
+            },
+            {
+              "species": "Panpour",
+              "level": 14,
+              "item": "Oran Berry",
+              "ability": "Gluttony",
+              "nature": null,
+              "moves": [
+                "Nasty Plot",
+                "Bite",
+                "Water Gun",
+                "Protect"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Cilan)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Snivy",
+              "level": 12,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Growth",
+                "Magical Leaf",
+                "Twister"
+              ]
+            },
+            {
+              "species": "Bulbasaur",
+              "level": 12,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Secret Power",
+                "Sleep Powder",
+                "Leech Seed",
+                "Vine Whip"
+              ]
+            },
+            {
+              "species": "Chikorita",
+              "level": 12,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Wring Out",
+                "Synthesis",
+                "Razor Leaf",
+                "Poison Powder"
+              ]
+            },
+            {
+              "species": "Treecko",
+              "level": 12,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Grass Whistle",
+                "Leech Seed",
+                "Absorb",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Turtwig",
+              "level": 12,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Tackle",
+                "Tickle",
+                "Razor Leaf",
+                "Stealth Rock"
+              ]
+            },
+            {
+              "species": "Pansage",
+              "level": 14,
+              "item": "Oran Berry",
+              "ability": "Gluttony",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Bite",
+                "Magical Leaf",
+                "Protect"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 16,
-      "location": "Route 3"
+      "location": "Route 3",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 14,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Roggenrola",
+              "level": 14,
+              "item": null,
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Pansage",
+              "level": 14,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Tepig",
+              "level": 16,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 14,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Roggenrola",
+              "level": 14,
+              "item": null,
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Pansear",
+              "level": 14,
+              "item": null,
+              "ability": "Blaze",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Oshawott",
+              "level": 16,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 14,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Roggenrola",
+              "level": 14,
+              "item": null,
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Panpour",
+              "level": 14,
+              "item": null,
+              "ability": "Torrent",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Snivy",
+              "level": 16,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Lenora",
       "kind": "gym",
       "badge": 2,
       "level": 20,
-      "location": "Nacrene City"
+      "location": "Nacrene City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Stantler",
+              "level": 18,
+              "item": null,
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Hypnosis",
+                "Disable",
+                "Extrasensory"
+              ]
+            },
+            {
+              "species": "Herdier",
+              "level": 18,
+              "item": null,
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Bite",
+                "Helping Hand",
+                "Charm"
+              ]
+            },
+            {
+              "species": "Furret",
+              "level": 18,
+              "item": null,
+              "ability": "Keen Eye",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Follow Me",
+                "Thunderbolt",
+                "Reversal"
+              ]
+            },
+            {
+              "species": "Bibarel",
+              "level": 18,
+              "item": null,
+              "ability": "Moody",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Curse",
+                "Aqua Tail",
+                "Amnesia"
+              ]
+            },
+            {
+              "species": "Watchog",
+              "level": 20,
+              "item": "Sitrus Berry",
+              "ability": "Analytic",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Hypnosis",
+                "Super Fang",
+                "Crunch"
+              ]
+            },
+            {
+              "species": "Bouffalant",
+              "level": 20,
+              "item": "Sitrus Berry",
+              "ability": "Sap Sipper",
+              "nature": null,
+              "moves": [
+                "Retaliate",
+                "Aerial Ace",
+                "Rock Tomb",
+                "Revenge"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "N",
       "kind": "boss",
       "level": 19,
-      "location": "Nacrene City"
+      "location": "Nacrene City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Drilbur",
+              "level": 19,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Bronzor",
+              "level": 19,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Tympole",
+              "level": 19,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Vulpix",
+              "level": 19,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Zorua",
+              "level": 19,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Burgh",
       "kind": "gym",
       "badge": 3,
       "level": 30,
-      "location": "Castelia City"
+      "location": "Castelia City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Masquerain",
+              "level": 28,
+              "item": null,
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Scald",
+                "Silver Wind",
+                "Stun Spore",
+                "Icy Wind"
+              ]
+            },
+            {
+              "species": "Vespiquen",
+              "level": 28,
+              "item": null,
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Acrobatics",
+                "Toxic",
+                "Heal Order",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Heracross",
+              "level": 28,
+              "item": "Flame Orb",
+              "ability": "Guts",
+              "nature": null,
+              "moves": [
+                "Brick Break",
+                "Aerial Ace",
+                "Bug Bite",
+                "Night Slash"
+              ]
+            },
+            {
+              "species": "Yanmega",
+              "level": 28,
+              "item": null,
+              "ability": "Speed Boost",
+              "nature": null,
+              "moves": [
+                "Protect",
+                "U-turn",
+                "Air Slash",
+                "Signal Beam"
+              ]
+            },
+            {
+              "species": "Scolipede",
+              "level": 30,
+              "item": "Sitrus Berry",
+              "ability": "Poison Touch",
+              "nature": null,
+              "moves": [
+                "Toxic",
+                "Rock Climb",
+                "Megahorn",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Leavanny",
+              "level": 30,
+              "item": "Sitrus Berry",
+              "ability": "Swarm",
+              "nature": null,
+              "moves": [
+                "Protect",
+                "Leaf Blade",
+                "X-Scissor",
+                "Grass Whistle"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bianca",
       "kind": "rival",
       "level": 31,
-      "location": "Castelia Gate (Route 4)"
+      "location": "Castelia Gate (Route 4)",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": true,
+          "mons": [
+            {
+              "species": "Munna",
+              "level": 29,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisear",
+              "level": 29,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 31,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Dewott",
+              "level": 31,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": true,
+          "mons": [
+            {
+              "species": "Munna",
+              "level": 29,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simipour",
+              "level": 29,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 31,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Servine",
+              "level": 31,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": true,
+          "mons": [
+            {
+              "species": "Munna",
+              "level": 29,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisage",
+              "level": 29,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 31,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Pignite",
+              "level": 31,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 33,
-      "location": "Route 4"
+      "location": "Route 4",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 31,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Boldore",
+              "level": 31,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Kadabra",
+              "level": 31,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisage",
+              "level": 31,
+              "item": "Expert Belt",
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Pignite",
+              "level": 33,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 31,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Boldore",
+              "level": 31,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Kadabra",
+              "level": 31,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisear",
+              "level": 31,
+              "item": "Expert Belt",
+              "ability": "Blaze",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Dewott",
+              "level": 33,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staravia",
+              "level": 31,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Boldore",
+              "level": 31,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Kadabra",
+              "level": 31,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simipour",
+              "level": 31,
+              "item": "Expert Belt",
+              "ability": "Torrent",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Servine",
+              "level": 33,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "N",
       "kind": "boss",
       "level": 33,
-      "location": "Nimbasa City"
+      "location": "Nimbasa City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Hippopotas",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Maractus",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Gligar",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Larvesta",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Golett",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Sigilyph",
+              "level": 33,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Elesa",
       "kind": "gym",
       "badge": 4,
       "level": 38,
-      "location": "Nimbasa City"
+      "location": "Nimbasa City",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Emolga",
+              "level": 36,
+              "item": null,
+              "ability": "Static",
+              "nature": null,
+              "moves": [
+                "Wild Charge",
+                "U-turn",
+                "Acrobatics",
+                "Roost"
+              ]
+            },
+            {
+              "species": "Manectric",
+              "level": 36,
+              "item": null,
+              "ability": "Static",
+              "nature": null,
+              "moves": [
+                "Thunderbolt",
+                "Volt Switch",
+                "Flamethrower",
+                "Attract"
+              ]
+            },
+            {
+              "species": "Ampharos",
+              "level": 36,
+              "item": null,
+              "ability": "Static",
+              "nature": null,
+              "moves": [
+                "Thunderbolt",
+                "Charge",
+                "Focus Blast",
+                "Cotton Guard"
+              ]
+            },
+            {
+              "species": "Raichu",
+              "level": 36,
+              "item": null,
+              "ability": "Static",
+              "nature": null,
+              "moves": [
+                "Wild Charge",
+                "Volt Switch",
+                "Grass Knot",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Galvantula",
+              "level": 36,
+              "item": null,
+              "ability": "Compound Eyes",
+              "nature": null,
+              "moves": [
+                "Thunder",
+                "Volt Switch",
+                "Signal Beam",
+                "Energy Ball"
+              ]
+            },
+            {
+              "species": "Zebstrika",
+              "level": 38,
+              "item": "Sitrus Berry",
+              "ability": "Sap Sipper",
+              "nature": null,
+              "moves": [
+                "Wild Charge",
+                "Volt Switch",
+                "Flame Charge",
+                "Double Kick"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 38,
-      "location": "Route 5"
+      "location": "Route 5",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 36,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Gigalith",
+              "level": 36,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Alakazam",
+              "level": 36,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisage",
+              "level": 36,
+              "item": "Expert Belt",
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Emboar",
+              "level": 38,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 36,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Gigalith",
+              "level": 36,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Alakazam",
+              "level": 36,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisear",
+              "level": 36,
+              "item": "Expert Belt",
+              "ability": "Blaze",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Samurott",
+              "level": 38,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 36,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Gigalith",
+              "level": 36,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Alakazam",
+              "level": 36,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simipour",
+              "level": 36,
+              "item": "Expert Belt",
+              "ability": "Torrent",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Serperior",
+              "level": 38,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Clay",
       "kind": "gym",
       "badge": 5,
       "level": 44,
-      "location": "Driftveil City"
+      "location": "Driftveil City",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Hippowdon",
+              "level": 42,
+              "item": null,
+              "ability": "Sand Stream",
+              "nature": null,
+              "moves": [
+                "Bulldoze",
+                "Slack Off",
+                "Stealth Rock",
+                "Stone Edge"
+              ]
+            },
+            {
+              "species": "Seismitoad",
+              "level": 42,
+              "item": "Chesto Berry",
+              "ability": "Water Absorb",
+              "nature": null,
+              "moves": [
+                "Earth Power",
+                "Muddy Water",
+                "Sludge Wave",
+                "Rest"
+              ]
+            },
+            {
+              "species": "Steelix",
+              "level": 42,
+              "item": "Passho Berry",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Fire Fang",
+                "Gyro Ball",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Marowak",
+              "level": 42,
+              "item": "Thick Club",
+              "ability": "Mold Breaker",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Stone Edge",
+                "Low Kick",
+                "Perish Song"
+              ]
+            },
+            {
+              "species": "Krookodile",
+              "level": 42,
+              "item": "Persim Berry",
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Crunch",
+                "Thrash",
+                "Torment"
+              ]
+            },
+            {
+              "species": "Excadrill",
+              "level": 44,
+              "item": "Sitrus Berry",
+              "ability": "Sand Rush",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Rock Slide",
+                "X-Scissor",
+                "Swords Dance"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bianca",
       "kind": "rival",
       "level": 43,
-      "location": "Driftveil City"
+      "location": "Driftveil City",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Mienfoo",
+              "level": 41,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Musharna",
+              "level": 41,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 41,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisear",
+              "level": 41,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Samurott",
+              "level": 43,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Mienfoo",
+              "level": 41,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Musharna",
+              "level": 41,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 41,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simipour",
+              "level": 41,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Serperior",
+              "level": 43,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Mienfoo",
+              "level": 41,
+              "item": null,
+              "ability": "Reckless",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Musharna",
+              "level": 41,
+              "item": null,
+              "ability": "Analytic",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Persian",
+              "level": 41,
+              "item": null,
+              "ability": "Technician",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Simisage",
+              "level": 41,
+              "item": null,
+              "ability": "Unburden",
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Emboar",
+              "level": 43,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "N",
       "kind": "boss",
       "level": 47,
-      "location": "Chargestone Cave"
+      "location": "Chargestone Cave",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            },
+            {
+              "species": "Rotom",
+              "level": 47,
+              "item": null,
+              "ability": null,
+              "nature": null,
+              "moves": []
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Skyla",
       "kind": "gym",
       "badge": 6,
       "level": 56,
-      "location": "Mistralton City"
+      "location": "Mistralton City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Mandibuzz",
+              "level": 54,
+              "item": "Chesto Berry",
+              "ability": "Big Pecks",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Torment",
+                "Tailwind",
+                "Rest"
+              ]
+            },
+            {
+              "species": "Skarmory",
+              "level": 54,
+              "item": "Occa Berry",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Spikes",
+                "Steel Wing",
+                "Roost"
+              ]
+            },
+            {
+              "species": "Braviary",
+              "level": 54,
+              "item": "Sitrus Berry",
+              "ability": "Defiant",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Rock Slide",
+                "Crush Claw",
+                "Bulk Up"
+              ]
+            },
+            {
+              "species": "Archeops",
+              "level": 56,
+              "item": "Flying Gem",
+              "ability": "Defeatist",
+              "nature": null,
+              "moves": [
+                "Acrobatics",
+                "Stone Edge",
+                "Earthquake",
+                "Dragon Claw"
+              ]
+            },
+            {
+              "species": "Gliscor",
+              "level": 56,
+              "item": "Toxic Orb",
+              "ability": "Poison Heal",
+              "nature": null,
+              "moves": [
+                "Acrobatics",
+                "Fling",
+                "Earthquake",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Swanna",
+              "level": 56,
+              "item": "Sitrus Berry",
+              "ability": "Big Pecks",
+              "nature": null,
+              "moves": [
+                "Hurricane",
+                "Brine",
+                "Ice Beam",
+                "Tailwind"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 55,
-      "location": "Twist Mountain"
+      "location": "Twist Mountain",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 53,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Retaliate",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 53,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 53,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Charge Beam"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 53,
+              "item": "Lum Berry",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Aqua Tail",
+                "Ice Fang",
+                "Dragon Dance",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Simisage",
+              "level": 53,
+              "item": "Iron Ball",
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Seed Bomb",
+                "Acrobatics",
+                "Fling",
+                "Frenzy Plant"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 55,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": [
+                "Heat Crash",
+                "Bulk Up",
+                "Wild Charge",
+                "Earthquake"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 53,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Retaliate",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 53,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 53,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Charge Beam"
+              ]
+            },
+            {
+              "species": "Whimsicott",
+              "level": 53,
+              "item": "Lum Berry",
+              "ability": "Prankster",
+              "nature": null,
+              "moves": [
+                "Energy Ball",
+                "Hurricane",
+                "Tailwind",
+                "Cotton Guard"
+              ]
+            },
+            {
+              "species": "Simisear",
+              "level": 53,
+              "item": "Iron Ball",
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Flame Burst",
+                "Acrobatics",
+                "Fling",
+                "Blast Burn"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 55,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": [
+                "Scald",
+                "Swords Dance",
+                "Megahorn",
+                "Sacred Sword"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": true,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 53,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Retaliate",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 53,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 53,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Charge Beam"
+              ]
+            },
+            {
+              "species": "Houndoom",
+              "level": 53,
+              "item": "Lum Berry",
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Flamethrower",
+                "Dark Pulse",
+                "Nasty Plot",
+                "Will-O-Wisp"
+              ]
+            },
+            {
+              "species": "Simipour",
+              "level": 53,
+              "item": "Iron Ball",
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Scald",
+                "Acrobatics",
+                "Fling",
+                "Hydro Cannon"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 55,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": [
+                "Leaf Blade",
+                "Leech Seed",
+                "Glare",
+                "Dragon Pulse"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Brycen",
       "kind": "gym",
       "badge": 7,
       "level": 63,
-      "location": "Icirrus City"
+      "location": "Icirrus City",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Abomasnow",
+              "level": 61,
+              "item": "Expert Belt",
+              "ability": "Snow Warning",
+              "nature": null,
+              "moves": [
+                "Blizzard",
+                "Wood Hammer",
+                "Focus Blast",
+                "Ice Shard"
+              ]
+            },
+            {
+              "species": "Glaceon",
+              "level": 61,
+              "item": "Choice Scarf",
+              "ability": "Serene Grace",
+              "nature": null,
+              "moves": [
+                "Blizzard",
+                "Earth Power",
+                "Shadow Ball",
+                "Baton Pass"
+              ]
+            },
+            {
+              "species": "Froslass",
+              "level": 61,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Blizzard",
+                "Thunderbolt",
+                "Shadow Ball",
+                "Disable"
+              ]
+            },
+            {
+              "species": "Vanilluxe",
+              "level": 63,
+              "item": "Never-Melt Ice",
+              "ability": "Weak Armor",
+              "nature": null,
+              "moves": [
+                "Blizzard",
+                "Flash Cannon",
+                "Energy Ball",
+                "Autotomize"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 61,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Blizzard",
+                "Reflect",
+                "Hidden Power",
+                "Protect"
+              ]
+            },
+            {
+              "species": "Beartic",
+              "level": 63,
+              "item": "White Herb",
+              "ability": "Sheer Force",
+              "nature": null,
+              "moves": [
+                "Icicle Crash",
+                "Close Combat",
+                "Waterfall",
+                "Rock Slide"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bianca",
       "kind": "rival",
       "level": 65,
-      "location": "Route 8"
+      "location": "Route 8",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": true,
+          "mons": [
+            {
+              "species": "Persian",
+              "level": 61,
+              "item": "Chople Berry",
+              "ability": "Technician",
+              "nature": null,
+              "moves": [
+                "Nasty Plot",
+                "Hypnosis",
+                "Swift",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Musharna",
+              "level": 59,
+              "item": "Kasib Berry",
+              "ability": "Analytic",
+              "nature": null,
+              "moves": [
+                "Hypnosis",
+                "Psychic",
+                "Energy Ball",
+                "Reflect"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 61,
+              "item": "Coba Berry",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "High Jump Kick",
+                "U-turn",
+                "Stone Edge",
+                "Poison Jab"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 63,
+              "item": "Sitrus Berry",
+              "ability": "Own Tempo",
+              "nature": null,
+              "moves": [
+                "Petal Dance",
+                "Hidden Power",
+                "Sleep Powder",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Simisear",
+              "level": 63,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 65,
+              "item": "Leftovers",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": [
+                "Scald",
+                "Swords Dance",
+                "Megahorn",
+                "Sacred Sword"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": true,
+          "mons": [
+            {
+              "species": "Persian",
+              "level": 61,
+              "item": "Chople Berry",
+              "ability": "Technician",
+              "nature": null,
+              "moves": [
+                "Nasty Plot",
+                "Hypnosis",
+                "Swift",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Musharna",
+              "level": 59,
+              "item": "Kasib Berry",
+              "ability": "Analytic",
+              "nature": null,
+              "moves": [
+                "Hypnosis",
+                "Psychic",
+                "Energy Ball",
+                "Reflect"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 61,
+              "item": "Coba Berry",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "High Jump Kick",
+                "U-turn",
+                "Stone Edge",
+                "Poison Jab"
+              ]
+            },
+            {
+              "species": "Chandelure",
+              "level": 63,
+              "item": "Sitrus Berry",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Flamethrower",
+                "Shadow Ball",
+                "Will-O-Wisp",
+                "Psychic"
+              ]
+            },
+            {
+              "species": "Simipour",
+              "level": 63,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Water Spout"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 65,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": [
+                "Leaf Blade",
+                "Leech Seed",
+                "Glare",
+                "Dragon Pulse"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": true,
+          "mons": [
+            {
+              "species": "Persian",
+              "level": 61,
+              "item": "Chople Berry",
+              "ability": "Technician",
+              "nature": null,
+              "moves": [
+                "Nasty Plot",
+                "Hypnosis",
+                "Swift",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Musharna",
+              "level": 59,
+              "item": "Kasib Berry",
+              "ability": "Analytic",
+              "nature": null,
+              "moves": [
+                "Hypnosis",
+                "Psychic",
+                "Energy Ball",
+                "Reflect"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 61,
+              "item": "Coba Berry",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "High Jump Kick",
+                "U-turn",
+                "Stone Edge",
+                "Poison Jab"
+              ]
+            },
+            {
+              "species": "Milotic",
+              "level": 63,
+              "item": "Sitrus Berry",
+              "ability": "Multiscale",
+              "nature": null,
+              "moves": [
+                "Surf",
+                "Ice Beam",
+                "Hypnosis",
+                "Dragon Tail"
+              ]
+            },
+            {
+              "species": "Simisage",
+              "level": 63,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Power Whip"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 65,
+              "item": "Leftovers",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": [
+                "Heat Crash",
+                "Bulk Up",
+                "Wild Charge",
+                "Earthquake"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Drayden (Blaze Black) / Iris (Volt White)",
       "kind": "gym",
       "badge": 8,
       "level": 66,
-      "location": "Opelucid City"
+      "location": "Opelucid City",
+      "teams": [
+        {
+          "label": "Drayden (Blaze Black)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Druddigon",
+              "level": 64,
+              "item": "Rocky Helmet",
+              "ability": "Rough Skin",
+              "nature": null,
+              "moves": [
+                "Outrage",
+                "Revenge",
+                "Earthquake",
+                "Dragon Tail"
+              ]
+            },
+            {
+              "species": "Charizard",
+              "level": 64,
+              "item": "Salac Berry",
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Belly Drum",
+                "Fire Punch",
+                "Earthquake",
+                "Substitute"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 64,
+              "item": "Yache Berry",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Quiver Dance",
+                "Dragon Pulse",
+                "Earth Power",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Salamence",
+              "level": 64,
+              "item": "Life Orb",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Outrage",
+                "Hydro Pump",
+                "Brick Break",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Kingdra",
+              "level": 64,
+              "item": "White Herb",
+              "ability": "Sniper",
+              "nature": null,
+              "moves": [
+                "Draco Meteor",
+                "Waterfall",
+                "Outrage",
+                "Frost Breath"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 66,
+              "item": "Sitrus Berry",
+              "ability": "Mold Breaker",
+              "nature": null,
+              "moves": [
+                "Dragon Dance",
+                "Outrage",
+                "Earthquake",
+                "Dragon Tail"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Iris (Volt White)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Druddigon",
+              "level": 63,
+              "item": "Rocky Helmet",
+              "ability": "Rough Skin",
+              "nature": null,
+              "moves": [
+                "Outrage",
+                "Revenge",
+                "Earthquake",
+                "Dragon Tail"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 63,
+              "item": "Wacan Berry",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Dragon Dance",
+                "Aqua Tail",
+                "Ice Fang",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Altaria",
+              "level": 63,
+              "item": "Yache Berry",
+              "ability": "Natural Cure",
+              "nature": null,
+              "moves": [
+                "Cotton Guard",
+                "Dragon Pulse",
+                "Ice Beam",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Dragonite",
+              "level": 65,
+              "item": "Sitrus Berry",
+              "ability": "Multiscale",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Dragon Claw",
+                "Hurricane",
+                "Thunder"
+              ]
+            },
+            {
+              "species": "Kingdra",
+              "level": 65,
+              "item": "Damp Rock",
+              "ability": "Swift Swim",
+              "nature": null,
+              "moves": [
+                "Rain Dance",
+                "Hydro Pump",
+                "Dragon Pulse",
+                "Blizzard"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 65,
+              "item": "Dragon Gem",
+              "ability": "Mold Breaker",
+              "nature": null,
+              "moves": [
+                "Dragon Dance",
+                "Outrage",
+                "Earthquake",
+                "Dragon Tail"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "rival",
       "level": 68,
-      "location": "Route 10"
+      "location": "Route 10",
+      "teams": [
+        {
+          "label": "If you chose Snivy",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 66,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Double-Edge",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 66,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 66,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 66,
+              "item": "Lum Berry",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Aqua Tail",
+                "Bounce",
+                "Dragon Dance",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Simisage",
+              "level": 66,
+              "item": "Flying Gem",
+              "ability": "Overgrow",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Power Whip"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 68,
+              "item": "Sitrus Berry",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": [
+                "Flare Blitz",
+                "Bulk Up",
+                "Wild Charge",
+                "Earthquake"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 66,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Double-Edge",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 66,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 66,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Whimsicott",
+              "level": 66,
+              "item": "Lum Berry",
+              "ability": "Prankster",
+              "nature": null,
+              "moves": [
+                "Leech Seed",
+                "Hurricane",
+                "Substitute",
+                "Cotton Guard"
+              ]
+            },
+            {
+              "species": "Simisear",
+              "level": 66,
+              "item": "Flying Gem",
+              "ability": "Blaze",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 68,
+              "item": "Sitrus Berry",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": [
+                "Hydro Pump",
+                "Swords Dance",
+                "Megahorn",
+                "Secret Sword"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott",
+          "double": false,
+          "mons": [
+            {
+              "species": "Staraptor",
+              "level": 66,
+              "item": "Sharp Beak",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Close Combat",
+                "Double-Edge",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 66,
+              "item": "Hard Stone",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Stone Edge",
+                "Stealth Rock",
+                "Earthquake",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 66,
+              "item": "Twisted Spoon",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Psychic",
+                "Shadow Ball",
+                "Energy Ball",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Houndoom",
+              "level": 66,
+              "item": "Lum Berry",
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Flamethrower",
+                "Dark Pulse",
+                "Nasty Plot",
+                "Will-O-Wisp"
+              ]
+            },
+            {
+              "species": "Simipour",
+              "level": 66,
+              "item": "Flying Gem",
+              "ability": "Torrent",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Acrobatics",
+                "Focus Blast",
+                "Water Spout"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 68,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": null,
+              "moves": [
+                "Leaf Blade",
+                "Leech Seed",
+                "Glare",
+                "Draco Meteor"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Shauntal",
       "kind": "e4",
       "level": 73,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Drifblim",
+              "level": 71,
+              "item": "Flame Orb",
+              "ability": "Flare Boost",
+              "nature": null,
+              "moves": [
+                "Tailwind",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Hurricane"
+              ]
+            },
+            {
+              "species": "Golurk",
+              "level": 71,
+              "item": "Soft Sand",
+              "ability": "Iron Fist",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Shadow Punch",
+                "Hammer Arm",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Mismagius",
+              "level": 71,
+              "item": "Spell Tag",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Shadow Ball",
+                "Nasty Plot",
+                "Thunderbolt",
+                "Will-O-Wisp"
+              ]
+            },
+            {
+              "species": "Froslass",
+              "level": 71,
+              "item": "Never-Melt Ice",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Shadow Ball",
+                "Blizzard",
+                "Thunderbolt",
+                "Will-O-Wisp"
+              ]
+            },
+            {
+              "species": "Jellicent",
+              "level": 73,
+              "item": "Mystic Water",
+              "ability": "Cursed Body",
+              "nature": null,
+              "moves": [
+                "Shadow Ball",
+                "Hydro Pump",
+                "Will-O-Wisp",
+                "Recover"
+              ]
+            },
+            {
+              "species": "Chandelure",
+              "level": 73,
+              "item": "Charcoal",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Shadow Ball",
+                "Fire Blast",
+                "Energy Ball",
+                "Psychic"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Grimsley",
       "kind": "e4",
       "level": 73,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Sharpedo",
+              "level": 71,
+              "item": "Rocky Helmet",
+              "ability": "Speed Boost",
+              "nature": null,
+              "moves": [
+                "Protect",
+                "Crunch",
+                "Aqua Jet",
+                "Hydro Pump"
+              ]
+            },
+            {
+              "species": "Liepard",
+              "level": 71,
+              "item": "Liechi Berry",
+              "ability": "Prankster",
+              "nature": null,
+              "moves": [
+                "Thunder Wave",
+                "Sucker Punch",
+                "Charm",
+                "Wild Charge"
+              ]
+            },
+            {
+              "species": "Honchkrow",
+              "level": 71,
+              "item": "Scope Lens",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Thunder Wave",
+                "Brave Bird",
+                "Sucker Punch",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Absol",
+              "level": 71,
+              "item": "Scope Lens",
+              "ability": "Super Luck",
+              "nature": null,
+              "moves": [
+                "Megahorn",
+                "Night Slash",
+                "Psycho Cut",
+                "Perish Song"
+              ]
+            },
+            {
+              "species": "Houndoom",
+              "level": 73,
+              "item": "Focus Sash",
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Dark Pulse",
+                "Fire Blast",
+                "Sucker Punch",
+                "Hidden Power"
+              ]
+            },
+            {
+              "species": "Bisharp",
+              "level": 73,
+              "item": "Black Glasses",
+              "ability": "Defiant",
+              "nature": null,
+              "moves": [
+                "Sucker Punch",
+                "X-Scissor",
+                "Leaf Blade",
+                "Stone Edge"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Caitlin",
       "kind": "e4",
       "level": 73,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Musharna",
+              "level": 71,
+              "item": "Light Clay",
+              "ability": "Telepathy",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Psyshock",
+                "Reflect",
+                "Light Screen"
+              ]
+            },
+            {
+              "species": "Sigilyph",
+              "level": 71,
+              "item": "Life Orb",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Protect",
+                "Hurricane",
+                "Psychic",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Beheeyem",
+              "level": 71,
+              "item": "Wise Glasses",
+              "ability": "Analytic",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Thunderbolt",
+                "Psychic",
+                "Energy Ball"
+              ]
+            },
+            {
+              "species": "Bronzong",
+              "level": 71,
+              "item": "Chesto Berry",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Rest",
+                "Earthquake",
+                "Gyro Ball"
+              ]
+            },
+            {
+              "species": "Gothitelle",
+              "level": 73,
+              "item": "Sitrus Berry",
+              "ability": "Magic Bounce",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Focus Blast",
+                "Psychic",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Reuniclus",
+              "level": 73,
+              "item": "Life Orb",
+              "ability": "Magic Guard",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Thunder",
+                "Psychic",
+                "Energy Ball"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Marshal",
       "kind": "e4",
       "level": 73,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "",
+          "double": true,
+          "mons": [
+            {
+              "species": "Throh",
+              "level": 71,
+              "item": "Flame Orb",
+              "ability": "Guts",
+              "nature": null,
+              "moves": [
+                "Superpower",
+                "Facade",
+                "Fling",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Sawk",
+              "level": 71,
+              "item": "Salac Berry",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Close Combat",
+                "Stone Edge",
+                "Payback",
+                "Return"
+              ]
+            },
+            {
+              "species": "Breloom",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Technician",
+              "nature": null,
+              "moves": [
+                "Spore",
+                "Bullet Seed",
+                "Drain Punch",
+                "Mach Punch"
+              ]
+            },
+            {
+              "species": "Poliwrath",
+              "level": 71,
+              "item": "Wacan Berry",
+              "ability": "Water Absorb",
+              "nature": null,
+              "moves": [
+                "Waterfall",
+                "Brick Break",
+                "Icy Wind",
+                "Vacuum Wave"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 73,
+              "item": "Flying Gem",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Acrobatics",
+                "High Jump Kick",
+                "U-turn",
+                "Stone Edge"
+              ]
+            },
+            {
+              "species": "Conkeldurr",
+              "level": 73,
+              "item": "Chesto Berry",
+              "ability": "Iron Fist",
+              "nature": null,
+              "moves": [
+                "Mach Punch",
+                "Drain Punch",
+                "Stone Edge",
+                "Rest"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "N",
       "kind": "boss",
       "level": 75,
-      "location": "N's Castle"
+      "location": "N's Castle",
+      "teams": [
+        {
+          "label": "Blaze Black",
+          "double": false,
+          "mons": [
+            {
+              "species": "Zoroark",
+              "level": 73,
+              "item": "Dark Gem",
+              "ability": "Illusion",
+              "nature": null,
+              "moves": [
+                "Night Daze",
+                "Focus Blast",
+                "Flamethrower",
+                "Grass Knot"
+              ]
+            },
+            {
+              "species": "Magmortar",
+              "level": 73,
+              "item": "Fire Gem",
+              "ability": "Flash Fire",
+              "nature": null,
+              "moves": [
+                "Thunderbolt",
+                "Focus Blast",
+                "Nasty Plot",
+                "Magma Storm"
+              ]
+            },
+            {
+              "species": "Slowbro",
+              "level": 73,
+              "item": "Water Gem",
+              "ability": "Regenerator",
+              "nature": null,
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Flamethrower",
+                "Slack Off"
+              ]
+            },
+            {
+              "species": "Aerodactyl",
+              "level": 73,
+              "item": "Rock Gem",
+              "ability": "Rock Head",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Thunder Fang",
+                "Head Smash",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Porygon-Z",
+              "level": 73,
+              "item": "Normal Gem",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": [
+                "Tri Attack",
+                "Ice Beam",
+                "Dark Pulse",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Zekrom",
+              "level": 75,
+              "item": "Life Orb",
+              "ability": "Teravolt",
+              "nature": null,
+              "moves": [
+                "Dragon Claw",
+                "Bolt Strike",
+                "Light Screen",
+                "Hone Claws"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Volt White",
+          "double": false,
+          "mons": [
+            {
+              "species": "Zoroark",
+              "level": 73,
+              "item": "Dark Gem",
+              "ability": "Illusion",
+              "nature": null,
+              "moves": [
+                "Night Daze",
+                "Focus Blast",
+                "Flamethrower",
+                "Grass Knot"
+              ]
+            },
+            {
+              "species": "Electivire",
+              "level": 73,
+              "item": "Electric Gem",
+              "ability": "Vital Spirit",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Close Combat",
+                "Volt Tackle",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Slowking",
+              "level": 73,
+              "item": "Water Gem",
+              "ability": "Regenerator",
+              "nature": null,
+              "moves": [
+                "Surf",
+                "Psychic",
+                "Aura Sphere",
+                "Slack Off"
+              ]
+            },
+            {
+              "species": "Aerodactyl",
+              "level": 73,
+              "item": "Rock Gem",
+              "ability": "Rock Head",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Thunder Fang",
+                "Head Smash",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Porygon-Z",
+              "level": 73,
+              "item": "Normal Gem",
+              "ability": "Adaptability",
+              "nature": null,
+              "moves": [
+                "Tri Attack",
+                "Ice Beam",
+                "Dark Pulse",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Reshiram",
+              "level": 75,
+              "item": "White Herb",
+              "ability": "Turboblaze",
+              "nature": null,
+              "moves": [
+                "Dragon Pulse",
+                "Blue Flare",
+                "Reflect",
+                "Draco Meteor"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Ghetsis",
       "kind": "boss",
       "level": 77,
-      "location": "N's Castle"
+      "location": "N's Castle",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Drapion",
+              "level": 75,
+              "item": "Scope Lens",
+              "ability": "Sniper",
+              "nature": null,
+              "moves": [
+                "Night Slash",
+                "Cross Poison",
+                "Storm Throw",
+                "Toxic Spikes"
+              ]
+            },
+            {
+              "species": "Dusknoir",
+              "level": 75,
+              "item": "Sitrus Berry",
+              "ability": "Cursed Body",
+              "nature": null,
+              "moves": [
+                "Payback",
+                "Will-O-Wisp",
+                "Pain Split",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 75,
+              "item": "Flying Gem",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Acrobatics",
+                "Thunder",
+                "Flamethrower",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 75,
+              "item": "Life Orb",
+              "ability": "Moxie",
+              "nature": null,
+              "moves": [
+                "Aqua Tail",
+                "Dragon Dance",
+                "Thunder Wave",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Genesect",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Download",
+              "nature": null,
+              "moves": [
+                "Bug Buzz",
+                "Ice Beam",
+                "Thunderbolt",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Hydreigon",
+              "level": 77,
+              "item": "White Herb",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Draco Meteor",
+                "Fire Blast",
+                "Focus Blast",
+                "Dark Pulse"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Alder",
       "kind": "champion",
       "level": 100,
-      "location": "Pokémon League (postgame)"
+      "location": "Pokémon League (postgame)",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Bouffalant",
+              "level": 95,
+              "item": "Choice Band",
+              "ability": "Reckless",
+              "nature": null,
+              "moves": [
+                "Head Charge",
+                "Earthquake",
+                "Payback"
+              ]
+            },
+            {
+              "species": "Braviary",
+              "level": 95,
+              "item": "Flying Gem",
+              "ability": "Defiant",
+              "nature": null,
+              "moves": [
+                "Brave Bird",
+                "Rock Slide",
+                "Superpower",
+                "Extreme Speed"
+              ]
+            },
+            {
+              "species": "Espeon",
+              "level": 95,
+              "item": "Focus Sash",
+              "ability": "Magic Bounce",
+              "nature": null,
+              "moves": [
+                "Morning Sun",
+                "Psyshock",
+                "Grass Knot",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 95,
+              "item": "Yache Berry",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Draco Meteor",
+                "Earthquake",
+                "Dragon Claw",
+                "Fire Punch"
+              ]
+            },
+            {
+              "species": "Vanilluxe",
+              "level": 95,
+              "item": "Red Card",
+              "ability": "Weak Armor",
+              "nature": null,
+              "moves": [
+                "Frost Breath",
+                "Weather Ball",
+                "Ice Shard",
+                "Energy Ball"
+              ]
+            },
+            {
+              "species": "Volcarona",
+              "level": 100,
+              "item": "Life Orb",
+              "ability": "Drought",
+              "nature": null,
+              "moves": [
+                "Fiery Dance",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Thunderbolt"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "routes": [
