@@ -5,6 +5,7 @@ const SPR = "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/po
 
 let api = null;
 let state = { rev: -1, runs: [], current: null, run: null, tab: "encounters", showHidden: false, filter: "",
+  capSel: null, capVar: 0, capRun: null,
   hideUnvisited: localStorage.getItem("hideUnvisited") === "1" };
 const dexIcon = (id) => SPR + "versions/generation-vii/icons/" + id + ".png";
 
@@ -136,13 +137,104 @@ function monCard(m, game, extra = "") {
 
 function renderCaps(run) {
   $("#capsPanel").hidden = !run.level_caps.length;
-  $("#capHint").textContent = run.badges !== run.save_badges ? `(badges set manually — save says ${run.save_badges})` : "click a gym to set badge count";
-  $("#caps").innerHTML = run.level_caps.map((c) => `<div class="cap-chip ${c.state} ${c.kind || ""}" ${c.kind === "gym" ? `data-badge="${c.badge}"` : ""}
+  $("#capHint").textContent = run.badges !== run.save_badges ? `(badges set manually — save says ${run.save_badges})` : "click a battle to see the team";
+  if (state.capRun !== run.id || state.capSel === null || state.capSel >= run.level_caps.length) {
+    const nx = run.level_caps.findIndex((c) => c.state === "next");
+    state.capSel = nx >= 0 ? nx : Math.max(0, run.level_caps.findIndex((c) => c.state === "todo"));
+    state.capVar = 0;
+    state.capRun = run.id;
+    var scroll = true;
+  }
+  $("#caps").innerHTML = run.level_caps.map((c, i) => `<div class="cap-chip ${c.state} ${c.kind || ""} ${i === state.capSel ? "sel" : ""}" data-i="${i}"
       title="${esc(c.location || "")}${c.unverified ? " (unverified)" : ""}">
       <span class="cap-lv">${c.level}${c.unverified ? "?" : ""}</span><span class="cap-name">${esc(c.name)}</span>
-      <span class="cap-kind">${c.kind === "gym" ? "Badge " + c.badge : esc(c.kind || "")}</span></div>`).join("");
-  const nx = $("#caps .cap-chip.next");
-  if (nx) $("#caps").scrollLeft = nx.offsetLeft - $("#caps").offsetLeft - 120;
+      <span class="cap-kind">${c.kind === "gym" ? "Badge " + c.badge : esc(c.kind || "")}${c.teams && c.teams.length ? "" : " ·"}</span></div>`).join("");
+  const sel = $("#caps .cap-chip.sel");
+  if (scroll && sel) $("#caps").scrollLeft = sel.offsetLeft - $("#caps").offsetLeft - 120;
+  renderFoe(run);
+}
+
+// ------------------------------------------------------------------ enemy teams + Showdown export
+const STAT_NAMES = ["HP", "Atk", "Def", "SpA", "SpD", "Spe"];
+const SD_ORDER = [0, 1, 2, 4, 5, 3]; // save order is HP Atk Def Spe SpA SpD
+const clean = (s) => String(s || "").replace(/[\u2018\u2019]/g, "'").replace(/\u00e9/g, "é");
+
+function showdownMon(m, mine) {
+  const species = m.species_name || m.species;
+  let head = species;
+  if (mine && m.nickname && m.nickname.toUpperCase() !== String(species).toUpperCase()) head = `${m.nickname} (${species})`;
+  if (mine && (m.gender === "M" || m.gender === "F")) head += ` (${m.gender})`;
+  if (m.item) head += ` @ ${clean(m.item)}`;
+  const out = [head];
+  if (m.ability) out.push(`Ability: ${m.ability}`);
+  out.push(`Level: ${m.level}`);
+  if (mine && m.shiny) out.push("Shiny: Yes");
+  if (mine && m.evs && m.evs.some((v) => v)) {
+    out.push("EVs: " + SD_ORDER.map((j, k) => [m.evs[j], STAT_NAMES[k]]).filter(([v]) => v).map(([v, n]) => `${v} ${n}`).join(" / "));
+  }
+  if (m.nature) out.push(`${m.nature} Nature`);
+  if (mine && m.ivs && m.ivs.length === 6) {
+    const iv = SD_ORDER.map((j, k) => [m.ivs[j], STAT_NAMES[k]]).filter(([v]) => v !== 31);
+    if (iv.length) out.push("IVs: " + iv.map(([v, n]) => `${v} ${n}`).join(" / "));
+  } else if (!mine && m.ivs != null && m.ivs !== 31) {
+    out.push("IVs: " + STAT_NAMES.map((n) => `${m.ivs} ${n}`).join(" / "));
+  }
+  (m.moves || []).forEach((mv) => out.push(`- ${clean(mv)}`));
+  return out.join("\n");
+}
+const sdGen = (run) => ({ 3: "gen3", 4: "gen4", 5: "gen5" }[run.gen] || "gen4");
+const myTeamText = (run) => run.team.filter((m) => !m.is_egg).map((m) => showdownMon(m, true)).join("\n\n");
+const foeTeamText = (t) => t.mons.map((m) => showdownMon(m, false)).join("\n\n");
+
+function currentFoe(run) {
+  const c = run.level_caps[state.capSel];
+  if (!c) return [null, null];
+  const t = (c.teams || [])[Math.min(state.capVar, Math.max(0, (c.teams || []).length - 1))] || null;
+  return [c, t];
+}
+
+function renderFoe(run) {
+  const [c, t] = currentFoe(run);
+  if (!c) { $("#foe").innerHTML = ""; return; }
+  const teams = c.teams || [];
+  const tabs = teams.length > 1 ? `<div class="foe-vars">${teams.map((v, i) =>
+    `<button class="chip-btn ${i === Math.min(state.capVar, teams.length - 1) ? "on" : ""}" data-var="${i}">${esc(v.label || "Team " + (i + 1))}</button>`).join("")}</div>` : "";
+  const beat = c.kind === "gym" && c.badge != null
+    ? `<button class="btn small ghost" id="btnBeat">${c.state === "beaten" ? "Unmark beaten" : "Mark beaten"}</button>` : "";
+  const cards = t ? t.mons.map((m) => {
+    const over = m.level;
+    return `<div class="foe-mon">
+      <div class="fm-top"><img src="${SPR}versions/generation-vii/icons/${m.id}.png" onerror="this.onerror=null;this.src='${SPR}${m.id}.png'">
+        <div><div class="fm-name">${esc(m.species)}</div><div class="fm-lv">Lv${over}${m.item ? ` · <span class="fm-item">${esc(clean(m.item))}</span>` : ""}</div></div></div>
+      <div class="fm-sub">${[m.ability, m.nature].filter(Boolean).map(esc).join(" · ")}</div>
+      <ul class="fm-moves">${(m.moves || []).map((mv) => `<li>${esc(clean(mv))}</li>`).join("")}</ul>
+    </div>`;
+  }).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
+  $("#foe").innerHTML = `<div class="foe-head">
+      <div><span class="foe-title">${esc(c.name)}</span> <span class="muted">${esc(c.location || "")} · cap ${c.level}${t && t.double ? " · double battle" : ""}</span></div>
+      <div class="foe-actions">${beat}
+        ${t ? `<button class="btn small" id="btnCopyFoe" title="Copy this team in Showdown format">⧉ Copy enemy team</button>
+        <button class="btn small" id="btnCopyBoth" title="Copy your team and this team together">⧉ Copy both</button>` : ""}</div></div>
+    ${tabs}<div class="foe-team">${cards}</div>`;
+}
+
+async function copyText(text, what) {
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { /* fall back below */ }
+  if (!ok) {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    ta.remove();
+  }
+  if (!ok && api.copy_text) ok = await api.copy_text(text);
+  toast(ok ? `Copied ${what}` : "Couldn't access the clipboard");
+}
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toast._t); toast._t = setTimeout(() => { t.hidden = true; }, 1800);
 }
 
 function renderTeam(run) {
@@ -250,14 +342,27 @@ function bind() {
     renderEncounters(state.run);
   });
   $("#hackSel").addEventListener("change", async (ev) => { await api.update_run(state.current, { hack_id: ev.target.value }); refresh(true); });
-  $("#caps").addEventListener("click", async (ev) => {
-    const c = ev.target.closest("[data-badge]");
+  $("#caps").addEventListener("click", (ev) => {
+    const c = ev.target.closest(".cap-chip");
     if (!c) return;
-    const b = +c.dataset.badge;
-    const nb = state.run.badges === b ? b - 1 : b;
-    await api.update_run(state.current, { badges_override: nb === state.run.save_badges ? null : nb });
-    refresh(true);
+    state.capSel = +c.dataset.i; state.capVar = 0;
+    renderCaps(state.run);
   });
+  $("#foe").addEventListener("click", async (ev) => {
+    const run = state.run;
+    const v = ev.target.closest("[data-var]");
+    if (v) { state.capVar = +v.dataset.var; return renderFoe(run); }
+    const [c, t] = currentFoe(run);
+    if (ev.target.closest("#btnCopyFoe")) return copyText(`=== [${sdGen(run)}] ${c.name} ===\n\n` + foeTeamText(t), `${c.name}'s team`);
+    if (ev.target.closest("#btnCopyBoth")) return copyText(`=== [${sdGen(run)}] My Team ===\n\n${myTeamText(run)}\n\n=== [${sdGen(run)}] ${c.name} ===\n\n${foeTeamText(t)}`, "both teams");
+    if (ev.target.closest("#btnBeat")) {
+      const b = c.badge;
+      const nb = c.state === "beaten" ? b - 1 : b;
+      await api.update_run(state.current, { badges_override: nb === run.save_badges ? null : nb });
+      refresh(true);
+    }
+  });
+  $("#btnCopyTeam").addEventListener("click", () => copyText(myTeamText(state.run), "your team"));
   $("#graveBox").addEventListener("change", async (ev) => { await api.set_setting("grave_box", +ev.target.value || 18); refresh(true); });
   $("#filter").addEventListener("input", (ev) => { state.filter = ev.target.value; renderEncounters(state.run); });
   $("#encBody").addEventListener("change", async (ev) => {

@@ -37,6 +37,30 @@ class Store:
                 self.db = json.load(f)
         else:
             self.db = _default_db()
+        if self.db.get("version", 1) < 2:
+            self._backfill_battle_info()
+            self.db["version"] = 2
+            self.save()
+
+    BATTLE_KEYS = ("item", "ability", "nature", "moves", "evs", "ivs")
+
+    def _backfill_battle_info(self):
+        """v2 added moves/items/etc. to parsed mons; fill them into older snapshots from the saves on disk."""
+        cache = {}
+        for snap in self.db["snapshots"].values():
+            if all("moves" in m for m in snap["mons"]):
+                continue
+            for p in snap.get("paths", []):
+                if p not in cache:
+                    try:
+                        sav = load_save(p) if os.path.exists(p) else None
+                    except Exception:
+                        sav = None
+                    cache[p] = {m.key: m.to_dict() for m in sav.all_mons()} if sav else {}
+                for m in snap["mons"]:
+                    src = cache[p].get(m["key"])
+                    if src and "moves" not in m:
+                        m.update({k: src[k] for k in self.BATTLE_KEYS})
 
     # ------------------------------------------------------------ persist
     def save(self):
@@ -307,6 +331,14 @@ class Store:
         if not rs:
             return None
         latest = rs[-1]
+        if any("moves" not in m for m in latest["mons"]) and os.path.exists(latest["paths"][0]):
+            try:  # snapshot predates battle info: read it from the save on disk
+                fresh = {m.key: m.to_dict() for m in load_save(latest["paths"][0]).all_mons()}
+                for m in latest["mons"]:
+                    if m["key"] in fresh:
+                        m.update({k: fresh[m["key"]][k] for k in self.BATTLE_KEYS})
+            except Exception:
+                pass
         gen = run["gen"]
         mons = {}
         for s in rs:
@@ -380,6 +412,8 @@ class Store:
         if gd:
             for c in gd.get("level_caps", []):
                 c = dict(c)
+                c["teams"] = [{**t, "mons": [{**m, "id": gamedata.species_id(m.get("species", ""))}
+                                             for m in t.get("mons", [])]} for t in c.get("teams", [])]
                 if c.get("kind") == "gym" and c.get("badge") is not None:
                     c["state"] = "beaten" if c["badge"] <= badges else "todo"
                 else:

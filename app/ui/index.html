@@ -6,7 +6,7 @@
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=8">
+<link rel="stylesheet" href="app.css?v=9">
 </head>
 <body>
 <aside id="sidebar">
@@ -48,13 +48,15 @@
     </header>
 
     <section class="panel">
-      <div class="panel-title">Team <span id="liveBadge" class="live" hidden>● LIVE</span></div>
+      <div class="panel-title">Team <span id="liveBadge" class="live" hidden>● LIVE</span>
+        <span class="title-actions"><button class="btn small" id="btnCopyTeam" title="Copy your party in Showdown format (paste into a damage calc or Showdown)">⧉ Copy my team</button></span></div>
       <div id="team" class="team"></div>
     </section>
 
     <section class="panel" id="capsPanel">
       <div class="panel-title">Level caps <span class="tiny" id="capHint"></span></div>
       <div id="caps" class="caps"></div>
+      <div id="foe" class="foe"></div>
     </section>
 
     <nav class="tabs" id="tabs">
@@ -105,6 +107,7 @@
     </div>
   </div>
 </div>
-<script src="app.js?v=8"></script>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js?v=9"></script>
 </body>
 </html>

@@ -26,6 +26,25 @@ SPECIES = _load_lines("text_species_en.txt")  # index == national dex number
 LOC4 = {0: _load_lines("text_hgss_00000_en.txt"),
         2000: _load_lines("text_hgss_02000_en.txt"),
         3000: _load_lines("text_hgss_03000_en.txt")}
+MOVES = _load_lines("text_moves_en.txt")
+ITEMS = _load_lines("text_items_en.txt")      # Gen 4+ item ids
+ABILITIES = _load_lines("text_abilities_en.txt")
+NATURES = _load_lines("text_natures_en.txt")
+
+
+def _name(tbl, i):
+    return tbl[i] if 0 < i < len(tbl) else ""
+
+
+def _battle_info(item, ability, nature, moves, evs, ivword):
+    """Fields needed for a Showdown export."""
+    return {"item": _name(ITEMS, item) if item is not None else "",
+            "ability": _name(ABILITIES, ability) if ability is not None else "",
+            "nature": _name(NATURES, nature) if nature is not None else "",
+            "moves": [_name(MOVES, mv) for mv in moves if 0 < mv < len(MOVES)],
+            "evs": list(evs), "ivs": [ivword >> (5 * i) & 31 for i in range(6)]}  # HP Atk Def Spe SpA SpD
+
+
 LOC3 = {0: _load_lines("text_rsefrlg_00000_en.txt")}
 LOC5 = {0: _load_lines("text_bw2_00000_en.txt"),
         30000: _load_lines("text_bw2_30000_en.txt"),
@@ -156,6 +175,12 @@ class Mon:
     box: int | None = None
     slot: int | None = None
     box_name: str = ""
+    item: str = ""
+    ability: str = ""
+    nature: str = ""
+    moves: list = field(default_factory=list)
+    evs: list = field(default_factory=list)   # HP Atk Def Spe SpA SpD
+    ivs: list = field(default_factory=list)   # HP Atk Def Spe SpA SpD
 
     @property
     def key(self) -> str:
@@ -216,6 +241,11 @@ def parse_pkm(raw: bytes, gen: int, where: str, box=None, slot=None, box_name=""
               ot_name=ot, tid=tid, sid=sid, gender=gender, shiny=shiny, is_egg=is_egg,
               form=form, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot,
               box_name=box_name)
+    nature = d[0x41] if gen == 5 and d[0x41] < 25 else pid % 25
+    info = _battle_info(struct.unpack_from("<H", d, 0x0A)[0], d[0x15], nature,
+                        struct.unpack_from("<4H", d, 0x28), d[0x18:0x1E], ivs)
+    for k, v in info.items():
+        setattr(mon, k, v)
     if not mon.level:
         mon.level = _level_from_exp(species, struct.unpack_from("<I", d, 0x10)[0])
     return mon
@@ -471,6 +501,9 @@ def parse_pk3(raw: bytes, where, box=None, slot=None, box_name="") -> Mon | None
             met_date="", ball=origins >> 11 & 0xF, ot_name=decode_g3(raw[0x14:0x1B]), tid=tid, sid=sid,
             gender="", shiny=(tid ^ sid ^ (pid >> 16) ^ (pid & 0xFFFF)) < 8, is_egg=bool(ivs >> 30 & 1),
             form=0, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot, box_name=box_name)
+    info = _battle_info(None, None, pid % 25, struct.unpack_from("<4H", sub["A"], 0), sub["E"][:6], ivs)
+    for k, v in info.items():  # Gen 3 item/ability ids use different tables; left blank
+        setattr(m, k, v)
     return m
 
 

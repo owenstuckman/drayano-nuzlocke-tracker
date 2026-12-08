@@ -187,11 +187,39 @@ class Api:
         self._watcher.wake.set()
         return True
 
+    def copy_text(self, text):
+        return _set_clipboard(text)
+
     def open_folder(self, path):
         folder = path if os.path.isdir(path) else os.path.dirname(path)
         if os.path.isdir(folder):
             os.startfile(folder)
         return True
+
+
+def _set_clipboard(text: str) -> bool:
+    """Win32 clipboard (unicode), used when the webview can't reach navigator.clipboard."""
+    if sys.platform != "win32":
+        return False
+    import ctypes
+    from ctypes import wintypes
+    k32, u32 = ctypes.windll.kernel32, ctypes.windll.user32
+    k32.GlobalAlloc.restype = wintypes.HGLOBAL
+    k32.GlobalLock.restype = ctypes.c_void_p
+    k32.GlobalLock.argtypes = [wintypes.HGLOBAL]
+    k32.GlobalUnlock.argtypes = [wintypes.HGLOBAL]
+    u32.SetClipboardData.argtypes = [wintypes.UINT, wintypes.HANDLE]
+    data = text.replace(chr(10), chr(13) + chr(10)).encode("utf-16-le") + bytes(2)
+    if not u32.OpenClipboard(None):
+        return False
+    try:
+        u32.EmptyClipboard()
+        h = k32.GlobalAlloc(0x0002, len(data))  # GMEM_MOVEABLE
+        ctypes.memmove(k32.GlobalLock(h), data, len(data))
+        k32.GlobalUnlock(h)
+        return bool(u32.SetClipboardData(13, h))  # CF_UNICODETEXT
+    finally:
+        u32.CloseClipboard()
 
 
 def _set_window_icon(win):

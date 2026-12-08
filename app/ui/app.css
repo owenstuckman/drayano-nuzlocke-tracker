@@ -181,7 +181,29 @@ a.info { font-size: 13px; margin-left: 4px; }
 .cap-mini { color: var(--yellow); }
 .caps { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; }
 .cap-chip { flex: 0 0 auto; min-width: 92px; background: var(--panel-2); border: 2px solid #444; border-radius: 10px; padding: 6px 10px; text-align: center; display: flex; flex-direction: column; gap: 2px; }
-.cap-chip[data-badge] { cursor: pointer; }
+.cap-chip { cursor: pointer; }
+.cap-chip:hover { border-color: #888; }
+.cap-chip.sel { border-color: var(--blue); background: #24303f; }
+.cap-chip.next.sel { border-color: var(--yellow); }
+.title-actions { margin-left: auto; }
+.foe { margin-top: 12px; border-top: 2px dashed #444; padding-top: 12px; }
+.foe-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; font-size: 12px; }
+.foe-title { font-family: var(--pixel2); font-size: 15px; color: var(--yellow); }
+.foe-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.foe-vars { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.chip-btn { background: var(--panel-2); border: 2px solid #444; border-radius: 999px; padding: 3px 10px; font-size: 11px; cursor: pointer; color: var(--text); }
+.chip-btn.on { border-color: var(--yellow); color: var(--yellow); }
+.foe-team { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 8px; }
+.foe-mon { background: var(--panel-2); border: 2px solid #3a3a3e; border-radius: 10px; padding: 8px 10px; font-size: 12px; }
+.fm-top { display: flex; align-items: center; gap: 6px; }
+.fm-top img { width: 40px; height: 30px; object-fit: contain; image-rendering: pixelated; }
+.fm-name { font-weight: 700; }
+.fm-lv { color: var(--muted); font-size: 11px; }
+.fm-item { color: var(--orange); }
+.fm-sub { color: var(--muted); font-size: 11px; margin: 4px 0; min-height: 13px; }
+.fm-moves { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2px 8px; }
+.fm-moves li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.toast { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--panel); border: 2px solid var(--yellow); border-radius: 10px; padding: 8px 16px; font-family: var(--pixel2); font-size: 12px; z-index: 50; }
 .cap-chip.beaten { opacity: .45; }
 .cap-chip.beaten .cap-lv { text-decoration: line-through; }
 .cap-chip.next { border-color: var(--yellow); box-shadow: 0 0 0 2px rgba(255,203,5,.25); }
