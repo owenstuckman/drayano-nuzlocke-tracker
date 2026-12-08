@@ -34,201 +34,5983 @@
       "name": "Hugh",
       "kind": "rival",
       "level": 11,
-      "location": "Floccesy Ranch"
+      "location": "Floccesy Ranch",
+      "teams": [
+        {
+          "label": "If you chose Snivy (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 8,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Hardy",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Pansage",
+              "level": 9,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": "Brave",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Vine Whip"
+              ]
+            },
+            {
+              "species": "Tepig",
+              "level": 10,
+              "item": "Oran Berry",
+              "ability": "Sheer Force",
+              "nature": "Timid",
+              "moves": [
+                "Tackle",
+                "Tail Whip",
+                "Ember",
+                "Smog"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Snivy (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 9,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Hardy",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Pansage",
+              "level": 10,
+              "item": null,
+              "ability": "Overgrow",
+              "nature": "Brave",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Vine Whip"
+              ]
+            },
+            {
+              "species": "Tepig",
+              "level": 11,
+              "item": "Oran Berry",
+              "ability": "Sheer Force",
+              "nature": "Timid",
+              "moves": [
+                "Tackle",
+                "Tail Whip",
+                "Ember",
+                "Smog"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 8,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Hardy",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Pansear",
+              "level": 9,
+              "item": null,
+              "ability": "Blaze",
+              "nature": "Hardy",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Incinerate"
+              ]
+            },
+            {
+              "species": "Oshawott",
+              "level": 10,
+              "item": "Oran Berry",
+              "ability": "Shell Armor",
+              "nature": "Calm",
+              "moves": [
+                "Tackle",
+                "Tail Whip",
+                "Water Gun",
+                "Aqua Jet"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 9,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Hardy",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Pansear",
+              "level": 10,
+              "item": null,
+              "ability": "Blaze",
+              "nature": "Hardy",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Incinerate"
+              ]
+            },
+            {
+              "species": "Oshawott",
+              "level": 11,
+              "item": "Oran Berry",
+              "ability": "Shell Armor",
+              "nature": "Calm",
+              "moves": [
+                "Tackle",
+                "Tail Whip",
+                "Water Gun",
+                "Aqua Jet"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 8,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Quirky",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Panpour",
+              "level": 9,
+              "item": null,
+              "ability": "Torrent",
+              "nature": "Hasty",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Water Gun"
+              ]
+            },
+            {
+              "species": "Snivy",
+              "level": 10,
+              "item": "Oran Berry",
+              "ability": "Contrary",
+              "nature": "Timid",
+              "moves": [
+                "Wrap",
+                "Leer",
+                "Vine Whip",
+                "Twister"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Taillow",
+              "level": 9,
+              "item": null,
+              "ability": "Early Bird",
+              "nature": "Quirky",
+              "moves": [
+                "Peck",
+                "Growl",
+                "Focus Energy",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Panpour",
+              "level": 10,
+              "item": null,
+              "ability": "Torrent",
+              "nature": "Hasty",
+              "moves": [
+                "Tickle",
+                "Scratch",
+                "Lick",
+                "Water Gun"
+              ]
+            },
+            {
+              "species": "Snivy",
+              "level": 11,
+              "item": "Oran Berry",
+              "ability": "Contrary",
+              "nature": "Timid",
+              "moves": [
+                "Wrap",
+                "Leer",
+                "Vine Whip",
+                "Twister"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Cheren",
       "kind": "gym",
       "badge": 1,
       "level": 14,
-      "location": "Aspertia City"
+      "location": "Aspertia City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Minccino",
+              "level": 11,
+              "item": null,
+              "ability": "Technician",
+              "nature": "Serious",
+              "moves": [
+                "Work Up",
+                "Echoed Voice",
+                "Thief",
+                "Attract"
+              ]
+            },
+            {
+              "species": "Pidove",
+              "level": 11,
+              "item": "Cell Battery",
+              "ability": "Super Luck",
+              "nature": "Mild",
+              "moves": [
+                "Work Up",
+                "Air Cutter",
+                "Echoed Voice",
+                "Quick Attack"
+              ]
+            },
+            {
+              "species": "Lillipup",
+              "level": 13,
+              "item": "Oran Berry",
+              "ability": "Vital Spirit",
+              "nature": "Rash",
+              "moves": [
+                "Work Up",
+                "Bite",
+                "Tackle",
+                "Reversal"
+              ]
+            },
+            {
+              "species": "Munchlax",
+              "level": 11,
+              "item": "Eviolite",
+              "ability": "Pickup",
+              "nature": null,
+              "moves": [
+                "Work Up",
+                "Flail"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Porygon",
+              "level": 13,
+              "item": "Enigma Berry",
+              "ability": "Trace",
+              "nature": "Mild",
+              "moves": [
+                "Work Up",
+                "Confusion",
+                "Thunder Shock",
+                "Swift"
+              ]
+            },
+            {
+              "species": "Lillipup",
+              "level": 13,
+              "item": "Muscle Band",
+              "ability": "Vital Spirit",
+              "nature": "Jolly",
+              "moves": [
+                "Work Up",
+                "Pursuit",
+                "Retaliate",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Doduo",
+              "level": 13,
+              "item": "Silk Scarf",
+              "ability": "Early Bird",
+              "nature": "Lax",
+              "moves": [
+                "Work Up",
+                "Peck",
+                "Quick Attack",
+                "Rage"
+              ]
+            },
+            {
+              "species": "Aipom",
+              "level": 13,
+              "item": "Water Gem",
+              "ability": "Skill Link",
+              "nature": "Serious",
+              "moves": [
+                "Work Up",
+                "Double Hit",
+                "Fake Out",
+                "Water Pulse"
+              ]
+            },
+            {
+              "species": "Deerling",
+              "level": 13,
+              "item": "Occa Berry",
+              "ability": "Sap Sipper",
+              "nature": "Adamant",
+              "moves": [
+                "Work Up",
+                "Double Kick",
+                "Tackle",
+                "Leech Seed"
+              ]
+            },
+            {
+              "species": "Munchlax",
+              "level": 14,
+              "item": "Oran Berry",
+              "ability": "Thick Fat",
+              "nature": "Serious",
+              "moves": [
+                "Work Up",
+                "Tackle",
+                "Pursuit",
+                "Rock Tomb"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Roxie",
       "kind": "gym",
       "badge": 2,
       "level": 21,
-      "location": "Virbank City"
+      "location": "Virbank City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Trubbish",
+              "level": 18,
+              "item": "Eviolite",
+              "ability": "Aftermath",
+              "nature": "Jolly",
+              "moves": [
+                "Venoshock",
+                "Toxic Spikes",
+                "Acid Spray",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Koffing",
+              "level": 18,
+              "item": "Chesto Berry",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Venoshock",
+                "Haze",
+                "Psybeam",
+                "Incinerate"
+              ]
+            },
+            {
+              "species": "Croagunk",
+              "level": 18,
+              "item": "Oran Berry",
+              "ability": "Dry Skin",
+              "nature": "Naive",
+              "moves": [
+                "Venoshock",
+                "Nasty Plot",
+                "Vacuum Wave",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Whirlipede",
+              "level": 20,
+              "item": "Sitrus Berry",
+              "ability": "Swarm",
+              "nature": "Naive",
+              "moves": [
+                "Venoshock",
+                "Bug Bite",
+                "Toxic",
+                "Agility"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Trubbish",
+              "level": 20,
+              "item": "Focus Sash",
+              "ability": "Aftermath",
+              "nature": "Mild",
+              "moves": [
+                "Clear Smog",
+                "Toxic Spikes",
+                "Drain Punch",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Koffing",
+              "level": 20,
+              "item": "Eviolite",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Venoshock",
+                "Poison Gas",
+                "Psybeam",
+                "Lava Plume"
+              ]
+            },
+            {
+              "species": "Ivysaur",
+              "level": 20,
+              "item": "Black Sludge",
+              "ability": "Solar Power",
+              "nature": "Serious",
+              "moves": [
+                "Venoshock",
+                "Protect",
+                "Leech Seed",
+                "Mega Drain"
+              ]
+            },
+            {
+              "species": "Qwilfish",
+              "level": 20,
+              "item": "Muscle Band",
+              "ability": "Intimidate",
+              "nature": "Lax",
+              "moves": [
+                "Venoshock",
+                "Aqua Jet",
+                "Reversal",
+                "Pin Missile"
+              ]
+            },
+            {
+              "species": "Gastly",
+              "level": 20,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Venoshock",
+                "Hex",
+                "Mega Drain",
+                "Torment"
+              ]
+            },
+            {
+              "species": "Whirlipede",
+              "level": 21,
+              "item": "Eviolite",
+              "ability": "Speed Boost",
+              "nature": "Relaxed",
+              "moves": [
+                "Venoshock",
+                "Steamroller",
+                "Endeavor",
+                "Protect"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Brycen",
       "kind": "boss",
       "level": 23,
-      "location": "Virbank City"
+      "location": "Virbank City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Spheal",
+              "level": 18,
+              "item": "Eviolite",
+              "ability": "Ice Body",
+              "nature": "Naughty",
+              "moves": [
+                "Brine",
+                "Icy Wind",
+                "Bulldoze",
+                "Yawn"
+              ]
+            },
+            {
+              "species": "Swinub",
+              "level": 18,
+              "item": "Berry Juice",
+              "ability": "Thick Fat",
+              "nature": "Bashful",
+              "moves": [
+                "Bulldoze",
+                "Avalanche",
+                "Rock Tomb",
+                "Hail"
+              ]
+            },
+            {
+              "species": "Vanillite",
+              "level": 18,
+              "item": "Life Orb",
+              "ability": "Snow Cloak",
+              "nature": "Sassy",
+              "moves": [
+                "Icy Wind",
+                "Disarming Voice",
+                "Mirror Shot",
+                "Water Pulse"
+              ]
+            },
+            {
+              "species": "Cubchoo",
+              "level": 20,
+              "item": "Focus Sash",
+              "ability": null,
+              "nature": "Naive",
+              "moves": [
+                "Ice Shard",
+                "Bulldoze",
+                "Avalanche",
+                "Play Rough"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Snover",
+              "level": 21,
+              "item": "Occa Berry",
+              "ability": "Snow Warning",
+              "nature": "Rash",
+              "moves": [
+                "Bullet Seed",
+                "Ice Shard",
+                "Water Pulse",
+                "Icy Wind"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 23,
+              "item": "Never-Melt Ice",
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Confuse Ray",
+                "Night Slash",
+                "Avalanche",
+                "Scary Face"
+              ]
+            },
+            {
+              "species": "Smoochum",
+              "level": 21,
+              "item": "Focus Sash",
+              "ability": "Dry Skin",
+              "nature": "Calm",
+              "moves": [
+                "Powder Snow",
+                "Confusion",
+                "Nasty Plot",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Shellder",
+              "level": 21,
+              "item": "Mystic Water",
+              "ability": "Skill Link",
+              "nature": "Brave",
+              "moves": [
+                "Icicle Spear",
+                "Rock Blast",
+                "Water Pulse",
+                "Shell Smash"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Burgh",
       "kind": "gym",
       "badge": 3,
       "level": 29,
-      "location": "Castelia City"
+      "location": "Castelia City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Dwebble",
+              "level": 25,
+              "item": "Eviolite",
+              "ability": "Sturdy",
+              "nature": "Hasty",
+              "moves": [
+                "X-Scissor",
+                "Stealth Rock",
+                "Rock Slide",
+                "Spikes"
+              ]
+            },
+            {
+              "species": "Larvesta",
+              "level": 25,
+              "item": "Muscle Band",
+              "ability": "Flame Body",
+              "nature": "Modest",
+              "moves": [
+                "Flame Charge",
+                "Leech Life",
+                "Will-O-Wisp",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Masquerain",
+              "level": 25,
+              "item": "Charti Berry",
+              "ability": "Intimidate",
+              "nature": "Adamant",
+              "moves": [
+                "Air Cutter",
+                "Mud Shot",
+                "Psybeam",
+                "Struggle Bug"
+              ]
+            },
+            {
+              "species": "Parasect",
+              "level": 25,
+              "item": "Focus Sash",
+              "ability": "Dry Skin",
+              "nature": "Adamant",
+              "moves": [
+                "X-Scissor",
+                "Spore",
+                "Seed Bomb",
+                "Counter"
+              ]
+            },
+            {
+              "species": "Leavanny",
+              "level": 27,
+              "item": "Life Orb",
+              "ability": "Swarm",
+              "nature": "Timid",
+              "moves": [
+                "X-Scissor",
+                "Leaf Blade",
+                "Swords Dance",
+                "Aerial Ace"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Mothim",
+              "level": 28,
+              "item": "Metronome",
+              "ability": "Tinted Lens",
+              "nature": "Docile",
+              "moves": [
+                "Bug Buzz",
+                "Electroweb",
+                "Air Cutter",
+                "Psybeam"
+              ]
+            },
+            {
+              "species": "Masquerain",
+              "level": 28,
+              "item": "Bug Gem",
+              "ability": "Intimidate",
+              "nature": "Modest",
+              "moves": [
+                "Soak",
+                "Bubble Beam",
+                "Struggle Bug",
+                "Mud Shot"
+              ]
+            },
+            {
+              "species": "Escavalier",
+              "level": 28,
+              "item": "Occa Berry",
+              "ability": "Shell Armor",
+              "nature": "Sassy",
+              "moves": [
+                "Twineedle",
+                "Razor Shell",
+                "Metal Burst",
+                "Endure"
+              ]
+            },
+            {
+              "species": "Vespiquen",
+              "level": 28,
+              "item": "Lum Berry",
+              "ability": "Intimidate",
+              "nature": "Sassy",
+              "moves": [
+                "Attack Order",
+                "Air Slash",
+                "Power Gem",
+                "Revenge"
+              ]
+            },
+            {
+              "species": "Heracross",
+              "level": 28,
+              "item": "Cell Battery",
+              "ability": "Moxie",
+              "nature": "Adamant",
+              "moves": [
+                "Brick Break",
+                "Fury Cutter",
+                "Helping Hand",
+                "Rock Tomb"
+              ]
+            },
+            {
+              "species": "Leavanny",
+              "level": 29,
+              "item": "Focus Sash",
+              "ability": "Swarm",
+              "nature": "Lax",
+              "moves": [
+                "X-Scissor",
+                "Leaf Blade",
+                "Swords Dance",
+                "Aerial Ace"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Colress",
       "kind": "boss",
       "level": 30,
-      "location": "Route 4"
+      "location": "Route 4",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Magnemite",
+              "level": 26,
+              "item": "Air Balloon",
+              "ability": "Sturdy",
+              "nature": "Timid",
+              "moves": [
+                "Volt Switch",
+                "Flash Cannon",
+                "Thunder Wave",
+                "Signal Beam"
+              ]
+            },
+            {
+              "species": "Rotom",
+              "level": 26,
+              "item": "Wise Glasses",
+              "ability": "Motor Drive",
+              "nature": "Careful",
+              "moves": [
+                "Signal Beam",
+                "Air Slash",
+                "Dark Pulse",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Klink",
+              "level": 26,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Autotomize",
+                "Gear Grind",
+                "Wild Charge",
+                "Flame Wheel"
+              ]
+            },
+            {
+              "species": "Metang",
+              "level": 26,
+              "item": "Occa Berry",
+              "ability": "Clear Body",
+              "nature": "Impish",
+              "moves": [
+                "Bullet Punch",
+                "Rock Tomb",
+                "Zen Headbutt",
+                "Bulldoze"
+              ]
+            },
+            {
+              "species": "Porygon2",
+              "level": 28,
+              "item": "Eviolite",
+              "ability": "Trace",
+              "nature": "Docile",
+              "moves": [
+                "Recover",
+                "Tri Attack",
+                "Charge Beam",
+                "Psyshock"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Magnemite",
+              "level": 28,
+              "item": "Air Balloon",
+              "ability": "Sturdy",
+              "nature": "Timid",
+              "moves": [
+                "Volt Switch",
+                "Flash Cannon",
+                "Thunder Wave",
+                "Signal Beam"
+              ]
+            },
+            {
+              "species": "Rotom",
+              "level": 28,
+              "item": "Wise Glasses",
+              "ability": "Motor Drive",
+              "nature": "Careful",
+              "moves": [
+                "Signal Beam",
+                "Air Slash",
+                "Dark Pulse",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Klink",
+              "level": 28,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Autotomize",
+                "Gear Grind",
+                "Wild Charge",
+                "Flame Wheel"
+              ]
+            },
+            {
+              "species": "Metang",
+              "level": 28,
+              "item": "Occa Berry",
+              "ability": "Clear Body",
+              "nature": "Impish",
+              "moves": [
+                "Bullet Punch",
+                "Rock Tomb",
+                "Zen Headbutt",
+                "Bulldoze"
+              ]
+            },
+            {
+              "species": "Porygon2",
+              "level": 30,
+              "item": "Eviolite",
+              "ability": "Trace",
+              "nature": "Docile",
+              "moves": [
+                "Recover",
+                "Tri Attack",
+                "Charge Beam",
+                "Psyshock"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Lenora & Hawes",
       "kind": "boss",
       "level": 33,
-      "location": "Nimbasa City"
+      "location": "Nimbasa City",
+      "teams": [
+        {
+          "label": "Normal Mode (Lenora alone)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Stoutland",
+              "level": 30,
+              "item": "Leftovers",
+              "ability": "Intimidate",
+              "nature": "Naive",
+              "moves": [
+                "Strength",
+                "Wild Charge",
+                "Crunch",
+                "Play Rough"
+              ]
+            },
+            {
+              "species": "Unfezant",
+              "level": 30,
+              "item": "Scope Lens",
+              "ability": "Super Luck",
+              "nature": "Lax",
+              "moves": [
+                "Air Slash",
+                "Hyper Voice",
+                "Wish",
+                "Tailwind"
+              ]
+            },
+            {
+              "species": "Sawsbuck",
+              "level": 30,
+              "item": "Miracle Seed",
+              "ability": "Sap Sipper",
+              "nature": "Careful",
+              "moves": [
+                "Aerial Ace",
+                "Horn Attack",
+                "Jump Kick",
+                "Horn Leech"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode (Lenora & Hawes)",
+          "double": true,
+          "mons": [
+            {
+              "species": "Stoutland",
+              "level": 33,
+              "item": "Leftovers",
+              "ability": "Sand Rush",
+              "nature": "Jolly",
+              "moves": [
+                "Strength",
+                "Wild Charge",
+                "Crunch",
+                "Play Rough"
+              ]
+            },
+            {
+              "species": "Unfezant",
+              "level": 33,
+              "item": "Normal Gem",
+              "ability": "Unaware",
+              "nature": "Impish",
+              "moves": [
+                "Hyper Voice",
+                "Hurricane",
+                "Heat Wave",
+                "Tailwind"
+              ]
+            },
+            {
+              "species": "Gigalith",
+              "level": 33,
+              "item": "Wide Lens",
+              "ability": "Sand Stream",
+              "nature": "Modest",
+              "moves": [
+                "Stealth Rock",
+                "Sandstorm",
+                "Heavy Slam",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Machamp",
+              "level": 33,
+              "item": "Sitrus Berry",
+              "ability": "No Guard",
+              "nature": "Bashful",
+              "moves": [
+                "Dynamic Punch",
+                "Bullet Punch",
+                "Ice Punch",
+                "Cross Poison"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Elesa",
       "kind": "gym",
       "badge": 4,
       "level": 38,
-      "location": "Nimbasa City"
+      "location": "Nimbasa City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Emolga",
+              "level": 35,
+              "item": "Flying Gem",
+              "ability": "Static",
+              "nature": "Lonely",
+              "moves": [
+                "Volt Switch",
+                "Acrobatics",
+                "U-turn",
+                "Light Screen"
+              ]
+            },
+            {
+              "species": "Ampharos",
+              "level": 35,
+              "item": "Shuca Berry",
+              "ability": "Static",
+              "nature": "Hasty",
+              "moves": [
+                "Volt Switch",
+                "Power Gem",
+                "Dragon Pulse",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Lanturn",
+              "level": 35,
+              "item": "Air Balloon",
+              "ability": "Water Absorb",
+              "nature": "Quiet",
+              "moves": [
+                "Volt Switch",
+                "Hydro Pump",
+                "Thunder Wave",
+                "Signal Beam"
+              ]
+            },
+            {
+              "species": "Electabuzz",
+              "level": 35,
+              "item": "Life Orb",
+              "ability": "Static",
+              "nature": "Quiet",
+              "moves": [
+                "Volt Switch",
+                "Ice Punch",
+                "Psychic",
+                "Cross Chop"
+              ]
+            },
+            {
+              "species": "Zebstrika",
+              "level": 36,
+              "item": "White Herb",
+              "ability": "Sap Sipper",
+              "nature": "Rash",
+              "moves": [
+                "Volt Switch",
+                "Overheat",
+                "Bounce",
+                "Quick Attack"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Emolga",
+              "level": 37,
+              "item": "Focus Sash",
+              "ability": "Motor Drive",
+              "nature": "Jolly",
+              "moves": [
+                "Air Slash",
+                "Discharge",
+                "Energy Ball",
+                "Tailwind"
+              ]
+            },
+            {
+              "species": "Lanturn",
+              "level": 37,
+              "item": "Rindo Berry",
+              "ability": "Volt Absorb",
+              "nature": "Rash",
+              "moves": [
+                "Muddy Water",
+                "Icy Wind",
+                "Discharge",
+                "Tail Glow"
+              ]
+            },
+            {
+              "species": "Electivire",
+              "level": 37,
+              "item": "Shuca Berry",
+              "ability": "Motor Drive",
+              "nature": "Naughty",
+              "moves": [
+                "Discharge",
+                "Close Combat",
+                "Rock Slide",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Raichu",
+              "level": 37,
+              "item": "Air Balloon",
+              "ability": "Lightning Rod",
+              "nature": "Modest",
+              "moves": [
+                "Grass Knot",
+                "Extreme Speed",
+                "Thunderbolt",
+                "Icicle Crash"
+              ]
+            },
+            {
+              "species": "Stunfisk",
+              "level": 37,
+              "item": "Sitrus Berry",
+              "ability": "Lightning Rod",
+              "nature": "Gentle",
+              "moves": [
+                "Muddy Water",
+                "Discharge",
+                "Earth Power",
+                "Sludge Bomb"
+              ]
+            },
+            {
+              "species": "Zebstrika",
+              "level": 38,
+              "item": "Life Orb",
+              "ability": "Motor Drive",
+              "nature": "Calm",
+              "moves": [
+                "Wild Charge",
+                "Flare Blitz",
+                "High Horsepower",
+                "Lunge"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Charles",
       "kind": "boss",
       "level": 39,
-      "location": "Route 5"
+      "location": "Route 5",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Accelgor",
+              "level": 37,
+              "item": "Charti Berry",
+              "ability": "Infiltrator",
+              "nature": "Brave",
+              "moves": [
+                "Bug Buzz",
+                "Final Gambit",
+                "Giga Drain",
+                "Sludge Bomb"
+              ]
+            },
+            {
+              "species": "Sigilyph",
+              "level": 37,
+              "item": "Twisted Spoon",
+              "ability": "Tinted Lens",
+              "nature": "Serious",
+              "moves": [
+                "Air Cutter",
+                "Esper Wing",
+                "Icy Wind",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Krokorok",
+              "level": 37,
+              "item": "Rocky Helmet",
+              "ability": "Intimidate",
+              "nature": "Naive",
+              "moves": [
+                "Foul Play",
+                "High Horsepower",
+                "Rock Slide",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Druddigon",
+              "level": 37,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Quiet",
+              "moves": [
+                "Dragon Rush",
+                "Thunder Punch",
+                "Rock Climb",
+                "Glare"
+              ]
+            },
+            {
+              "species": "Bouffalant",
+              "level": 37,
+              "item": "Sitrus Berry",
+              "ability": "Reckless",
+              "nature": "Hardy",
+              "moves": [
+                "Head Charge",
+                "Wild Charge",
+                "Megahorn",
+                "High Horsepower"
+              ]
+            },
+            {
+              "species": "Crustle",
+              "level": 37,
+              "item": "Custap Berry",
+              "ability": "Sturdy",
+              "nature": "Bold",
+              "moves": [
+                "Rock Slide",
+                "Accelerock",
+                "Shell Smash",
+                "X-Scissor"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Accelgor",
+              "level": 39,
+              "item": "Charti Berry",
+              "ability": "Infiltrator",
+              "nature": "Brave",
+              "moves": [
+                "Bug Buzz",
+                "Final Gambit",
+                "Giga Drain",
+                "Sludge Bomb"
+              ]
+            },
+            {
+              "species": "Sigilyph",
+              "level": 39,
+              "item": "Twisted Spoon",
+              "ability": "Tinted Lens",
+              "nature": "Serious",
+              "moves": [
+                "Air Cutter",
+                "Esper Wing",
+                "Icy Wind",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Krokorok",
+              "level": 39,
+              "item": "Rocky Helmet",
+              "ability": "Intimidate",
+              "nature": "Naive",
+              "moves": [
+                "Foul Play",
+                "High Horsepower",
+                "Rock Slide",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Druddigon",
+              "level": 39,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Quiet",
+              "moves": [
+                "Dragon Rush",
+                "Thunder Punch",
+                "Rock Climb",
+                "Glare"
+              ]
+            },
+            {
+              "species": "Bouffalant",
+              "level": 39,
+              "item": "Sitrus Berry",
+              "ability": "Reckless",
+              "nature": "Hardy",
+              "moves": [
+                "Head Charge",
+                "Wild Charge",
+                "Megahorn",
+                "High Horsepower"
+              ]
+            },
+            {
+              "species": "Crustle",
+              "level": 39,
+              "item": "Custap Berry",
+              "ability": "Sturdy",
+              "nature": "Bold",
+              "moves": [
+                "Rock Slide",
+                "Accelerock",
+                "Shell Smash",
+                "X-Scissor"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Rood",
       "kind": "boss",
       "level": 41,
-      "location": "Driftveil City"
+      "location": "Driftveil City",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Bouffalant",
+              "level": 41,
+              "item": "Chople Berry",
+              "ability": "Reckless",
+              "nature": "Relaxed",
+              "moves": [
+                "Head Charge",
+                "Zen Headbutt",
+                "Wild Charge",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Zoroark",
+              "level": 41,
+              "item": "Focus Sash",
+              "ability": "Illusion",
+              "nature": "Careful",
+              "moves": [
+                "Extrasensory",
+                "Grass Knot",
+                "Sucker Punch",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Swoobat",
+              "level": 41,
+              "item": "Sitrus Berry",
+              "ability": "Simple",
+              "nature": "Quiet",
+              "moves": [
+                "Nasty Plot",
+                "Stored Power",
+                "Air Slash",
+                "Giga Drain"
+              ]
+            },
+            {
+              "species": "Stoutland",
+              "level": 41,
+              "item": "Life Orb",
+              "ability": "Intimidate",
+              "nature": "Calm",
+              "moves": [
+                "Strength",
+                "Fire Fang",
+                "Ice Fang",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Chandelure",
+              "level": 41,
+              "item": "Passho Berry",
+              "ability": "Flash Fire",
+              "nature": "Naughty",
+              "moves": [
+                "Energy Ball",
+                "Shadow Ball",
+                "Mystical Fire",
+                "Dark Pulse"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Clay",
       "kind": "gym",
       "badge": 5,
       "level": 45,
-      "location": "Driftveil City"
+      "location": "Driftveil City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Nidoqueen",
+              "level": 41,
+              "item": "Smooth Rock",
+              "ability": "Poison Point",
+              "nature": "Calm",
+              "moves": [
+                "Scorching Sands",
+                "Sandstorm",
+                "Toxic",
+                "Stealth Rock"
+              ]
+            },
+            {
+              "species": "Seismitoad",
+              "level": 41,
+              "item": "Rindo Berry",
+              "ability": "Water Absorb",
+              "nature": "Sassy",
+              "moves": [
+                "Earthquake",
+                "Sandstorm",
+                "Hydro Pump",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Nidoking",
+              "level": 41,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Lonely",
+              "moves": [
+                "Earthquake",
+                "Sludge Bomb",
+                "Ice Beam",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Claydol",
+              "level": 41,
+              "item": "Absorb Bulb",
+              "ability": "Levitate",
+              "nature": "Sassy",
+              "moves": [
+                "Earth Power",
+                "Sandstorm",
+                "Ice Beam",
+                "Psychic"
+              ]
+            },
+            {
+              "species": "Excadrill",
+              "level": 43,
+              "item": "Chople Berry",
+              "ability": "Sand Rush",
+              "nature": "Lonely",
+              "moves": [
+                "Earthquake",
+                "Swords Dance",
+                "Iron Head",
+                "X-Scissor"
+              ]
+            },
+            {
+              "species": "Krookodile",
+              "level": 41,
+              "item": "Leftovers",
+              "ability": "Intimidate",
+              "nature": "Hardy",
+              "moves": [
+                "Earthquake",
+                "Sandstorm",
+                "Crunch",
+                "Rock Slide"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Seismitoad",
+              "level": 44,
+              "item": "Rindo Berry",
+              "ability": "Water Absorb",
+              "nature": "Serious",
+              "moves": [
+                "Rock Slide",
+                "Hydro Pump",
+                "Power Whip",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Mamoswine",
+              "level": 44,
+              "item": "Passho Berry",
+              "ability": "Thick Fat",
+              "nature": "Impish",
+              "moves": [
+                "Ice Shard",
+                "Endeavor",
+                "Earthquake",
+                "Icicle Crash"
+              ]
+            },
+            {
+              "species": "Torterra",
+              "level": 44,
+              "item": "White Herb",
+              "ability": "Rock Head",
+              "nature": "Jolly",
+              "moves": [
+                "Shell Smash",
+                "Wood Hammer",
+                "Head Smash",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Garchomp",
+              "level": 44,
+              "item": "Yache Berry",
+              "ability": "Rough Skin",
+              "nature": "Hasty",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Brick Break",
+                "Extreme Speed"
+              ]
+            },
+            {
+              "species": "Nidoking",
+              "level": 44,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Timid",
+              "moves": [
+                "Earth Power",
+                "Sludge Wave",
+                "Ice Beam",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Excadrill",
+              "level": 45,
+              "item": "Air Balloon",
+              "ability": "Sand Rush",
+              "nature": "Docile",
+              "moves": [
+                "Earthquake",
+                "Swords Dance",
+                "Rock Slide",
+                "X-Scissor"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Hugh",
       "kind": "rival",
       "level": 47,
-      "location": "Route 6"
+      "location": "Route 6",
+      "teams": [
+        {
+          "label": "If you chose Snivy (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 43,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Quirky",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 43,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Relaxed",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 44,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 43,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Careful",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 44,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Impish",
+              "moves": [
+                "Body Slam",
+                "Flame Charge",
+                "Earthquake",
+                "Cross Chop"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Snivy (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 46,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Quirky",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 46,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Relaxed",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 47,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 46,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Careful",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 47,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Impish",
+              "moves": [
+                "Body Slam",
+                "Flame Charge",
+                "Earthquake",
+                "Cross Chop"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 43,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Careful",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 43,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Docile",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 44,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 43,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Modest",
+              "moves": [
+                "Petal Dance",
+                "Extrasensory",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 44,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Rash",
+              "moves": [
+                "Air Slash",
+                "Waterfall",
+                "Megahorn",
+                "Close Combat"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 46,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Careful",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 46,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Docile",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 47,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 46,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Modest",
+              "moves": [
+                "Petal Dance",
+                "Extrasensory",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 47,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Rash",
+              "moves": [
+                "Air Slash",
+                "Waterfall",
+                "Megahorn",
+                "Close Combat"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 43,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Sassy",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 43,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Bold",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 44,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Naive",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 43,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Relaxed",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 44,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Lax",
+              "moves": [
+                "Glare",
+                "Leaf Blade",
+                "Dragon Pulse",
+                "Aqua Tail"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 46,
+              "item": "Metronome",
+              "ability": "Scrappy",
+              "nature": "Sassy",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Eelektrik",
+              "level": 46,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Bold",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Giga Drain",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 47,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Naive",
+              "moves": [
+                "Scorching Sands",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 46,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Relaxed",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 47,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Lax",
+              "moves": [
+                "Glare",
+                "Leaf Blade",
+                "Dragon Pulse",
+                "Aqua Tail"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Colress",
       "kind": "boss",
       "level": 53,
-      "location": "Twist Mountain"
+      "location": "Twist Mountain",
+      "teams": []
     },
     {
       "name": "Skyla",
       "kind": "gym",
       "badge": 6,
       "level": 55,
-      "location": "Mistralton City"
+      "location": "Mistralton City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Skarmory",
+              "level": 51,
+              "item": "Leftovers",
+              "ability": "Sturdy",
+              "nature": "Quiet",
+              "moves": [
+                "Brave Bird",
+                "Spikes",
+                "Steel Wing",
+                "Stealth Rock"
+              ]
+            },
+            {
+              "species": "Gliscor",
+              "level": 51,
+              "item": "Flying Gem",
+              "ability": "Hyper Cutter",
+              "nature": "Docile",
+              "moves": [
+                "Acrobatics",
+                "Stone Edge",
+                "Ice Fang",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Togekiss",
+              "level": 51,
+              "item": "Life Orb",
+              "ability": "Serene Grace",
+              "nature": "Jolly",
+              "moves": [
+                "Hurricane",
+                "Moonblast",
+                "Fire Blast",
+                "Wish"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 51,
+              "item": "Flame Orb",
+              "ability": "Flare Boost",
+              "nature": "Quirky",
+              "moves": [
+                "Hurricane",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Swanna",
+              "level": 52,
+              "item": "Wacan Berry",
+              "ability": "Big Pecks",
+              "nature": "Mild",
+              "moves": [
+                "Air Slash",
+                "Scald",
+                "Ice Beam",
+                "Attract"
+              ]
+            },
+            {
+              "species": "Archeops",
+              "level": 51,
+              "item": "Sitrus Berry",
+              "ability": "Defeatist",
+              "nature": "Adamant",
+              "moves": [
+                "Acrobatics",
+                "Head Smash",
+                "Heat Wave",
+                "Earthquake"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Jumpluff",
+              "level": 54,
+              "item": "Flying Gem",
+              "ability": "Prankster",
+              "nature": "Rash",
+              "moves": [
+                "Hurricane",
+                "Sleep Powder",
+                "Tailwind",
+                "Giga Drain"
+              ]
+            },
+            {
+              "species": "Gliscor",
+              "level": 54,
+              "item": "Toxic Orb",
+              "ability": "Poison Heal",
+              "nature": "Jolly",
+              "moves": [
+                "Earthquake",
+                "Rock Slide",
+                "Ice Fang",
+                "Thunder Fang"
+              ]
+            },
+            {
+              "species": "Pidgeot",
+              "level": 54,
+              "item": "Normal Gem",
+              "ability": "No Guard",
+              "nature": "Serious",
+              "moves": [
+                "Hyper Voice",
+                "Heat Wave",
+                "Hurricane",
+                "Protect"
+              ]
+            },
+            {
+              "species": "Aerodactyl",
+              "level": 54,
+              "item": "Focus Sash",
+              "ability": "Rock Head",
+              "nature": "Docile",
+              "moves": [
+                "Head Smash",
+                "Brave Bird",
+                "Earthquake",
+                "Tailwind"
+              ]
+            },
+            {
+              "species": "Togekiss",
+              "level": 54,
+              "item": "Wacan Berry",
+              "ability": "Serene Grace",
+              "nature": "Bashful",
+              "moves": [
+                "Heat Wave",
+                "Dazzling Gleam",
+                "Hurricane",
+                "Protect"
+              ]
+            },
+            {
+              "species": "Swanna",
+              "level": 55,
+              "item": "Life Orb",
+              "ability": "Friend Guard",
+              "nature": "Rash",
+              "moves": [
+                "Hurricane",
+                "Hydro Pump",
+                "Icy Wind",
+                "Protect"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Bianca",
       "kind": "boss",
       "level": 56,
-      "location": "Reversal Mountain"
+      "location": "Reversal Mountain",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Musharna",
+              "level": 51,
+              "item": null,
+              "ability": "Telepathy",
+              "nature": "Docile",
+              "moves": [
+                "Psychic",
+                "Energy Ball",
+                "Dazzling Gleam",
+                "Shadow Ball"
+              ]
+            },
+            {
+              "species": "Persian",
+              "level": 51,
+              "item": null,
+              "ability": "Technician",
+              "nature": "Adamant",
+              "moves": [
+                "Swift",
+                "Water Pulse",
+                "Thunderbolt",
+                "Hypnosis"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 51,
+              "item": null,
+              "ability": "Reckless",
+              "nature": "Sassy",
+              "moves": [
+                "Drain Punch",
+                "Fake Out",
+                "Rock Slide",
+                "Acrobatics"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Mienshao",
+              "level": 56,
+              "item": "Focus Sash",
+              "ability": "Regenerator",
+              "nature": "Timid",
+              "moves": [
+                "Close Combat",
+                "Fake Out",
+                "Rock Slide",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Musharna",
+              "level": 56,
+              "item": "Light Clay",
+              "ability": "Synchronize",
+              "nature": "Rash",
+              "moves": [
+                "Psyshock",
+                "Dazzling Gleam",
+                "Reflect",
+                "Light Screen"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 56,
+              "item": "Dragon Gem",
+              "ability": "Mold Breaker",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Claw",
+                "Cross Poison",
+                "Dragon Dance",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 56,
+              "item": "Sitrus Berry",
+              "ability": "Contrary",
+              "nature": "Sassy",
+              "moves": [
+                "Leaf Storm",
+                "Glare",
+                "Dragon Pulse",
+                "Leech Seed"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 56,
+              "item": "Life Orb",
+              "ability": "Shell Armor",
+              "nature": "Relaxed",
+              "moves": [
+                "Swords Dance",
+                "Aqua Jet",
+                "Megahorn",
+                "Wave Crash"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 56,
+              "item": "Fire Gem",
+              "ability": "Mold Breaker",
+              "nature": "Modest",
+              "moves": [
+                "Flare Blitz",
+                "Wild Charge",
+                "Head Smash",
+                "High Horsepower"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Hugh",
       "kind": "rival",
       "level": 58,
-      "location": "Undella Town"
+      "location": "Undella Town",
+      "teams": [
+        {
+          "label": "If you chose Snivy (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 54,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Brave",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Timid",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 54,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 54,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Lonely",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Serious",
+              "moves": [
+                "Wild Charge",
+                "Flame Charge",
+                "Earthquake",
+                "Cross Chop"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 54,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Rash",
+              "moves": [
+                "Petal Dance",
+                "Sleep Powder",
+                "Quiver Dance",
+                "Extrasensory"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Snivy (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 58,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Brave",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Timid",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 58,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 58,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Lonely",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Serious",
+              "moves": [
+                "Wild Charge",
+                "Flame Charge",
+                "Earthquake",
+                "Cross Chop"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 58,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Rash",
+              "moves": [
+                "Petal Dance",
+                "Sleep Powder",
+                "Quiver Dance",
+                "Extrasensory"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 54,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Modest",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Lax",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 54,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Rash",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 54,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Relaxed",
+              "moves": [
+                "Petal Dance",
+                "Sleep Powder",
+                "Quiver Dance",
+                "Extrasensory"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Careful",
+              "moves": [
+                "Air Slash",
+                "Waterfall",
+                "Megahorn",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 54,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Hasty",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 58,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Modest",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Lax",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 58,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Rash",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 58,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Relaxed",
+              "moves": [
+                "Petal Dance",
+                "Sleep Powder",
+                "Quiver Dance",
+                "Extrasensory"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Careful",
+              "moves": [
+                "Air Slash",
+                "Waterfall",
+                "Megahorn",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 58,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Hasty",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 54,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Modest",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Sassy",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 54,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 54,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Timid",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Jolly",
+              "moves": [
+                "Glare",
+                "Leaf Blade",
+                "Dragon Pulse",
+                "Aqua Tail"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 54,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Quirky",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 58,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Modest",
+              "moves": [
+                "Boomburst",
+                "Quick Attack",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Sassy",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Coil",
+                "Drain Punch"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 58,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Earthquake",
+                "Dragon Claw",
+                "Lunge",
+                "Dragon Dance"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 58,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Timid",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Jolly",
+              "moves": [
+                "Glare",
+                "Leaf Blade",
+                "Dragon Pulse",
+                "Aqua Tail"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 58,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Quirky",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Zinzolin",
       "kind": "boss",
       "level": 60,
-      "location": "Lacunosa Town"
+      "location": "Lacunosa Town",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Cryogonal",
+              "level": 54,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Serious",
+              "moves": [
+                "Blizzard",
+                "Hail",
+                "Dazzling Gleam",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 54,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Rash",
+              "moves": [
+                "Brine",
+                "Protect",
+                "Substitute",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 56,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Hasty",
+              "moves": [
+                "Night Slash",
+                "Ice Punch",
+                "Fake Out",
+                "Low Kick"
+              ]
+            },
+            {
+              "species": "Swalot",
+              "level": 54,
+              "item": null,
+              "ability": "Liquid Ooze",
+              "nature": "Docile",
+              "moves": [
+                "Acid Spray",
+                "Toxic",
+                "Stockpile",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Delibird",
+              "level": 54,
+              "item": null,
+              "ability": "Technician",
+              "nature": "Relaxed",
+              "moves": [
+                "Icy Wind",
+                "Frost Breath",
+                "Acrobatics",
+                "Tailwind"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Cryogonal",
+              "level": 58,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Serious",
+              "moves": [
+                "Blizzard",
+                "Hail",
+                "Dazzling Gleam",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 58,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Rash",
+              "moves": [
+                "Brine",
+                "Protect",
+                "Substitute",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 60,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Hasty",
+              "moves": [
+                "Night Slash",
+                "Ice Punch",
+                "Fake Out",
+                "Low Kick"
+              ]
+            },
+            {
+              "species": "Swalot",
+              "level": 58,
+              "item": null,
+              "ability": "Liquid Ooze",
+              "nature": "Docile",
+              "moves": [
+                "Acid Spray",
+                "Toxic",
+                "Stockpile",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Delibird",
+              "level": 58,
+              "item": null,
+              "ability": "Technician",
+              "nature": "Relaxed",
+              "moves": [
+                "Icy Wind",
+                "Frost Breath",
+                "Acrobatics",
+                "Tailwind"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Benga",
       "kind": "boss",
       "level": 62,
-      "location": "Route 12"
+      "location": "Route 12",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Garchomp",
+              "level": 55,
+              "item": "Rocky Helmet",
+              "ability": "Sand Veil",
+              "nature": "Jolly",
+              "moves": [
+                "Stealth Rock",
+                "Breaking Swipe",
+                "Roar",
+                "Stealth Rock"
+              ]
+            },
+            {
+              "species": "Metagross",
+              "level": 55,
+              "item": "Shuca Berry",
+              "ability": "Iron Fist",
+              "nature": "Lax",
+              "moves": [
+                "Bullet Punch",
+                "Agility",
+                "Meteor Mash",
+                "Zen Headbutt"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 55,
+              "item": "Passho Berry",
+              "ability": "Mold Breaker",
+              "nature": "Naughty",
+              "moves": [
+                "Flame Charge",
+                "Earthquake",
+                "Sucker Punch",
+                "Wild Charge"
+              ]
+            },
+            {
+              "species": "Conkeldurr",
+              "level": 56,
+              "item": "Leftovers",
+              "ability": "Guts",
+              "nature": "Sassy",
+              "moves": [
+                "Focus Punch",
+                "Substitute",
+                "Mach Punch",
+                "Payback"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Metagross",
+              "level": 61,
+              "item": "Focus Sash",
+              "ability": "Iron Fist",
+              "nature": "Quirky",
+              "moves": [
+                "Stealth Rock",
+                "Bullet Punch",
+                "Ice Punch",
+                "Fire Punch"
+              ]
+            },
+            {
+              "species": "Garchomp",
+              "level": 61,
+              "item": "Wide Lens",
+              "ability": "Rough Skin",
+              "nature": "Adamant",
+              "moves": [
+                "Swords Dance",
+                "Earthquake",
+                "Dragon Claw",
+                "Stone Edge"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 61,
+              "item": "Passho Berry",
+              "ability": "Mold Breaker",
+              "nature": "Rash",
+              "moves": [
+                "V-create",
+                "Earthquake",
+                "Sucker Punch",
+                "Wild Charge"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 61,
+              "item": "Wacan Berry",
+              "ability": "Moxie",
+              "nature": "Lax",
+              "moves": [
+                "Dragon Dance",
+                "Stone Edge",
+                "Waterfall",
+                "Power Whip"
+              ]
+            },
+            {
+              "species": "Conkeldurr",
+              "level": 61,
+              "item": "Flame Orb",
+              "ability": "Guts",
+              "nature": "Lax",
+              "moves": [
+                "Drain Punch",
+                "Mach Punch",
+                "Knock Off",
+                "Facade"
+              ]
+            },
+            {
+              "species": "Volcarona",
+              "level": 62,
+              "item": "Lum Berry",
+              "ability": "Flame Body",
+              "nature": "Quiet",
+              "moves": [
+                "Quiver Dance",
+                "Fiery Dance",
+                "Bug Buzz",
+                "Giga Drain"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Drayden",
       "kind": "gym",
       "badge": 7,
       "level": 64,
-      "location": "Opelucid City"
+      "location": "Opelucid City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Druddigon",
+              "level": 59,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": null,
+              "moves": [
+                "Thunder Punch",
+                "Superpower",
+                "Sucker Punch",
+                "Dragon Rush"
+              ]
+            },
+            {
+              "species": "Charizard",
+              "level": 59,
+              "item": "Charti Berry",
+              "ability": "Blaze",
+              "nature": "Impish",
+              "moves": [
+                "Belly Drum",
+                "Flamethrower",
+                "Earthquake",
+                "Outrage"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 59,
+              "item": "White Herb",
+              "ability": "Levitate",
+              "nature": "Mild",
+              "moves": [
+                "Earthquake",
+                "Bug Buzz",
+                "Fire Blast",
+                "Draco Meteor"
+              ]
+            },
+            {
+              "species": "Altaria",
+              "level": 59,
+              "item": "Leftovers",
+              "ability": "Cloud Nine",
+              "nature": "Modest",
+              "moves": [
+                "Dragon Claw",
+                "Fire Blast",
+                "Play Rough",
+                "Cotton Guard"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 61,
+              "item": "Dragon Gem",
+              "ability": "Mold Breaker",
+              "nature": "Docile",
+              "moves": [
+                "Outrage",
+                "Earthquake",
+                "Aqua Tail",
+                "Iron Tail"
+              ]
+            },
+            {
+              "species": "Salamence",
+              "level": 59,
+              "item": "Wide Lens",
+              "ability": "Intimidate",
+              "nature": "Brave",
+              "moves": [
+                "Hydro Pump",
+                "Fire Blast",
+                "Outrage",
+                "Iron Tail"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Charizard",
+              "level": 63,
+              "item": "Sitrus Berry",
+              "ability": "Defiant",
+              "nature": "Naughty",
+              "moves": [
+                "Shadow Claw",
+                "Fire Lash",
+                "Dragon Claw",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Latias",
+              "level": 63,
+              "item": "Lum Berry",
+              "ability": "Levitate",
+              "nature": "Timid",
+              "moves": [
+                "Aura Sphere",
+                "Thunderbolt",
+                "Tailwind",
+                "Dragon Pulse"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 64,
+              "item": "Haban Berry",
+              "ability": "Mold Breaker",
+              "nature": "Naive",
+              "moves": [
+                "Outrage",
+                "Swords Dance",
+                "Close Combat",
+                "Cross Poison"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 63,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Naive",
+              "moves": [
+                "Quiver Dance",
+                "Dragon Pulse",
+                "High Horsepower",
+                "Giga Drain"
+              ]
+            },
+            {
+              "species": "Salamence",
+              "level": 63,
+              "item": "Yache Berry",
+              "ability": "Intimidate",
+              "nature": "Mild",
+              "moves": [
+                "Dragon Claw",
+                "Flamethrower",
+                "Dragon Dance",
+                "Dual Wingbeat"
+              ]
+            },
+            {
+              "species": "Sceptile",
+              "level": 63,
+              "item": "Focus Sash",
+              "ability": "Unburden",
+              "nature": "Adamant",
+              "moves": [
+                "Dragon Claw",
+                "Leaf Blade",
+                "Acrobatics",
+                "Drain Punch"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Zinzolin",
       "kind": "boss",
       "level": 64,
-      "location": "Opelucid City"
+      "location": "Opelucid City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Abomasnow",
+              "level": 59,
+              "item": "Life Orb",
+              "ability": "Snow Warning",
+              "nature": "Naive",
+              "moves": [
+                "Wood Hammer",
+                "Blizzard",
+                "Focus Blast",
+                "Thunder Punch"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 59,
+              "item": "Light Clay",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Blizzard",
+                "Reflect",
+                "Light Screen",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 59,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Hardy",
+              "moves": [
+                "Surf",
+                "Protect",
+                "Substitute",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 60,
+              "item": "Focus Sash",
+              "ability": "Pressure",
+              "nature": "Quirky",
+              "moves": [
+                "Night Slash",
+                "Ice Punch",
+                "Fake Out",
+                "Ice Shard"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 59,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": "Timid",
+              "moves": [
+                "Acrobatics",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Destiny Bond"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Abomasnow",
+              "level": 63,
+              "item": "Life Orb",
+              "ability": "Snow Warning",
+              "nature": "Naive",
+              "moves": [
+                "Wood Hammer",
+                "Blizzard",
+                "Focus Blast",
+                "Thunder Punch"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 63,
+              "item": "Light Clay",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Blizzard",
+                "Reflect",
+                "Light Screen",
+                "Explosion"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 63,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Hardy",
+              "moves": [
+                "Surf",
+                "Protect",
+                "Substitute",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 64,
+              "item": "Focus Sash",
+              "ability": "Pressure",
+              "nature": "Quirky",
+              "moves": [
+                "Night Slash",
+                "Ice Punch",
+                "Fake Out",
+                "Ice Shard"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 63,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": "Timid",
+              "moves": [
+                "Acrobatics",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Destiny Bond"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Marlon",
       "kind": "gym",
       "badge": 8,
       "level": 68,
-      "location": "Humilau City"
+      "location": "Humilau City",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Politoed",
+              "level": 63,
+              "item": "Focus Sash",
+              "ability": "Drizzle",
+              "nature": "Quirky",
+              "moves": [
+                "Scald",
+                "Hypnosis",
+                "Blizzard",
+                "Perish Song"
+              ]
+            },
+            {
+              "species": "Tentacruel",
+              "level": 63,
+              "item": "Black Sludge",
+              "ability": "Rain Dish",
+              "nature": "Quiet",
+              "moves": [
+                "Scald",
+                "Sludge Wave",
+                "Ice Beam",
+                "Mirror Coat"
+              ]
+            },
+            {
+              "species": "Ludicolo",
+              "level": 63,
+              "item": "Leftovers",
+              "ability": "Rain Dish",
+              "nature": "Hasty",
+              "moves": [
+                "Scald",
+                "Leech Seed",
+                "Ice Beam",
+                "Giga Drain"
+              ]
+            },
+            {
+              "species": "Carracosta",
+              "level": 63,
+              "item": "Custap Berry",
+              "ability": "Sturdy",
+              "nature": "Sassy",
+              "moves": [
+                "Wave Crash",
+                "Shell Smash",
+                "Stone Edge",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Jellicent",
+              "level": 64,
+              "item": "Sitrus Berry",
+              "ability": "Cursed Body",
+              "nature": "Brave",
+              "moves": [
+                "Scald",
+                "Shadow Ball",
+                "Ice Beam",
+                "Recover"
+              ]
+            },
+            {
+              "species": "Bibarel",
+              "level": 63,
+              "item": "Chople Berry",
+              "ability": "Simple",
+              "nature": "Adamant",
+              "moves": [
+                "Wave Crash",
+                "Strength",
+                "Aqua Jet",
+                "Swords Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Poliwrath",
+              "level": 67,
+              "item": "Cell Battery",
+              "ability": "Swift Swim",
+              "nature": "Jolly",
+              "moves": [
+                "Lovely Kiss",
+                "Poison Jab",
+                "High Horsepower",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Ludicolo",
+              "level": 67,
+              "item": "Life Orb",
+              "ability": "Swift Swim",
+              "nature": "Modest",
+              "moves": [
+                "Hydro Pump",
+                "Giga Drain",
+                "Ice Beam",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Kabutops",
+              "level": 67,
+              "item": "Focus Sash",
+              "ability": "Swift Swim",
+              "nature": "Naughty",
+              "moves": [
+                "Rock Slide",
+                "Waterfall",
+                "Leech Life",
+                "Aqua Jet"
+              ]
+            },
+            {
+              "species": "Pelipper",
+              "level": 67,
+              "item": "Wacan Berry",
+              "ability": "Drizzle",
+              "nature": "Bashful",
+              "moves": [
+                "Hurricane",
+                "U-turn",
+                "Muddy Water",
+                "Icy Wind"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 67,
+              "item": "Rindo Berry",
+              "ability": "Analytic",
+              "nature": "Timid",
+              "moves": [
+                "Thunder",
+                "Hydro Pump",
+                "Psychic",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Kingdra",
+              "level": 68,
+              "item": "Water Gem",
+              "ability": "Swift Swim",
+              "nature": "Modest",
+              "moves": [
+                "Muddy Water",
+                "Dragon Pulse",
+                "Hurricane",
+                "Flash Cannon"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Zinzolin",
       "kind": "boss",
       "level": 68,
-      "location": "Plasma Frigate"
+      "location": "Plasma Frigate",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Walrein",
+              "level": 63,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Timid",
+              "moves": [
+                "Blizzard",
+                "Brine",
+                "Encore",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 63,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": "Rash",
+              "moves": [
+                "Acrobatics",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Hypnosis"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 64,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Impish",
+              "moves": [
+                "Knock Off",
+                "Icicle Crash",
+                "Ice Shard",
+                "Low Kick"
+              ]
+            },
+            {
+              "species": "Qwilfish",
+              "level": 62,
+              "item": "Icy Rock",
+              "ability": "Intimidate",
+              "nature": "Lax",
+              "moves": [
+                "Hail",
+                "Aqua Jet",
+                "Poison Jab",
+                "Spikes"
+              ]
+            },
+            {
+              "species": "Golem",
+              "level": 62,
+              "item": "Rock Gem",
+              "ability": "Sturdy",
+              "nature": "Lonely",
+              "moves": [
+                "Rock Slide",
+                "Accelerock",
+                "Thunder Punch",
+                "Steamroller"
+              ]
+            },
+            {
+              "species": "Carnivine",
+              "level": 62,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Hardy",
+              "moves": [
+                "Power Whip",
+                "Rage Powder",
+                "Sleep Powder",
+                "Knock Off"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Walrein",
+              "level": 67,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Timid",
+              "moves": [
+                "Blizzard",
+                "Brine",
+                "Encore",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 67,
+              "item": "Flying Gem",
+              "ability": "Unburden",
+              "nature": "Rash",
+              "moves": [
+                "Acrobatics",
+                "Shadow Ball",
+                "Thunderbolt",
+                "Hypnosis"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 68,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Impish",
+              "moves": [
+                "Knock Off",
+                "Icicle Crash",
+                "Ice Shard",
+                "Low Kick"
+              ]
+            },
+            {
+              "species": "Qwilfish",
+              "level": 66,
+              "item": "Icy Rock",
+              "ability": "Intimidate",
+              "nature": "Lax",
+              "moves": [
+                "Hail",
+                "Aqua Jet",
+                "Poison Jab",
+                "Spikes"
+              ]
+            },
+            {
+              "species": "Golem",
+              "level": 66,
+              "item": "Rock Gem",
+              "ability": "Sturdy",
+              "nature": "Lonely",
+              "moves": [
+                "Rock Slide",
+                "Accelerock",
+                "Thunder Punch",
+                "Steamroller"
+              ]
+            },
+            {
+              "species": "Carnivine",
+              "level": 66,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Hardy",
+              "moves": [
+                "Power Whip",
+                "Rage Powder",
+                "Sleep Powder",
+                "Knock Off"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Zinzolin",
       "kind": "boss",
       "level": 70,
-      "location": "Plasma Frigate"
+      "location": "Plasma Frigate",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Vanilluxe",
+              "level": 65,
+              "item": "Focus Sash",
+              "ability": "Snow Warning",
+              "nature": "Adamant",
+              "moves": [
+                "Dazzling Gleam",
+                "Blizzard",
+                "Power Gem",
+                "Flash Cannon"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 65,
+              "item": "Light Clay",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Blizzard",
+                "Reflect",
+                "Light Screen",
+                "Hail"
+              ]
+            },
+            {
+              "species": "Froslass",
+              "level": 65,
+              "item": "Ice Gem",
+              "ability": "Snow Cloak",
+              "nature": "Rash",
+              "moves": [
+                "Blizzard",
+                "Hex",
+                "Will-O-Wisp",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Mamoswine",
+              "level": 65,
+              "item": "Zoom Lens",
+              "ability": "Snow Cloak",
+              "nature": "Bold",
+              "moves": [
+                "Icicle Crash",
+                "Stone Edge",
+                "High Horsepower",
+                "Ice Shard"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 65,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Hasty",
+              "moves": [
+                "Blizzard",
+                "Bubble Beam",
+                "Toxic",
+                "Substitute"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 66,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Timid",
+              "moves": [
+                "Night Slash",
+                "Triple Axel",
+                "Fake Out",
+                "Low Kick"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Vanilluxe",
+              "level": 69,
+              "item": "Focus Sash",
+              "ability": "Snow Warning",
+              "nature": "Adamant",
+              "moves": [
+                "Dazzling Gleam",
+                "Blizzard",
+                "Power Gem",
+                "Flash Cannon"
+              ]
+            },
+            {
+              "species": "Cryogonal",
+              "level": 69,
+              "item": "Light Clay",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Blizzard",
+                "Reflect",
+                "Light Screen",
+                "Hail"
+              ]
+            },
+            {
+              "species": "Froslass",
+              "level": 69,
+              "item": "Ice Gem",
+              "ability": "Snow Cloak",
+              "nature": "Rash",
+              "moves": [
+                "Blizzard",
+                "Hex",
+                "Will-O-Wisp",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Mamoswine",
+              "level": 69,
+              "item": "Zoom Lens",
+              "ability": "Snow Cloak",
+              "nature": "Bold",
+              "moves": [
+                "Icicle Crash",
+                "Stone Edge",
+                "High Horsepower",
+                "Ice Shard"
+              ]
+            },
+            {
+              "species": "Walrein",
+              "level": 69,
+              "item": "Leftovers",
+              "ability": "Ice Body",
+              "nature": "Hasty",
+              "moves": [
+                "Blizzard",
+                "Bubble Beam",
+                "Toxic",
+                "Substitute"
+              ]
+            },
+            {
+              "species": "Weavile",
+              "level": 70,
+              "item": "Life Orb",
+              "ability": "Pressure",
+              "nature": "Timid",
+              "moves": [
+                "Night Slash",
+                "Triple Axel",
+                "Fake Out",
+                "Low Kick"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Colress",
       "kind": "boss",
       "level": 70,
-      "location": "Plasma Frigate"
+      "location": "Plasma Frigate",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Beheeyem",
+              "level": 65,
+              "item": "Colbur Berry",
+              "ability": "Analytic",
+              "nature": "Impish",
+              "moves": [
+                "Bug Buzz",
+                "Mystical Fire",
+                "Psychic",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Rotom",
+              "level": 65,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Mild",
+              "moves": [
+                "Volt Switch",
+                "Will-O-Wisp",
+                "Hydro Pump",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Magnezone",
+              "level": 65,
+              "item": "Air Balloon",
+              "ability": "Sturdy",
+              "nature": "Quiet",
+              "moves": [
+                "Volt Switch",
+                "Bug Buzz",
+                "Thunderbolt",
+                "Flash Cannon"
+              ]
+            },
+            {
+              "species": "Metagross",
+              "level": 65,
+              "item": "Occa Berry",
+              "ability": "Iron Fist",
+              "nature": "Jolly",
+              "moves": [
+                "Meteor Mash",
+                "Shift Gear",
+                "Ice Punch",
+                "Zen Headbutt"
+              ]
+            },
+            {
+              "species": "Porygon-Z",
+              "level": 65,
+              "item": "Custap Berry",
+              "ability": "Adaptability",
+              "nature": "Quirky",
+              "moves": [
+                "Nasty Plot",
+                "Thunderbolt",
+                "Hyper Beam",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Klinklang",
+              "level": 66,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Brave",
+              "moves": [
+                "Gear Grind",
+                "Shift Gear",
+                "Wild Charge",
+                "High Horsepower"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Beheeyem",
+              "level": 69,
+              "item": "Colbur Berry",
+              "ability": "Analytic",
+              "nature": "Impish",
+              "moves": [
+                "Bug Buzz",
+                "Mystical Fire",
+                "Psychic",
+                "Destiny Bond"
+              ]
+            },
+            {
+              "species": "Rotom",
+              "level": 69,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Mild",
+              "moves": [
+                "Volt Switch",
+                "Will-O-Wisp",
+                "Hydro Pump",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Magnezone",
+              "level": 69,
+              "item": "Air Balloon",
+              "ability": "Sturdy",
+              "nature": "Quiet",
+              "moves": [
+                "Volt Switch",
+                "Bug Buzz",
+                "Thunderbolt",
+                "Flash Cannon"
+              ]
+            },
+            {
+              "species": "Metagross",
+              "level": 69,
+              "item": "Occa Berry",
+              "ability": "Iron Fist",
+              "nature": "Jolly",
+              "moves": [
+                "Meteor Mash",
+                "Shift Gear",
+                "Ice Punch",
+                "Zen Headbutt"
+              ]
+            },
+            {
+              "species": "Porygon-Z",
+              "level": 69,
+              "item": "Custap Berry",
+              "ability": "Adaptability",
+              "nature": "Quirky",
+              "moves": [
+                "Nasty Plot",
+                "Thunderbolt",
+                "Hyper Beam",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Klinklang",
+              "level": 70,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Brave",
+              "moves": [
+                "Gear Grind",
+                "Shift Gear",
+                "Wild Charge",
+                "High Horsepower"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Ghetsis",
       "kind": "boss",
       "level": 72,
-      "location": "Giant Chasm"
+      "location": "Giant Chasm",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Cofagrigus",
+              "level": 67,
+              "item": "Leftovers",
+              "ability": "Mummy",
+              "nature": "Serious",
+              "moves": [
+                "Will-O-Wisp",
+                "Protect",
+                "Trick Room",
+                "Hex"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 67,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Wild Charge",
+                "Drain Punch",
+                "Aqua Tail",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 67,
+              "item": "Lum Berry",
+              "ability": "Moxie",
+              "nature": "Bold",
+              "moves": [
+                "Dragon Dance",
+                "Waterfall",
+                "Earthquake",
+                "Ice Fang"
+              ]
+            },
+            {
+              "species": "Machamp",
+              "level": 67,
+              "item": "Coba Berry",
+              "ability": "No Guard",
+              "nature": "Impish",
+              "moves": [
+                "Dynamic Punch",
+                "Stone Edge",
+                "Thunder Punch",
+                "Cross Poison"
+              ]
+            },
+            {
+              "species": "Genesect",
+              "level": 68,
+              "item": "Focus Sash",
+              "ability": "Download",
+              "nature": "Naive",
+              "moves": [
+                "Bug Buzz",
+                "Iron Head",
+                "Thunderbolt",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Hydreigon",
+              "level": 67,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Pulse",
+                "Nasty Plot",
+                "Dark Pulse",
+                "Flash Cannon"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Cofagrigus",
+              "level": 71,
+              "item": "Leftovers",
+              "ability": "Mummy",
+              "nature": "Serious",
+              "moves": [
+                "Will-O-Wisp",
+                "Protect",
+                "Trick Room",
+                "Hex"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 71,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Wild Charge",
+                "Drain Punch",
+                "Aqua Tail",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 71,
+              "item": "Lum Berry",
+              "ability": "Moxie",
+              "nature": "Bold",
+              "moves": [
+                "Dragon Dance",
+                "Waterfall",
+                "Earthquake",
+                "Ice Fang"
+              ]
+            },
+            {
+              "species": "Machamp",
+              "level": 71,
+              "item": "Coba Berry",
+              "ability": "No Guard",
+              "nature": "Impish",
+              "moves": [
+                "Dynamic Punch",
+                "Stone Edge",
+                "Thunder Punch",
+                "Cross Poison"
+              ]
+            },
+            {
+              "species": "Genesect",
+              "level": 72,
+              "item": "Focus Sash",
+              "ability": "Download",
+              "nature": "Naive",
+              "moves": [
+                "Bug Buzz",
+                "Iron Head",
+                "Thunderbolt",
+                "Ice Beam"
+              ]
+            },
+            {
+              "species": "Hydreigon",
+              "level": 71,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Pulse",
+                "Nasty Plot",
+                "Dark Pulse",
+                "Flash Cannon"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Lance",
       "kind": "boss",
       "level": 76,
-      "location": "Victory Road"
+      "location": "Victory Road",
+      "teams": [
+        {
+          "label": "Challenge Mode only",
+          "double": false,
+          "mons": [
+            {
+              "species": "Aerodactyl",
+              "level": 76,
+              "item": "Focus Sash",
+              "ability": "Rock Head",
+              "nature": "Naughty",
+              "moves": [
+                "Stealth Rock",
+                "Brave Bird",
+                "Head Smash",
+                "Rock Smash"
+              ]
+            },
+            {
+              "species": "Charizard",
+              "level": 76,
+              "item": "Life Orb",
+              "ability": "Defiant",
+              "nature": "Calm",
+              "moves": [
+                "Fire Lash",
+                "Dragon Dance",
+                "Iron Tail",
+                "Dragon Claw"
+              ]
+            },
+            {
+              "species": "Gyarados",
+              "level": 76,
+              "item": "Charti Berry",
+              "ability": "Moxie",
+              "nature": "Serious",
+              "moves": [
+                "Dragon Dance",
+                "Waterfall",
+                "Stone Edge",
+                "Avalanche"
+              ]
+            },
+            {
+              "species": "Salamence",
+              "level": 76,
+              "item": "Wide Lens",
+              "ability": "Moxie",
+              "nature": "Bashful",
+              "moves": [
+                "Outrage",
+                "Dual Wingbeat",
+                "Flamethrower",
+                "Hydro Pump"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 76,
+              "item": "Red Card",
+              "ability": "Mold Breaker",
+              "nature": "Lax",
+              "moves": [
+                "Dragon Dance",
+                "Dragon Rush",
+                "Close Combat",
+                "Iron Tail"
+              ]
+            },
+            {
+              "species": "Dragonite",
+              "level": 76,
+              "item": "Yache Berry",
+              "ability": "Multiscale",
+              "nature": "Careful",
+              "moves": [
+                "Agility",
+                "Dual Wingbeat",
+                "Extreme Speed",
+                "Outrage"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Hugh",
       "kind": "rival",
       "level": 77,
-      "location": "Victory Road"
+      "location": "Victory Road",
+      "teams": [
+        {
+          "label": "If you chose Snivy (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 71,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Jolly",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 71,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Mild",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 71,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Sassy",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 73,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Gentle",
+              "moves": [
+                "V-create",
+                "Sucker Punch",
+                "Wild Charge",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Bold",
+              "moves": [
+                "Petal Dance",
+                "Fiery Dance",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Snivy (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 75,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Jolly",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 75,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Calm",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Mild",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 75,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Sassy",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            },
+            {
+              "species": "Emboar",
+              "level": 77,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Gentle",
+              "moves": [
+                "V-create",
+                "Sucker Punch",
+                "Wild Charge",
+                "Earthquake"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Bold",
+              "moves": [
+                "Petal Dance",
+                "Fiery Dance",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 71,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Serious",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 71,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Rash",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Naughty",
+              "moves": [
+                "Petal Dance",
+                "Fiery Dance",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 73,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Relaxed",
+              "moves": [
+                "Close Combat",
+                "Hydro Pump",
+                "Megahorn",
+                "Shell Smash"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 71,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Relaxed",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Tepig (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 75,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Serious",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 75,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Rash",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Modest",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Lilligant",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Own Tempo",
+              "nature": "Naughty",
+              "moves": [
+                "Petal Dance",
+                "Fiery Dance",
+                "Sleep Powder",
+                "Quiver Dance"
+              ]
+            },
+            {
+              "species": "Samurott",
+              "level": 77,
+              "item": "Leftovers",
+              "ability": "Shell Armor",
+              "nature": "Relaxed",
+              "moves": [
+                "Close Combat",
+                "Hydro Pump",
+                "Megahorn",
+                "Shell Smash"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 75,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Relaxed",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Normal Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 71,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Hasty",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 71,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 71,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 71,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Calm",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 73,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Sassy",
+              "moves": [
+                "Glare",
+                "Leaf Storm",
+                "Dragon Pulse",
+                "Substitute"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 71,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Timid",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "If you chose Oshawott (Challenge Mode)",
+          "double": false,
+          "mons": [
+            {
+              "species": "Swellow",
+              "level": 75,
+              "item": "Normal Gem",
+              "ability": "Scrappy",
+              "nature": "Hasty",
+              "moves": [
+                "Boomburst",
+                "U-turn",
+                "Hurricane",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Eelektross",
+              "level": 75,
+              "item": "Leftovers",
+              "ability": "Levitate",
+              "nature": "Bashful",
+              "moves": [
+                "Wild Charge",
+                "Aqua Tail",
+                "Drain Punch",
+                "Coil"
+              ]
+            },
+            {
+              "species": "Flygon",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Naughty",
+              "moves": [
+                "Dragon Pulse",
+                "Bug Buzz",
+                "Quiver Dance",
+                "Flamethrower"
+              ]
+            },
+            {
+              "species": "Camerupt",
+              "level": 75,
+              "item": "Passho Berry",
+              "ability": "Simple",
+              "nature": "Calm",
+              "moves": [
+                "Flamethrower",
+                "Rock Climb",
+                "Earthquake",
+                "Rock Polish"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 77,
+              "item": "Leftovers",
+              "ability": "Contrary",
+              "nature": "Sassy",
+              "moves": [
+                "Glare",
+                "Leaf Storm",
+                "Dragon Pulse",
+                "Substitute"
+              ]
+            },
+            {
+              "species": "Starmie",
+              "level": 75,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Timid",
+              "moves": [
+                "Scald",
+                "Psyshock",
+                "Signal Beam",
+                "Tri Attack"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Shauntal",
       "kind": "e4",
       "level": 78,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Jellicent",
+              "level": 72,
+              "item": "Leftovers",
+              "ability": "Water Absorb",
+              "nature": "Timid",
+              "moves": [
+                "Scald",
+                "Icy Wind",
+                "Shadow Ball",
+                "Recover"
+              ]
+            },
+            {
+              "species": "Drifblim",
+              "level": 72,
+              "item": "Flame Orb",
+              "ability": "Flare Boost",
+              "nature": "Bashful",
+              "moves": [
+                "Shadow Ball",
+                "Protect",
+                "Thunder",
+                "Psychic"
+              ]
+            },
+            {
+              "species": "Cofagrigus",
+              "level": 72,
+              "item": "Leftovers",
+              "ability": "Mummy",
+              "nature": "Brave",
+              "moves": [
+                "Shadow Ball",
+                "Attract",
+                "Disable",
+                "Toxic"
+              ]
+            },
+            {
+              "species": "Golurk",
+              "level": 72,
+              "item": "Expert Belt",
+              "ability": "Iron Fist",
+              "nature": "Relaxed",
+              "moves": [
+                "Shadow Punch",
+                "Earthquake",
+                "Thunder Punch",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Sableye",
+              "level": 72,
+              "item": "Lagging Tail",
+              "ability": "Prankster",
+              "nature": "Hasty",
+              "moves": [
+                "Trick",
+                "Recover",
+                "Will-O-Wisp",
+                "Foul Play"
+              ]
+            },
+            {
+              "species": "Chandelure",
+              "level": 74,
+              "item": "White Herb",
+              "ability": "Shadow Tag",
+              "nature": "Lonely",
+              "moves": [
+                "Overheat",
+                "Shadow Ball",
+                "Psychic",
+                "Energy Ball"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Sableye",
+              "level": 77,
+              "item": "Lagging Tail",
+              "ability": "Prankster",
+              "nature": "Calm",
+              "moves": [
+                "Trick",
+                "Quash",
+                "Will-O-Wisp",
+                "Shadow Claw"
+              ]
+            },
+            {
+              "species": "Gengar",
+              "level": 77,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Lax",
+              "moves": [
+                "Shadow Ball",
+                "Sludge Bomb",
+                "Aura Sphere",
+                "Energy Ball"
+              ]
+            },
+            {
+              "species": "Mismagius",
+              "level": 77,
+              "item": "Focus Sash",
+              "ability": "Levitate",
+              "nature": "Timid",
+              "moves": [
+                "Mystical Fire",
+                "Shadow Ball",
+                "Dazzling Gleam",
+                "Nasty Plot"
+              ]
+            },
+            {
+              "species": "Golurk",
+              "level": 77,
+              "item": "Rindo Berry",
+              "ability": "Iron Fist",
+              "nature": "Modest",
+              "moves": [
+                "Shadow Punch",
+                "Shadow Sneak",
+                "High Horsepower",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Jellicent",
+              "level": 77,
+              "item": "Leftovers",
+              "ability": "Water Absorb",
+              "nature": "Timid",
+              "moves": [
+                "Scald",
+                "Icy Wind",
+                "Shadow Ball",
+                "Recover"
+              ]
+            },
+            {
+              "species": "Chandelure",
+              "level": 78,
+              "item": "Air Balloon",
+              "ability": "Shadow Tag",
+              "nature": "Serious",
+              "moves": [
+                "Heat Wave",
+                "Shadow Ball",
+                "Substitute",
+                "Energy Ball"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Grimsley",
       "kind": "e4",
       "level": 78,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Liepard",
+              "level": 72,
+              "item": "Normal Gem",
+              "ability": "Prankster",
+              "nature": "Adamant",
+              "moves": [
+                "Fake Out",
+                "Thunder Wave",
+                "Sucker Punch",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Honchkrow",
+              "level": 72,
+              "item": "Life Orb",
+              "ability": "Moxie",
+              "nature": "Sassy",
+              "moves": [
+                "Sucker Punch",
+                "Brave Bird",
+                "Roost",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Krookodile",
+              "level": 72,
+              "item": "Leftovers",
+              "ability": "Intimidate",
+              "nature": null,
+              "moves": [
+                "Earthquake",
+                "Crunch",
+                "Superpower",
+                "Stone Edge"
+              ]
+            },
+            {
+              "species": "Scrafty",
+              "level": 72,
+              "item": "Focus Sash",
+              "ability": "Moxie",
+              "nature": "Careful",
+              "moves": [
+                "Dragon Dance",
+                "High Jump Kick",
+                "Sucker Punch",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Houndoom",
+              "level": 72,
+              "item": "Focus Sash",
+              "ability": "Intimidate",
+              "nature": "Sassy",
+              "moves": [
+                "Overheat",
+                "Thunder Fang",
+                "Sucker Punch",
+                "Dark Pulse"
+              ]
+            },
+            {
+              "species": "Bisharp",
+              "level": 74,
+              "item": "Air Balloon",
+              "ability": "Defiant",
+              "nature": "Quirky",
+              "moves": [
+                "Iron Head",
+                "Brick Break",
+                "X-Scissor",
+                "Sucker Punch"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Krookodile",
+              "level": 78,
+              "item": "Leftovers",
+              "ability": "Intimidate",
+              "nature": "Bold",
+              "moves": [
+                "Earthquake",
+                "Knock Off",
+                "Stealth Rock",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Tyranitar",
+              "level": 77,
+              "item": "Chople Berry",
+              "ability": "Battle Armor",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Dance",
+                "Crunch",
+                "Stone Edge",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Honchkrow",
+              "level": 77,
+              "item": "Custap Berry",
+              "ability": "Moxie",
+              "nature": "Bashful",
+              "moves": [
+                "Night Slash",
+                "Brave Bird",
+                "Superpower",
+                "Heat Wave"
+              ]
+            },
+            {
+              "species": "Sharpedo",
+              "level": 77,
+              "item": "Focus Sash",
+              "ability": "Speed Boost",
+              "nature": "Adamant",
+              "moves": [
+                "Crunch",
+                "Waterfall",
+                "Close Combat",
+                "Protect"
+              ]
+            },
+            {
+              "species": "Zoroark",
+              "level": 77,
+              "item": "Life Orb",
+              "ability": "Illusion",
+              "nature": "Timid",
+              "moves": [
+                "Night Daze",
+                "Flamethrower",
+                "Nasty Plot",
+                "Sludge Bomb"
+              ]
+            },
+            {
+              "species": "Drapion",
+              "level": 77,
+              "item": "Scope Lens",
+              "ability": "Sniper",
+              "nature": "Serious",
+              "moves": [
+                "Storm Throw",
+                "Cross Poison",
+                "Night Slash",
+                "Swords Dance"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Caitlin",
       "kind": "e4",
       "level": 78,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Beheeyem",
+              "level": 72,
+              "item": "Focus Sash",
+              "ability": "Analytic",
+              "nature": "Gentle",
+              "moves": [
+                "Trick Room",
+                "Psycho Boost",
+                "Thunderbolt",
+                "Shadow Ball"
+              ]
+            },
+            {
+              "species": "Musharna",
+              "level": 72,
+              "item": "Leftovers",
+              "ability": "Synchronize",
+              "nature": null,
+              "moves": [
+                "Trick Room",
+                "Psyshock",
+                "Shadow Ball",
+                "Moonblast"
+              ]
+            },
+            {
+              "species": "Reuniclus",
+              "level": 72,
+              "item": "Life Orb",
+              "ability": "Magic Guard",
+              "nature": "Calm",
+              "moves": [
+                "Thunderbolt",
+                "Psychic",
+                "Energy Ball",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Gothitelle",
+              "level": 72,
+              "item": "Tanga Berry",
+              "ability": "Shadow Tag",
+              "nature": "Gentle",
+              "moves": [
+                "Trick Room",
+                "Psychic",
+                "Night Daze",
+                "Thunderbolt"
+              ]
+            },
+            {
+              "species": "Slowbro",
+              "level": 72,
+              "item": "Red Card",
+              "ability": "Regenerator",
+              "nature": "Adamant",
+              "moves": [
+                "Trick Room",
+                "Surf",
+                "Slack Off",
+                "Fire Blast"
+              ]
+            },
+            {
+              "species": "Metagross",
+              "level": 74,
+              "item": "Air Balloon",
+              "ability": "Iron Fist",
+              "nature": "Hasty",
+              "moves": [
+                "Meteor Mash",
+                "Earthquake",
+                "Zen Headbutt",
+                "Bullet Punch"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Musharna",
+              "level": 77,
+              "item": "Leftovers",
+              "ability": "Synchronize",
+              "nature": "Quirky",
+              "moves": [
+                "Trick Room",
+                "Psyshock",
+                "Dazzling Gleam",
+                "Shadow Ball"
+              ]
+            },
+            {
+              "species": "Slowbro",
+              "level": 77,
+              "item": "Eject Button",
+              "ability": "Regenerator",
+              "nature": "Quiet",
+              "moves": [
+                "Psychic",
+                "Ice Beam",
+                "Fire Blast",
+                "Scald"
+              ]
+            },
+            {
+              "species": "Gallade",
+              "level": 77,
+              "item": "Life Orb",
+              "ability": "Justified",
+              "nature": "Hardy",
+              "moves": [
+                "Psycho Cut",
+                "Close Combat",
+                "Ice Punch",
+                "Shadow Sneak"
+              ]
+            },
+            {
+              "species": "Darmanitan",
+              "level": 78,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Quirky",
+              "moves": [
+                "Heat Wave",
+                "Psychic",
+                "Grass Knot",
+                "Focus Blast"
+              ]
+            },
+            {
+              "species": "Xatu",
+              "level": 77,
+              "item": "Focus Sash",
+              "ability": "Magic Bounce",
+              "nature": "Modest",
+              "moves": [
+                "Aura Sphere",
+                "Giga Drain",
+                "Heat Wave",
+                "Air Slash"
+              ]
+            },
+            {
+              "species": "Metagross",
+              "level": 77,
+              "item": "Air Balloon",
+              "ability": "Iron Fist",
+              "nature": "Lonely",
+              "moves": [
+                "Meteor Mash",
+                "Rock Slide",
+                "Trick Room",
+                "Bullet Punch"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Marshal",
       "kind": "e4",
       "level": 78,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Throh",
+              "level": 72,
+              "item": "Leftovers",
+              "ability": "Mold Breaker",
+              "nature": "Hasty",
+              "moves": [
+                "Stone Edge",
+                "Circle Throw",
+                "Payback",
+                "Bulldoze"
+              ]
+            },
+            {
+              "species": "Lucario",
+              "level": 72,
+              "item": "Life Orb",
+              "ability": "Justified",
+              "nature": null,
+              "moves": [
+                "High Jump Kick",
+                "Ice Punch",
+                "Bullet Punch",
+                "Dark Pulse"
+              ]
+            },
+            {
+              "species": "Sawk",
+              "level": 72,
+              "item": "Muscle Band",
+              "ability": "Sturdy",
+              "nature": null,
+              "moves": [
+                "Close Combat",
+                "Stone Edge",
+                "Earthquake",
+                "Poison Jab"
+              ]
+            },
+            {
+              "species": "Mienshao",
+              "level": 72,
+              "item": "Flying Gem",
+              "ability": "Reckless",
+              "nature": "Naive",
+              "moves": [
+                "High Jump Kick",
+                "Acrobatics",
+                "Stone Edge",
+                "Fake Out"
+              ]
+            },
+            {
+              "species": "Medicham",
+              "level": 72,
+              "item": "Focus Sash",
+              "ability": "Pure Power",
+              "nature": "Hardy",
+              "moves": [
+                "High Jump Kick",
+                "Zen Headbutt",
+                "Thunder Punch",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Conkeldurr",
+              "level": 74,
+              "item": "Leftovers",
+              "ability": "Iron Fist",
+              "nature": "Calm",
+              "moves": [
+                "Drain Punch",
+                "Stone Edge",
+                "Payback",
+                "Mach Punch"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": true,
+          "mons": [
+            {
+              "species": "Hitmontop",
+              "level": 77,
+              "item": "Sitrus Berry",
+              "ability": "Intimidate",
+              "nature": "Careful",
+              "moves": [
+                "Ice Punch",
+                "Rock Slide",
+                "Fake Out",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Infernape",
+              "level": 77,
+              "item": "Focus Sash",
+              "ability": "Blaze",
+              "nature": "Bashful",
+              "moves": [
+                "Heat Wave",
+                "Thunder Punch",
+                "Poison Jab",
+                "Close Combat"
+              ]
+            },
+            {
+              "species": "Breloom",
+              "level": 77,
+              "item": "Coba Berry",
+              "ability": "Technician",
+              "nature": "Naive",
+              "moves": [
+                "Spore",
+                "Mach Punch",
+                "Bullet Seed",
+                "Rock Tomb"
+              ]
+            },
+            {
+              "species": "Toxicroak",
+              "level": 77,
+              "item": "Salac Berry",
+              "ability": "Poison Touch",
+              "nature": "Naive",
+              "moves": [
+                "Icy Wind",
+                "Poison Jab",
+                "Drain Punch",
+                "Bullet Punch"
+              ]
+            },
+            {
+              "species": "Lucario",
+              "level": 77,
+              "item": "Air Balloon",
+              "ability": "Justified",
+              "nature": "Jolly",
+              "moves": [
+                "Close Combat",
+                "Ice Punch",
+                "Bullet Punch",
+                "Rock Slide"
+              ]
+            },
+            {
+              "species": "Conkeldurr",
+              "level": 78,
+              "item": "Flame Orb",
+              "ability": "Guts",
+              "nature": "Mild",
+              "moves": [
+                "Poison Jab",
+                "Drain Punch",
+                "Rock Slide",
+                "Mach Punch"
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "name": "Iris",
       "kind": "champion",
       "level": 79,
-      "location": "Pokémon League"
+      "location": "Pokémon League",
+      "teams": [
+        {
+          "label": "Normal Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Dragonite",
+              "level": 73,
+              "item": "Leftovers",
+              "ability": "Multiscale",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Dance",
+                "Dual Wingbeat",
+                "Dragon Claw",
+                "Fire Punch"
+              ]
+            },
+            {
+              "species": "Feraligatr",
+              "level": 73,
+              "item": "Life Orb",
+              "ability": "Sheer Force",
+              "nature": "Impish",
+              "moves": [
+                "Dragon Dance",
+                "Waterfall",
+                "Crunch",
+                "Ice Punch"
+              ]
+            },
+            {
+              "species": "Hydreigon",
+              "level": 73,
+              "item": "White Herb",
+              "ability": "Levitate",
+              "nature": null,
+              "moves": [
+                "Draco Meteor",
+                "Flash Cannon",
+                "Focus Blast",
+                "Dark Pulse"
+              ]
+            },
+            {
+              "species": "Archeops",
+              "level": 73,
+              "item": "Flying Gem",
+              "ability": "Defeatist",
+              "nature": "Quirky",
+              "moves": [
+                "Acrobatics",
+                "Stone Edge",
+                "Earthquake",
+                "U-turn"
+              ]
+            },
+            {
+              "species": "Serperior",
+              "level": 73,
+              "item": "Light Clay",
+              "ability": "Contrary",
+              "nature": "Brave",
+              "moves": [
+                "Leaf Storm",
+                "Dragon Pulse",
+                "Reflect",
+                "Light Screen"
+              ]
+            },
+            {
+              "species": "Haxorus",
+              "level": 75,
+              "item": "Focus Sash",
+              "ability": "Mold Breaker",
+              "nature": "Adamant",
+              "moves": [
+                "Outrage",
+                "Aqua Tail",
+                "Earthquake",
+                "Dragon Dance"
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Challenge Mode",
+          "double": false,
+          "mons": [
+            {
+              "species": "Serperior",
+              "level": 78,
+              "item": "Yache Berry",
+              "ability": "Contrary",
+              "nature": "Hardy",
+              "moves": [
+                "Leaf Storm",
+                "Draco Meteor",
+                "Substitute",
+                "Glare"
+              ]
+            },
+            {
+              "species": "Dragonite",
+              "level": 78,
+              "item": "Leftovers",
+              "ability": "Multiscale",
+              "nature": "Naive",
+              "moves": [
+                "Dragon Dance",
+                "Dual Wingbeat",
+                "Dragon Claw",
+                "Fire Punch"
+              ]
+            },
+            {
+              "species": "Empoleon",
+              "level": 78,
+              "item": "Shuca Berry",
+              "ability": "Torrent",
+              "nature": "Rash",
+              "moves": [
+                "Agility",
+                "Ice Beam",
+                "Flash Cannon",
+                "Hydro Pump"
+              ]
+            },
+            {
+              "species": "Alakazam",
+              "level": 78,
+              "item": "Focus Sash",
+              "ability": "Magic Guard",
+              "nature": "Naughty",
+              "moves": [
+                "Psyshock",
+                "Nasty Plot",
+                "Energy Ball",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Togekiss",
+              "level": 78,
+              "item": "Sitrus Berry",
+              "ability": "Serene Grace",
+              "nature": "Naive",
+              "moves": [
+                "Moonblast",
+                "Air Slash",
+                "Thunder Wave",
+                "Aura Sphere"
+              ]
+            },
+            {
+              "species": "Latios",
+              "level": 79,
+              "item": "Life Orb",
+              "ability": "Levitate",
+              "nature": "Hardy",
+              "moves": [
+                "Dragon Pulse",
+                "Aura Sphere",
+                "Mystical Fire",
+                "Esper Wing"
+              ]
+            }
+          ]
+        }
+      ]
     }
   ],
   "routes": [
