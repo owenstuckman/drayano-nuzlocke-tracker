@@ -9,13 +9,30 @@ let state = { rev: -1, runs: [], current: null, run: null, tab: "encounters", sh
   hideUnvisited: localStorage.getItem("hideUnvisited") === "1" };
 const dexIcon = (id) => SPR + "versions/generation-vii/icons/" + id + ".png";
 
+// Alternate forms: save form index -> Showdown suffix, and PokeAPI ids for their sprites.
+const FORM_NAMES = { 479: ["", "Heat", "Wash", "Frost", "Fan", "Mow"], 413: ["", "Sandy", "Trash"],
+  386: ["", "Attack", "Defense", "Speed"], 487: ["", "Origin"], 492: ["", "Sky"], 555: ["", "Zen"],
+  641: ["", "Therian"], 642: ["", "Therian"], 645: ["", "Therian"], 646: ["", "White", "Black"],
+  647: ["", "Resolute"], 648: ["", "Pirouette"] };
+const FORM_IDS = { "Deoxys-Attack": 10001, "Deoxys-Defense": 10002, "Deoxys-Speed": 10003,
+  "Wormadam-Sandy": 10004, "Wormadam-Trash": 10005, "Shaymin-Sky": 10006, "Giratina-Origin": 10007,
+  "Rotom-Heat": 10008, "Rotom-Wash": 10009, "Rotom-Frost": 10010, "Rotom-Fan": 10011, "Rotom-Mow": 10012,
+  "Darmanitan-Zen": 10017, "Meloetta-Pirouette": 10018, "Tornadus-Therian": 10019, "Thundurus-Therian": 10020,
+  "Landorus-Therian": 10021, "Kyurem-Black": 10022, "Kyurem-White": 10023, "Keldeo-Resolute": 10024 };
+const BATTLE_ONLY = new Set(["Zen", "Pirouette"]); // Showdown wants the base species for these
+const formOf = (m) => m.form && typeof m.form === "string" ? m.form : ((FORM_NAMES[m.species] || [])[m.form] || "");
+const fullName = (base, form) => (form ? `${base}-${form}` : base);
+const formId = (base, form) => FORM_IDS[fullName(base, form)];
+
 function spriteUrl(m, game) {
+  const fid = formId(m.species_name, formOf(m));
+  if (fid) return SPR + fid + ".png";
   const dir = { HGSS: "versions/generation-iv/heartgold-soulsilver/", Pt: "versions/generation-iv/platinum/",
     DP: "versions/generation-iv/diamond-pearl/", BW: "versions/generation-v/black-white/",
     B2W2: "versions/generation-v/black-white/" }[game] || "";
   return SPR + dir + (m.shiny ? "shiny/" : "") + m.species + ".png";
 }
-const iconUrl = (m) => SPR + "versions/generation-vii/icons/" + m.species + ".png";
+const iconUrl = (m) => SPR + "versions/generation-vii/icons/" + (formId(m.species_name, formOf(m)) || m.species) + ".png";
 const fallback = (m) => `onerror="this.onerror=null;this.src='${SPR}${m.species}.png'"`;
 const fmtTime = (s) => `${Math.floor(s / 3600)}h ${String(Math.floor(s / 60) % 60).padStart(2, "0")}m`;
 const fmtDate = (d) => {
@@ -160,9 +177,11 @@ const SD_ORDER = [0, 1, 2, 4, 5, 3]; // save order is HP Atk Def Spe SpA SpD
 const clean = (s) => String(s || "").replace(/[\u2018\u2019]/g, "'").replace(/\u00e9/g, "é");
 
 function showdownMon(m, mine) {
-  const species = m.species_name || m.species;
+  const base = clean(m.species_name || m.species);
+  const form = formOf(m);
+  const species = form && !BATTLE_ONLY.has(form) ? fullName(base, form) : base;
   let head = species;
-  if (mine && m.nickname && m.nickname.toUpperCase() !== String(species).toUpperCase()) head = `${m.nickname} (${species})`;
+  if (mine && m.nickname && m.nickname.toUpperCase() !== base.toUpperCase()) head = `${m.nickname} (${species})`;
   if (mine && (m.gender === "M" || m.gender === "F")) head += ` (${m.gender})`;
   if (m.item) head += ` @ ${clean(m.item)}`;
   const out = [head];
@@ -203,10 +222,15 @@ function renderFoe(run) {
     ? `<button class="btn small ghost" id="btnBeat">${c.state === "beaten" ? "Unmark beaten" : "Mark beaten"}</button>` : "";
   const cards = t ? t.mons.map((m) => {
     const over = m.level;
-    return `<div class="foe-mon">
-      <div class="fm-top"><img src="${SPR}versions/generation-vii/icons/${m.id}.png" onerror="this.onerror=null;this.src='${SPR}${m.id}.png'">
-        <div><div class="fm-name">${esc(m.species)}</div><div class="fm-lv">Lv${over}${m.item ? ` · <span class="fm-item">${esc(clean(m.item))}</span>` : ""}</div></div></div>
-      <div class="fm-sub">${[m.ability, m.nature].filter(Boolean).map(esc).join(" · ")}</div>
+    const fid = formId(m.species, m.form) || m.id;
+    const img = fid ? `<img src="${SPR}versions/generation-vii/icons/${fid}.png" onerror="this.onerror=null;this.src='${SPR}${fid}.png'">`
+      : `<span class="fm-prop" title="Not a real Pokémon species">?</span>`;
+    const sub = [m.ability || (m.ability_note ? `<span title="${esc(m.ability_note)}">ability ?</span>` : ""), m.nature,
+      m.types ? m.types.join("/") : "", m.ivs != null && m.ivs !== 31 ? `${m.ivs} IVs` : ""].filter(Boolean);
+    return `<div class="foe-mon${m.custom ? " prop" : ""}">
+      <div class="fm-top">${img}
+        <div><div class="fm-name">${esc(fullName(m.species, m.form))}</div><div class="fm-lv">Lv${over}${m.item ? ` · <span class="fm-item">${esc(clean(m.item))}</span>` : ""}</div></div></div>
+      <div class="fm-sub">${sub.map((x) => (x.startsWith("<span") ? x : esc(x))).join(" · ")}</div>
       <ul class="fm-moves">${(m.moves || []).map((mv) => `<li>${esc(clean(mv))}</li>`).join("")}</ul>
     </div>`;
   }).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
