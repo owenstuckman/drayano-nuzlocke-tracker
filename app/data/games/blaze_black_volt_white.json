@@ -32,25 +32,39 @@
               "species": "Nincada",
               "level": 6,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Compound Eyes",
+              "nature": "Jolly",
+              "moves": [
+                "Leech Life",
+                "Bug Bite",
+                "Harden",
+                "Scratch"
+              ]
             },
             {
               "species": "Purrloin",
               "level": 6,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Limber",
+              "nature": "Calm",
+              "moves": [
+                "Assist",
+                "Growl",
+                "Scratch"
+              ]
             },
             {
               "species": "Mankey",
               "level": 6,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Defiant",
+              "nature": "Brave",
+              "moves": [
+                "Focus Energy",
+                "Leer",
+                "Low Kick",
+                "Scratch"
+              ]
             }
           ]
         }
@@ -71,16 +85,25 @@
               "level": 9,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "Fake Out",
+                "Bite",
+                "Growl",
+                "Scratch"
+              ]
             },
             {
               "species": "Oshawott",
               "level": 10,
               "item": null,
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Water Gun",
+                "Tail Whip",
+                "Tackle"
+              ]
             }
           ]
         },
@@ -93,16 +116,26 @@
               "level": 9,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Fake Out",
+                "Bite",
+                "Growl",
+                "Scratch"
+              ]
             },
             {
               "species": "Snivy",
               "level": 10,
               "item": null,
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Hasty",
+              "moves": [
+                "Wrap",
+                "Vine Whip",
+                "Leer",
+                "Tackle"
+              ]
             }
           ]
         },
@@ -115,16 +148,26 @@
               "level": 9,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Gentle",
+              "moves": [
+                "Fake Out",
+                "Bite",
+                "Growl",
+                "Scratch"
+              ]
             },
             {
               "species": "Tepig",
               "level": 10,
               "item": null,
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Lax",
+              "moves": [
+                "Odor Sleuth",
+                "Ember",
+                "Tail Whip",
+                "Tackle"
+              ]
             }
           ]
         }
@@ -145,16 +188,26 @@
               "level": 11,
               "item": null,
               "ability": "Keen Eye",
-              "nature": null,
-              "moves": []
+              "nature": "Bold",
+              "moves": [
+                "Wing Attack",
+                "Quick Attack",
+                "Growl",
+                "Tackle"
+              ]
             },
             {
               "species": "Tepig",
               "level": 12,
               "item": "Oran Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Odor Sleuth",
+                "Ember",
+                "Tail Whip",
+                "Tackle"
+              ]
             }
           ]
         },
@@ -167,16 +220,26 @@
               "level": 11,
               "item": null,
               "ability": "Keen Eye",
-              "nature": null,
-              "moves": []
+              "nature": "Jolly",
+              "moves": [
+                "Wing Attack",
+                "Quick Attack",
+                "Growl",
+                "Tackle"
+              ]
             },
             {
               "species": "Oshawott",
               "level": 12,
               "item": "Oran Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Water Sport",
+                "Water Gun",
+                "Tail Whip",
+                "Tackle"
+              ]
             }
           ]
         },
@@ -189,16 +252,26 @@
               "level": 11,
               "item": null,
               "ability": "Keen Eye",
-              "nature": null,
-              "moves": []
+              "nature": "Lax",
+              "moves": [
+                "Wing Attack",
+                "Quick Attack",
+                "Growl",
+                "Tackle"
+              ]
             },
             {
               "species": "Snivy",
               "level": 12,
               "item": "Oran Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Careful",
+              "moves": [
+                "Wrap",
+                "Vine Whip",
+                "Leer",
+                "Tackle"
+              ]
             }
           ]
         }
@@ -220,7 +293,7 @@
               "level": 12,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Tackle",
                 "Yawn",
@@ -233,7 +306,7 @@
               "level": 12,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Scratch",
                 "Dragon Dance",
@@ -246,7 +319,7 @@
               "level": 12,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Quick Attack",
                 "Nature Power",
@@ -259,7 +332,7 @@
               "level": 12,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Low Kick",
                 "Focus Energy",
@@ -272,7 +345,7 @@
               "level": 12,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Assist",
                 "Fake Out",
@@ -285,7 +358,7 @@
               "level": 14,
               "item": "Oran Berry",
               "ability": "Gluttony",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Nasty Plot",
                 "Bite",
@@ -304,7 +377,7 @@
               "level": 12,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Tackle",
                 "Screech",
@@ -317,7 +390,7 @@
               "level": 12,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Tackle",
                 "Iron Defense",
@@ -330,7 +403,7 @@
               "level": 12,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Scratch",
                 "Dragon Dance",
@@ -343,7 +416,7 @@
               "level": 12,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Tackle",
                 "Ice Ball",
@@ -356,7 +429,7 @@
               "level": 12,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Gentle",
               "moves": [
                 "Pound",
                 "Icy Wind",
@@ -369,7 +442,7 @@
               "level": 14,
               "item": "Oran Berry",
               "ability": "Gluttony",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Nasty Plot",
                 "Bite",
@@ -388,7 +461,7 @@
               "level": 12,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Tackle",
                 "Growth",
@@ -401,7 +474,7 @@
               "level": 12,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Secret Power",
                 "Sleep Powder",
@@ -414,7 +487,7 @@
               "level": 12,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Calm",
               "moves": [
                 "Wring Out",
                 "Synthesis",
@@ -427,7 +500,7 @@
               "level": 12,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Grass Whistle",
                 "Leech Seed",
@@ -440,7 +513,7 @@
               "level": 12,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Tackle",
                 "Tickle",
@@ -453,7 +526,7 @@
               "level": 14,
               "item": "Oran Berry",
               "ability": "Gluttony",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Work Up",
                 "Bite",
@@ -480,32 +553,52 @@
               "level": 14,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Calm",
+              "moves": [
+                "Double Team",
+                "Wing Attack",
+                "Quick Attack",
+                "Quick Attack"
+              ]
             },
             {
               "species": "Roggenrola",
               "level": 14,
               "item": null,
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "Rock Blast",
+                "Magnitude",
+                "Headbutt",
+                "Sand Attack"
+              ]
             },
             {
               "species": "Pansage",
               "level": 14,
               "item": null,
               "ability": "Overgrow",
-              "nature": null,
-              "moves": []
+              "nature": "Jolly",
+              "moves": [
+                "Magical Leaf",
+                "Acrobatics",
+                "Hone Claws",
+                "Vine Whip"
+              ]
             },
             {
               "species": "Tepig",
               "level": 16,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "Flame Charge",
+                "Defense Curl",
+                "Odor Sleuth",
+                "Ember"
+              ]
             }
           ]
         },
@@ -518,32 +611,52 @@
               "level": 14,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Quiet",
+              "moves": [
+                "Double Team",
+                "Wing Attack",
+                "Quick Attack",
+                "Quick Attack"
+              ]
             },
             {
               "species": "Roggenrola",
               "level": 14,
               "item": null,
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Bashful",
+              "moves": [
+                "Rock Blast",
+                "Magnitude",
+                "Headbutt",
+                "Sand Attack"
+              ]
             },
             {
               "species": "Pansear",
               "level": 14,
               "item": null,
               "ability": "Blaze",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Flame Burst",
+                "Acrobatics",
+                "Hone Claws",
+                "Incinerate"
+              ]
             },
             {
               "species": "Oshawott",
               "level": 16,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Rash",
+              "moves": [
+                "Focus Energy",
+                "Water Sport",
+                "Water Gun",
+                "Tail Whip"
+              ]
             }
           ]
         },
@@ -556,32 +669,52 @@
               "level": 14,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Quirky",
+              "moves": [
+                "Double Team",
+                "Wing Attack",
+                "Quick Attack",
+                "Quick Attack"
+              ]
             },
             {
               "species": "Roggenrola",
               "level": 14,
               "item": null,
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Rock Blast",
+                "Magnitude",
+                "Headbutt",
+                "Sand Attack"
+              ]
             },
             {
               "species": "Panpour",
               "level": 14,
               "item": null,
               "ability": "Torrent",
-              "nature": null,
-              "moves": []
+              "nature": "Lonely",
+              "moves": [
+                "Water Pulse",
+                "Acrobatics",
+                "Hone Claws",
+                "Water Gun"
+              ]
             },
             {
               "species": "Snivy",
               "level": 16,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Leaf Tornado",
+                "Growth",
+                "Wrap",
+                "Vine Whip"
+              ]
             }
           ]
         }
@@ -603,7 +736,7 @@
               "level": 18,
               "item": null,
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Retaliate",
                 "Hypnosis",
@@ -616,7 +749,7 @@
               "level": 18,
               "item": null,
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Retaliate",
                 "Bite",
@@ -629,7 +762,7 @@
               "level": 18,
               "item": null,
               "ability": "Keen Eye",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Retaliate",
                 "Follow Me",
@@ -642,7 +775,7 @@
               "level": 18,
               "item": null,
               "ability": "Moody",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Retaliate",
                 "Curse",
@@ -655,7 +788,7 @@
               "level": 20,
               "item": "Sitrus Berry",
               "ability": "Analytic",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Retaliate",
                 "Hypnosis",
@@ -668,7 +801,7 @@
               "level": 20,
               "item": "Sitrus Berry",
               "ability": "Sap Sipper",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "Retaliate",
                 "Aerial Ace",
@@ -694,41 +827,66 @@
               "species": "Drilbur",
               "level": 19,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Mold Breaker",
+              "nature": "Modest",
+              "moves": [
+                "Dig",
+                "Metal Claw",
+                "Fury Swipes",
+                "Mud-Slap"
+              ]
             },
             {
               "species": "Bronzor",
               "level": 19,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Rash",
+              "moves": [
+                "Extrasensory",
+                "Rollout",
+                "Confuse Ray",
+                "Imprison"
+              ]
             },
             {
               "species": "Tympole",
               "level": 19,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Water Absorb",
+              "nature": "Docile",
+              "moves": [
+                "Mud Shot",
+                "Bubble Beam",
+                "Round",
+                "Supersonic"
+              ]
             },
             {
               "species": "Vulpix",
               "level": 19,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Drought",
+              "nature": "Hardy",
+              "moves": [
+                "Confuse Ray",
+                "Flame Burst",
+                "Quick Attack",
+                "Roar"
+              ]
             },
             {
               "species": "Zorua",
               "level": 19,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Illusion",
+              "nature": "Quiet",
+              "moves": [
+                "Feint Attack",
+                "Fury Swipes",
+                "Fake Tears",
+                "Pursuit"
+              ]
             }
           ]
         }
@@ -750,7 +908,7 @@
               "level": 28,
               "item": null,
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Hardy",
               "moves": [
                 "Scald",
                 "Silver Wind",
@@ -763,7 +921,7 @@
               "level": 28,
               "item": null,
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Acrobatics",
                 "Toxic",
@@ -776,7 +934,7 @@
               "level": 28,
               "item": "Flame Orb",
               "ability": "Guts",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Brick Break",
                 "Aerial Ace",
@@ -789,7 +947,7 @@
               "level": 28,
               "item": null,
               "ability": "Speed Boost",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Protect",
                 "U-turn",
@@ -802,7 +960,7 @@
               "level": 30,
               "item": "Sitrus Berry",
               "ability": "Poison Touch",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Toxic",
                 "Rock Climb",
@@ -815,7 +973,7 @@
               "level": 30,
               "item": "Sitrus Berry",
               "ability": "Swarm",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Protect",
                 "Leaf Blade",
@@ -842,32 +1000,52 @@
               "level": 29,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Nightmare",
+                "Psyshock",
+                "Synchronoise",
+                "Zen Headbutt"
+              ]
             },
             {
               "species": "Simisear",
               "level": 29,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Flame Burst",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Persian",
               "level": 31,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Foul Play",
+                "Taunt",
+                "Feint Attack",
+                "Secret Power"
+              ]
             },
             {
               "species": "Dewott",
               "level": 31,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Revenge",
+                "Water Pulse",
+                "Fury Cutter",
+                "Karate Chop"
+              ]
             }
           ]
         },
@@ -880,32 +1058,52 @@
               "level": 29,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Serious",
+              "moves": [
+                "Nightmare",
+                "Psyshock",
+                "Synchronoise",
+                "Zen Headbutt"
+              ]
             },
             {
               "species": "Simipour",
               "level": 29,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Scald",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Persian",
               "level": 31,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Serious",
+              "moves": [
+                "Foul Play",
+                "Taunt",
+                "Feint Attack",
+                "Secret Power"
+              ]
             },
             {
               "species": "Servine",
               "level": 31,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Brave",
+              "moves": [
+                "Slam",
+                "Zen Headbutt",
+                "Leech Seed",
+                "Twister"
+              ]
             }
           ]
         },
@@ -918,32 +1116,52 @@
               "level": 29,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Bashful",
+              "moves": [
+                "Nightmare",
+                "Psyshock",
+                "Synchronoise",
+                "Zen Headbutt"
+              ]
             },
             {
               "species": "Simisage",
               "level": 29,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Seed Bomb",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Persian",
               "level": 31,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Bashful",
+              "moves": [
+                "Foul Play",
+                "Taunt",
+                "Feint Attack",
+                "Secret Power"
+              ]
             },
             {
               "species": "Pignite",
               "level": 31,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Hardy",
+              "moves": [
+                "Heat Crash",
+                "Sucker Punch",
+                "Rollout",
+                "Arm Thrust"
+              ]
             }
           ]
         }
@@ -964,40 +1182,65 @@
               "level": 31,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Serious",
+              "moves": [
+                "Aerial Ace",
+                "Whirlwind",
+                "Endeavor",
+                "Double Team"
+              ]
             },
             {
               "species": "Boldore",
               "level": 31,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down",
+                "Iron Defense"
+              ]
             },
             {
               "species": "Kadabra",
               "level": 31,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Reflect",
+                "Psybeam",
+                "Ally Switch",
+                "Miracle Eye"
+              ]
             },
             {
               "species": "Simisage",
               "level": 31,
               "item": "Expert Belt",
               "ability": "Overgrow",
-              "nature": null,
-              "moves": []
+              "nature": "Brave",
+              "moves": [
+                "Seed Bomb",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Pignite",
               "level": 33,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Lax",
+              "moves": [
+                "Heat Crash",
+                "Sucker Punch",
+                "Rollout",
+                "Arm Thrust"
+              ]
             }
           ]
         },
@@ -1010,40 +1253,65 @@
               "level": 31,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Rash",
+              "moves": [
+                "Aerial Ace",
+                "Whirlwind",
+                "Endeavor",
+                "Double Team"
+              ]
             },
             {
               "species": "Boldore",
               "level": 31,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down",
+                "Iron Defense"
+              ]
             },
             {
               "species": "Kadabra",
               "level": 31,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Brave",
+              "moves": [
+                "Reflect",
+                "Psybeam",
+                "Ally Switch",
+                "Miracle Eye"
+              ]
             },
             {
               "species": "Simisear",
               "level": 31,
               "item": "Expert Belt",
               "ability": "Blaze",
-              "nature": null,
-              "moves": []
+              "nature": "Jolly",
+              "moves": [
+                "Flame Burst",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Dewott",
               "level": 33,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Quiet",
+              "moves": [
+                "Aqua Jet",
+                "Revenge",
+                "Water Pulse",
+                "Fury Cutter"
+              ]
             }
           ]
         },
@@ -1056,40 +1324,65 @@
               "level": 31,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Mild",
+              "moves": [
+                "Aerial Ace",
+                "Whirlwind",
+                "Endeavor",
+                "Double Team"
+              ]
             },
             {
               "species": "Boldore",
               "level": 31,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down",
+                "Iron Defense"
+              ]
             },
             {
               "species": "Kadabra",
               "level": 31,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "Reflect",
+                "Psybeam",
+                "Ally Switch",
+                "Miracle Eye"
+              ]
             },
             {
               "species": "Simipour",
               "level": 31,
               "item": "Expert Belt",
               "ability": "Torrent",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Scald",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Servine",
               "level": 33,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Serious",
+              "moves": [
+                "Leaf Blade",
+                "Slam",
+                "Zen Headbutt",
+                "Leech Seed"
+              ]
             }
           ]
         }
@@ -1109,49 +1402,79 @@
               "species": "Hippopotas",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Sand Stream",
+              "nature": "Modest",
+              "moves": [
+                "Crunch",
+                "Sand Tomb",
+                "Dig",
+                "Take Down"
+              ]
             },
             {
               "species": "Maractus",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Water Absorb",
+              "nature": "Sassy",
+              "moves": [
+                "Ingrain",
+                "Acupressure",
+                "Giga Drain",
+                "Spikes"
+              ]
             },
             {
               "species": "Gligar",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Hyper Cutter",
+              "nature": "Bashful",
+              "moves": [
+                "Screech",
+                "Acrobatics",
+                "Feint Attack",
+                "Fury Cutter"
+              ]
             },
             {
               "species": "Larvesta",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Flame Body",
+              "nature": "Naughty",
+              "moves": [
+                "Flame Charge",
+                "Take Down",
+                "Leech Life",
+                "String Shot"
+              ]
             },
             {
               "species": "Golett",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Iron Fist",
+              "nature": "Lonely",
+              "moves": [
+                "Dynamic Punch",
+                "Magnitude",
+                "Mega Punch",
+                "Iron Defense"
+              ]
             },
             {
               "species": "Sigilyph",
               "level": 33,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Tinted Lens",
+              "nature": "Quiet",
+              "moves": [
+                "Synchronoise",
+                "Reflect",
+                "Roost",
+                "Light Screen"
+              ]
             }
           ]
         }
@@ -1173,7 +1496,7 @@
               "level": 36,
               "item": null,
               "ability": "Static",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Wild Charge",
                 "U-turn",
@@ -1186,7 +1509,7 @@
               "level": 36,
               "item": null,
               "ability": "Static",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Thunderbolt",
                 "Volt Switch",
@@ -1199,7 +1522,7 @@
               "level": 36,
               "item": null,
               "ability": "Static",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Thunderbolt",
                 "Charge",
@@ -1212,7 +1535,7 @@
               "level": 36,
               "item": null,
               "ability": "Static",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Wild Charge",
                 "Volt Switch",
@@ -1225,7 +1548,7 @@
               "level": 36,
               "item": null,
               "ability": "Compound Eyes",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Thunder",
                 "Volt Switch",
@@ -1238,7 +1561,7 @@
               "level": 38,
               "item": "Sitrus Berry",
               "ability": "Sap Sipper",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Wild Charge",
                 "Volt Switch",
@@ -1265,40 +1588,65 @@
               "level": 36,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Quirky",
+              "moves": [
+                "Close Combat",
+                "Take Down",
+                "Aerial Ace",
+                "Whirlwind"
+              ]
             },
             {
               "species": "Gigalith",
               "level": 36,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Sassy",
+              "moves": [
+                "Stealth Rock",
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down"
+              ]
             },
             {
               "species": "Alakazam",
               "level": 36,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Bashful",
+              "moves": [
+                "Recover",
+                "Telekinesis",
+                "Gravity",
+                "Reflect"
+              ]
             },
             {
               "species": "Simisage",
               "level": 36,
               "item": "Expert Belt",
               "ability": "Overgrow",
-              "nature": null,
-              "moves": []
+              "nature": "Bashful",
+              "moves": [
+                "Seed Bomb",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Emboar",
               "level": 38,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Sassy",
+              "moves": [
+                "Assurance",
+                "Bulldoze",
+                "Heat Crash",
+                "Sucker Punch"
+              ]
             }
           ]
         },
@@ -1311,40 +1659,65 @@
               "level": 36,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Relaxed",
+              "moves": [
+                "Close Combat",
+                "Take Down",
+                "Aerial Ace",
+                "Whirlwind"
+              ]
             },
             {
               "species": "Gigalith",
               "level": 36,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Rash",
+              "moves": [
+                "Stealth Rock",
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down"
+              ]
             },
             {
               "species": "Alakazam",
               "level": 36,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Recover",
+                "Telekinesis",
+                "Gravity",
+                "Reflect"
+              ]
             },
             {
               "species": "Simisear",
               "level": 36,
               "item": "Expert Belt",
               "ability": "Blaze",
-              "nature": null,
-              "moves": []
+              "nature": "Bold",
+              "moves": [
+                "Flame Burst",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Samurott",
               "level": 38,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Bold",
+              "moves": [
+                "Encore",
+                "Sacred Sword",
+                "Slash",
+                "Aqua Jet"
+              ]
             }
           ]
         },
@@ -1357,40 +1730,65 @@
               "level": 36,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Naughty",
+              "moves": [
+                "Close Combat",
+                "Take Down",
+                "Aerial Ace",
+                "Whirlwind"
+              ]
             },
             {
               "species": "Gigalith",
               "level": 36,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
-              "moves": []
+              "nature": "Brave",
+              "moves": [
+                "Stealth Rock",
+                "Rock Slide",
+                "Power Gem",
+                "Smack Down"
+              ]
             },
             {
               "species": "Alakazam",
               "level": 36,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
-              "moves": []
+              "nature": "Careful",
+              "moves": [
+                "Recover",
+                "Telekinesis",
+                "Gravity",
+                "Reflect"
+              ]
             },
             {
               "species": "Simipour",
               "level": 36,
               "item": "Expert Belt",
               "ability": "Torrent",
-              "nature": null,
-              "moves": []
+              "nature": "Docile",
+              "moves": [
+                "Scald",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Serperior",
               "level": 38,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Hardy",
+              "moves": [
+                "Coil",
+                "Dragon Breath",
+                "Leaf Blade",
+                "Slam"
+              ]
             }
           ]
         }
@@ -1412,7 +1810,7 @@
               "level": 42,
               "item": null,
               "ability": "Sand Stream",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Bulldoze",
                 "Slack Off",
@@ -1425,7 +1823,7 @@
               "level": 42,
               "item": "Chesto Berry",
               "ability": "Water Absorb",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Earth Power",
                 "Muddy Water",
@@ -1438,7 +1836,7 @@
               "level": 42,
               "item": "Passho Berry",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Earthquake",
                 "Fire Fang",
@@ -1451,7 +1849,7 @@
               "level": 42,
               "item": "Thick Club",
               "ability": "Mold Breaker",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Earthquake",
                 "Stone Edge",
@@ -1464,7 +1862,7 @@
               "level": 42,
               "item": "Persim Berry",
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Gentle",
               "moves": [
                 "Earthquake",
                 "Crunch",
@@ -1477,7 +1875,7 @@
               "level": 44,
               "item": "Sitrus Berry",
               "ability": "Sand Rush",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Earthquake",
                 "Rock Slide",
@@ -1504,40 +1902,65 @@
               "level": 41,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Timid",
+              "moves": [
+                "U-turn",
+                "Jump Kick",
+                "Drain Punch",
+                "Force Palm"
+              ]
             },
             {
               "species": "Musharna",
               "level": 41,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Naive",
+              "moves": [
+                "Psychic",
+                "Hypnosis",
+                "Psybeam",
+                "Lucky Chant"
+              ]
             },
             {
               "species": "Persian",
               "level": 41,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Gentle",
+              "moves": [
+                "Slash",
+                "Power Gem",
+                "Foul Play",
+                "Taunt"
+              ]
             },
             {
               "species": "Simisear",
               "level": 41,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Flame Burst",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Samurott",
               "level": 43,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
-              "moves": []
+              "nature": "Jolly",
+              "moves": [
+                "Encore",
+                "Sacred Sword",
+                "Slash",
+                "Aqua Jet"
+              ]
             }
           ]
         },
@@ -1550,40 +1973,65 @@
               "level": 41,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Mild",
+              "moves": [
+                "U-turn",
+                "Jump Kick",
+                "Drain Punch",
+                "Force Palm"
+              ]
             },
             {
               "species": "Musharna",
               "level": 41,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Rash",
+              "moves": [
+                "Psychic",
+                "Hypnosis",
+                "Psybeam",
+                "Lucky Chant"
+              ]
             },
             {
               "species": "Persian",
               "level": 41,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Brave",
+              "moves": [
+                "Slash",
+                "Power Gem",
+                "Foul Play",
+                "Taunt"
+              ]
             },
             {
               "species": "Simipour",
               "level": 41,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Impish",
+              "moves": [
+                "Scald",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Serperior",
               "level": 43,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
-              "moves": []
+              "nature": "Lax",
+              "moves": [
+                "Coil",
+                "Dragon Breath",
+                "Leaf Blade",
+                "Slam"
+              ]
             }
           ]
         },
@@ -1596,40 +2044,65 @@
               "level": 41,
               "item": null,
               "ability": "Reckless",
-              "nature": null,
-              "moves": []
+              "nature": "Sassy",
+              "moves": [
+                "U-turn",
+                "Jump Kick",
+                "Drain Punch",
+                "Force Palm"
+              ]
             },
             {
               "species": "Musharna",
               "level": 41,
               "item": null,
               "ability": "Analytic",
-              "nature": null,
-              "moves": []
+              "nature": "Hardy",
+              "moves": [
+                "Psychic",
+                "Hypnosis",
+                "Psybeam",
+                "Lucky Chant"
+              ]
             },
             {
               "species": "Persian",
               "level": 41,
               "item": null,
               "ability": "Technician",
-              "nature": null,
-              "moves": []
+              "nature": "Impish",
+              "moves": [
+                "Slash",
+                "Power Gem",
+                "Foul Play",
+                "Taunt"
+              ]
             },
             {
               "species": "Simisage",
               "level": 41,
               "item": null,
               "ability": "Unburden",
-              "nature": null,
-              "moves": []
+              "nature": "Modest",
+              "moves": [
+                "Seed Bomb",
+                "Fury Swipes",
+                "Lick",
+                "Leer"
+              ]
             },
             {
               "species": "Emboar",
               "level": 43,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
-              "moves": []
+              "nature": "Relaxed",
+              "moves": [
+                "Flamethrower",
+                "Assurance",
+                "Bulldoze",
+                "Heat Crash"
+              ]
             }
           ]
         }
@@ -1649,49 +2122,85 @@
               "species": "Rotom",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Discharge",
+                "Shadow Ball",
+                "Will-O-Wisp",
+                "Substitute"
+              ]
             },
             {
               "species": "Rotom",
+              "form": "Heat",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Thunderbolt",
+                "Lava Plume",
+                "Shadow Ball",
+                "Thunder Wave"
+              ]
             },
             {
               "species": "Rotom",
+              "form": "Wash",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Thunder",
+                "Rain Dance",
+                "Scald",
+                "Shadow Ball"
+              ]
             },
             {
               "species": "Rotom",
+              "form": "Frost",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Thunderbolt",
+                "Glaciate",
+                "Shadow Ball",
+                "Thunder Wave"
+              ]
             },
             {
               "species": "Rotom",
+              "form": "Fan",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Speed Boost",
+              "nature": "Lonely",
+              "moves": [
+                "Thunder",
+                "Hurricane",
+                "Shadow Ball",
+                "Substitute"
+              ],
+              "ability_note": "Unconfirmed: Speed Boost or Motor Drive"
             },
             {
               "species": "Rotom",
+              "form": "Mow",
               "level": 47,
               "item": null,
-              "ability": null,
-              "nature": null,
-              "moves": []
+              "ability": "Levitate",
+              "nature": "Lonely",
+              "moves": [
+                "Thunderbolt",
+                "Leaf Storm",
+                "Energy Ball",
+                "Confuse Ray"
+              ]
             }
           ]
         }
@@ -1713,7 +2222,7 @@
               "level": 54,
               "item": "Chesto Berry",
               "ability": "Big Pecks",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Brave Bird",
                 "Torment",
@@ -1726,7 +2235,7 @@
               "level": 54,
               "item": "Occa Berry",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Gentle",
               "moves": [
                 "Brave Bird",
                 "Spikes",
@@ -1739,7 +2248,7 @@
               "level": 54,
               "item": "Sitrus Berry",
               "ability": "Defiant",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Brave Bird",
                 "Rock Slide",
@@ -1752,7 +2261,7 @@
               "level": 56,
               "item": "Flying Gem",
               "ability": "Defeatist",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Acrobatics",
                 "Stone Edge",
@@ -1765,7 +2274,7 @@
               "level": 56,
               "item": "Toxic Orb",
               "ability": "Poison Heal",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Acrobatics",
                 "Fling",
@@ -1778,7 +2287,7 @@
               "level": 56,
               "item": "Sitrus Berry",
               "ability": "Big Pecks",
-              "nature": null,
+              "nature": "Gentle",
               "moves": [
                 "Hurricane",
                 "Brine",
@@ -1805,7 +2314,7 @@
               "level": 53,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -1818,7 +2327,7 @@
               "level": 53,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -1831,7 +2340,7 @@
               "level": 53,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -1844,7 +2353,7 @@
               "level": 53,
               "item": "Lum Berry",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Aqua Tail",
                 "Ice Fang",
@@ -1857,7 +2366,7 @@
               "level": 53,
               "item": "Iron Ball",
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Seed Bomb",
                 "Acrobatics",
@@ -1870,7 +2379,7 @@
               "level": 55,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Heat Crash",
                 "Bulk Up",
@@ -1889,7 +2398,7 @@
               "level": 53,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -1902,7 +2411,7 @@
               "level": 53,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -1915,7 +2424,7 @@
               "level": 53,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -1928,7 +2437,7 @@
               "level": 53,
               "item": "Lum Berry",
               "ability": "Prankster",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Energy Ball",
                 "Hurricane",
@@ -1941,7 +2450,7 @@
               "level": 53,
               "item": "Iron Ball",
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Flame Burst",
                 "Acrobatics",
@@ -1954,7 +2463,7 @@
               "level": 55,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
+              "nature": "Hardy",
               "moves": [
                 "Scald",
                 "Swords Dance",
@@ -1973,7 +2482,7 @@
               "level": 53,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -1986,7 +2495,7 @@
               "level": 53,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -1999,7 +2508,7 @@
               "level": 53,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -2012,7 +2521,7 @@
               "level": 53,
               "item": "Lum Berry",
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Calm",
               "moves": [
                 "Flamethrower",
                 "Dark Pulse",
@@ -2025,7 +2534,7 @@
               "level": 53,
               "item": "Iron Ball",
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Scald",
                 "Acrobatics",
@@ -2038,7 +2547,7 @@
               "level": 55,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Leaf Blade",
                 "Leech Seed",
@@ -2066,7 +2575,7 @@
               "level": 61,
               "item": "Expert Belt",
               "ability": "Snow Warning",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Blizzard",
                 "Wood Hammer",
@@ -2079,7 +2588,7 @@
               "level": 61,
               "item": "Choice Scarf",
               "ability": "Serene Grace",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Blizzard",
                 "Earth Power",
@@ -2092,7 +2601,7 @@
               "level": 61,
               "item": "Life Orb",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Blizzard",
                 "Thunderbolt",
@@ -2105,7 +2614,7 @@
               "level": 63,
               "item": "Never-Melt Ice",
               "ability": "Weak Armor",
-              "nature": null,
+              "nature": "Gentle",
               "moves": [
                 "Blizzard",
                 "Flash Cannon",
@@ -2118,7 +2627,7 @@
               "level": 61,
               "item": "Focus Sash",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Blizzard",
                 "Reflect",
@@ -2131,7 +2640,7 @@
               "level": 63,
               "item": "White Herb",
               "ability": "Sheer Force",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Icicle Crash",
                 "Close Combat",
@@ -2158,7 +2667,7 @@
               "level": 61,
               "item": "Chople Berry",
               "ability": "Technician",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Nasty Plot",
                 "Hypnosis",
@@ -2171,7 +2680,7 @@
               "level": 59,
               "item": "Kasib Berry",
               "ability": "Analytic",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Hypnosis",
                 "Psychic",
@@ -2184,7 +2693,7 @@
               "level": 61,
               "item": "Coba Berry",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "High Jump Kick",
                 "U-turn",
@@ -2197,7 +2706,7 @@
               "level": 63,
               "item": "Sitrus Berry",
               "ability": "Own Tempo",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Petal Dance",
                 "Hidden Power",
@@ -2210,7 +2719,7 @@
               "level": 63,
               "item": "Flying Gem",
               "ability": "Unburden",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2223,7 +2732,7 @@
               "level": 65,
               "item": "Leftovers",
               "ability": "Vital Spirit",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Scald",
                 "Swords Dance",
@@ -2242,7 +2751,7 @@
               "level": 61,
               "item": "Chople Berry",
               "ability": "Technician",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Nasty Plot",
                 "Hypnosis",
@@ -2255,7 +2764,7 @@
               "level": 59,
               "item": "Kasib Berry",
               "ability": "Analytic",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Hypnosis",
                 "Psychic",
@@ -2268,7 +2777,7 @@
               "level": 61,
               "item": "Coba Berry",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "High Jump Kick",
                 "U-turn",
@@ -2281,7 +2790,7 @@
               "level": 63,
               "item": "Sitrus Berry",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Flamethrower",
                 "Shadow Ball",
@@ -2294,7 +2803,7 @@
               "level": 63,
               "item": "Flying Gem",
               "ability": "Unburden",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2307,7 +2816,7 @@
               "level": 65,
               "item": "Leftovers",
               "ability": "Contrary",
-              "nature": null,
+              "nature": "Naughty",
               "moves": [
                 "Leaf Blade",
                 "Leech Seed",
@@ -2326,7 +2835,7 @@
               "level": 61,
               "item": "Chople Berry",
               "ability": "Technician",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Nasty Plot",
                 "Hypnosis",
@@ -2339,7 +2848,7 @@
               "level": 59,
               "item": "Kasib Berry",
               "ability": "Analytic",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Hypnosis",
                 "Psychic",
@@ -2352,7 +2861,7 @@
               "level": 61,
               "item": "Coba Berry",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "High Jump Kick",
                 "U-turn",
@@ -2365,7 +2874,7 @@
               "level": 63,
               "item": "Sitrus Berry",
               "ability": "Multiscale",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Surf",
                 "Ice Beam",
@@ -2378,7 +2887,7 @@
               "level": 63,
               "item": "Flying Gem",
               "ability": "Unburden",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2391,7 +2900,7 @@
               "level": 65,
               "item": "Leftovers",
               "ability": "Adaptability",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Heat Crash",
                 "Bulk Up",
@@ -2419,7 +2928,7 @@
               "level": 64,
               "item": "Rocky Helmet",
               "ability": "Rough Skin",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Outrage",
                 "Revenge",
@@ -2432,7 +2941,7 @@
               "level": 64,
               "item": "Salac Berry",
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Belly Drum",
                 "Fire Punch",
@@ -2445,7 +2954,7 @@
               "level": 64,
               "item": "Yache Berry",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Quiver Dance",
                 "Dragon Pulse",
@@ -2458,7 +2967,7 @@
               "level": 64,
               "item": "Life Orb",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Outrage",
                 "Hydro Pump",
@@ -2471,7 +2980,7 @@
               "level": 64,
               "item": "White Herb",
               "ability": "Sniper",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Draco Meteor",
                 "Waterfall",
@@ -2484,7 +2993,7 @@
               "level": 66,
               "item": "Sitrus Berry",
               "ability": "Mold Breaker",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Dragon Dance",
                 "Outrage",
@@ -2503,7 +3012,7 @@
               "level": 63,
               "item": "Rocky Helmet",
               "ability": "Rough Skin",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Outrage",
                 "Revenge",
@@ -2516,7 +3025,7 @@
               "level": 63,
               "item": "Wacan Berry",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Dragon Dance",
                 "Aqua Tail",
@@ -2529,7 +3038,7 @@
               "level": 63,
               "item": "Yache Berry",
               "ability": "Natural Cure",
-              "nature": null,
+              "nature": "Hardy",
               "moves": [
                 "Cotton Guard",
                 "Dragon Pulse",
@@ -2542,7 +3051,7 @@
               "level": 65,
               "item": "Sitrus Berry",
               "ability": "Multiscale",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Stone Edge",
                 "Dragon Claw",
@@ -2555,7 +3064,7 @@
               "level": 65,
               "item": "Damp Rock",
               "ability": "Swift Swim",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Rain Dance",
                 "Hydro Pump",
@@ -2568,7 +3077,7 @@
               "level": 65,
               "item": "Dragon Gem",
               "ability": "Mold Breaker",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "Dragon Dance",
                 "Outrage",
@@ -2595,7 +3104,7 @@
               "level": 66,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Adamant",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -2608,7 +3117,7 @@
               "level": 66,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -2621,7 +3130,7 @@
               "level": 66,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -2634,7 +3143,7 @@
               "level": 66,
               "item": "Lum Berry",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Bashful",
               "moves": [
                 "Aqua Tail",
                 "Bounce",
@@ -2647,7 +3156,7 @@
               "level": 66,
               "item": "Flying Gem",
               "ability": "Overgrow",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2660,7 +3169,7 @@
               "level": 68,
               "item": "Sitrus Berry",
               "ability": "Adaptability",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Flare Blitz",
                 "Bulk Up",
@@ -2679,7 +3188,7 @@
               "level": 66,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -2692,7 +3201,7 @@
               "level": 66,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -2705,7 +3214,7 @@
               "level": 66,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -2718,7 +3227,7 @@
               "level": 66,
               "item": "Lum Berry",
               "ability": "Prankster",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Leech Seed",
                 "Hurricane",
@@ -2731,7 +3240,7 @@
               "level": 66,
               "item": "Flying Gem",
               "ability": "Blaze",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2744,7 +3253,7 @@
               "level": 68,
               "item": "Sitrus Berry",
               "ability": "Vital Spirit",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Hydro Pump",
                 "Swords Dance",
@@ -2763,7 +3272,7 @@
               "level": 66,
               "item": "Sharp Beak",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Brave Bird",
                 "Close Combat",
@@ -2776,7 +3285,7 @@
               "level": 66,
               "item": "Hard Stone",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Stone Edge",
                 "Stealth Rock",
@@ -2789,7 +3298,7 @@
               "level": 66,
               "item": "Twisted Spoon",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Psychic",
                 "Shadow Ball",
@@ -2802,7 +3311,7 @@
               "level": 66,
               "item": "Lum Berry",
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Flamethrower",
                 "Dark Pulse",
@@ -2815,7 +3324,7 @@
               "level": 66,
               "item": "Flying Gem",
               "ability": "Torrent",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Work Up",
                 "Acrobatics",
@@ -2828,7 +3337,7 @@
               "level": 68,
               "item": "Sitrus Berry",
               "ability": "Contrary",
-              "nature": null,
+              "nature": "Naughty",
               "moves": [
                 "Leaf Blade",
                 "Leech Seed",
@@ -2855,7 +3364,7 @@
               "level": 71,
               "item": "Flame Orb",
               "ability": "Flare Boost",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Tailwind",
                 "Shadow Ball",
@@ -2868,7 +3377,7 @@
               "level": 71,
               "item": "Soft Sand",
               "ability": "Iron Fist",
-              "nature": null,
+              "nature": "Calm",
               "moves": [
                 "Earthquake",
                 "Shadow Punch",
@@ -2881,7 +3390,7 @@
               "level": 71,
               "item": "Spell Tag",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Shadow Ball",
                 "Nasty Plot",
@@ -2894,7 +3403,7 @@
               "level": 71,
               "item": "Never-Melt Ice",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Shadow Ball",
                 "Blizzard",
@@ -2907,7 +3416,7 @@
               "level": 73,
               "item": "Mystic Water",
               "ability": "Cursed Body",
-              "nature": null,
+              "nature": "Lax",
               "moves": [
                 "Shadow Ball",
                 "Hydro Pump",
@@ -2920,7 +3429,7 @@
               "level": 73,
               "item": "Charcoal",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Shadow Ball",
                 "Fire Blast",
@@ -2947,7 +3456,7 @@
               "level": 71,
               "item": "Rocky Helmet",
               "ability": "Speed Boost",
-              "nature": null,
+              "nature": "Careful",
               "moves": [
                 "Protect",
                 "Crunch",
@@ -2960,7 +3469,7 @@
               "level": 71,
               "item": "Liechi Berry",
               "ability": "Prankster",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Thunder Wave",
                 "Sucker Punch",
@@ -2973,7 +3482,7 @@
               "level": 71,
               "item": "Scope Lens",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Naughty",
               "moves": [
                 "Thunder Wave",
                 "Brave Bird",
@@ -2986,7 +3495,7 @@
               "level": 71,
               "item": "Scope Lens",
               "ability": "Super Luck",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Megahorn",
                 "Night Slash",
@@ -2999,7 +3508,7 @@
               "level": 73,
               "item": "Focus Sash",
               "ability": "Intimidate",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Dark Pulse",
                 "Fire Blast",
@@ -3012,7 +3521,7 @@
               "level": 73,
               "item": "Black Glasses",
               "ability": "Defiant",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Sucker Punch",
                 "X-Scissor",
@@ -3039,7 +3548,7 @@
               "level": 71,
               "item": "Light Clay",
               "ability": "Telepathy",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Trick Room",
                 "Psyshock",
@@ -3052,7 +3561,7 @@
               "level": 71,
               "item": "Life Orb",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Protect",
                 "Hurricane",
@@ -3065,7 +3574,7 @@
               "level": 71,
               "item": "Wise Glasses",
               "ability": "Analytic",
-              "nature": null,
+              "nature": "Bashful",
               "moves": [
                 "Trick Room",
                 "Thunderbolt",
@@ -3078,7 +3587,7 @@
               "level": 71,
               "item": "Chesto Berry",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Trick Room",
                 "Rest",
@@ -3091,7 +3600,7 @@
               "level": 73,
               "item": "Sitrus Berry",
               "ability": "Magic Bounce",
-              "nature": null,
+              "nature": "Rash",
               "moves": [
                 "Trick Room",
                 "Focus Blast",
@@ -3104,7 +3613,7 @@
               "level": 73,
               "item": "Life Orb",
               "ability": "Magic Guard",
-              "nature": null,
+              "nature": "Bashful",
               "moves": [
                 "Trick Room",
                 "Thunder",
@@ -3131,7 +3640,7 @@
               "level": 71,
               "item": "Flame Orb",
               "ability": "Guts",
-              "nature": null,
+              "nature": "Hardy",
               "moves": [
                 "Superpower",
                 "Facade",
@@ -3144,7 +3653,7 @@
               "level": 71,
               "item": "Salac Berry",
               "ability": "Sturdy",
-              "nature": null,
+              "nature": "Jolly",
               "moves": [
                 "Close Combat",
                 "Stone Edge",
@@ -3157,7 +3666,7 @@
               "level": 71,
               "item": "Focus Sash",
               "ability": "Technician",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Spore",
                 "Bullet Seed",
@@ -3170,7 +3679,7 @@
               "level": 71,
               "item": "Wacan Berry",
               "ability": "Water Absorb",
-              "nature": null,
+              "nature": "Modest",
               "moves": [
                 "Waterfall",
                 "Brick Break",
@@ -3183,7 +3692,7 @@
               "level": 73,
               "item": "Flying Gem",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Bashful",
               "moves": [
                 "Acrobatics",
                 "High Jump Kick",
@@ -3196,7 +3705,7 @@
               "level": 73,
               "item": "Chesto Berry",
               "ability": "Iron Fist",
-              "nature": null,
+              "nature": "Calm",
               "moves": [
                 "Mach Punch",
                 "Drain Punch",
@@ -3223,7 +3732,7 @@
               "level": 73,
               "item": "Dark Gem",
               "ability": "Illusion",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Night Daze",
                 "Focus Blast",
@@ -3236,7 +3745,7 @@
               "level": 73,
               "item": "Fire Gem",
               "ability": "Flash Fire",
-              "nature": null,
+              "nature": "Sassy",
               "moves": [
                 "Thunderbolt",
                 "Focus Blast",
@@ -3249,7 +3758,7 @@
               "level": 73,
               "item": "Water Gem",
               "ability": "Regenerator",
-              "nature": null,
+              "nature": "Naughty",
               "moves": [
                 "Surf",
                 "Psychic",
@@ -3262,7 +3771,7 @@
               "level": 73,
               "item": "Rock Gem",
               "ability": "Rock Head",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Earthquake",
                 "Thunder Fang",
@@ -3275,7 +3784,7 @@
               "level": 73,
               "item": "Normal Gem",
               "ability": "Adaptability",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Tri Attack",
                 "Ice Beam",
@@ -3288,7 +3797,7 @@
               "level": 75,
               "item": "Life Orb",
               "ability": "Teravolt",
-              "nature": null,
+              "nature": "Docile",
               "moves": [
                 "Dragon Claw",
                 "Bolt Strike",
@@ -3307,7 +3816,7 @@
               "level": 73,
               "item": "Dark Gem",
               "ability": "Illusion",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Night Daze",
                 "Focus Blast",
@@ -3320,7 +3829,7 @@
               "level": 73,
               "item": "Electric Gem",
               "ability": "Vital Spirit",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Earthquake",
                 "Close Combat",
@@ -3333,7 +3842,7 @@
               "level": 73,
               "item": "Water Gem",
               "ability": "Regenerator",
-              "nature": null,
+              "nature": "Relaxed",
               "moves": [
                 "Surf",
                 "Psychic",
@@ -3346,7 +3855,7 @@
               "level": 73,
               "item": "Rock Gem",
               "ability": "Rock Head",
-              "nature": null,
+              "nature": "Hasty",
               "moves": [
                 "Earthquake",
                 "Thunder Fang",
@@ -3359,7 +3868,7 @@
               "level": 73,
               "item": "Normal Gem",
               "ability": "Adaptability",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Tri Attack",
                 "Ice Beam",
@@ -3372,7 +3881,7 @@
               "level": 75,
               "item": "White Herb",
               "ability": "Turboblaze",
-              "nature": null,
+              "nature": "Lonely",
               "moves": [
                 "Dragon Pulse",
                 "Blue Flare",
@@ -3399,7 +3908,7 @@
               "level": 75,
               "item": "Scope Lens",
               "ability": "Sniper",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Night Slash",
                 "Cross Poison",
@@ -3412,7 +3921,7 @@
               "level": 75,
               "item": "Sitrus Berry",
               "ability": "Cursed Body",
-              "nature": null,
+              "nature": "Bold",
               "moves": [
                 "Payback",
                 "Will-O-Wisp",
@@ -3425,7 +3934,7 @@
               "level": 75,
               "item": "Flying Gem",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Acrobatics",
                 "Thunder",
@@ -3438,7 +3947,7 @@
               "level": 75,
               "item": "Life Orb",
               "ability": "Moxie",
-              "nature": null,
+              "nature": "Serious",
               "moves": [
                 "Aqua Tail",
                 "Dragon Dance",
@@ -3451,7 +3960,7 @@
               "level": 75,
               "item": "Focus Sash",
               "ability": "Download",
-              "nature": null,
+              "nature": "Timid",
               "moves": [
                 "Bug Buzz",
                 "Ice Beam",
@@ -3464,7 +3973,7 @@
               "level": 77,
               "item": "White Herb",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Draco Meteor",
                 "Fire Blast",
@@ -3491,7 +4000,7 @@
               "level": 95,
               "item": "Choice Band",
               "ability": "Reckless",
-              "nature": null,
+              "nature": "Naive",
               "moves": [
                 "Head Charge",
                 "Earthquake",
@@ -3503,7 +4012,7 @@
               "level": 95,
               "item": "Flying Gem",
               "ability": "Defiant",
-              "nature": null,
+              "nature": "Mild",
               "moves": [
                 "Brave Bird",
                 "Rock Slide",
@@ -3516,7 +4025,7 @@
               "level": 95,
               "item": "Focus Sash",
               "ability": "Magic Bounce",
-              "nature": null,
+              "nature": "Impish",
               "moves": [
                 "Morning Sun",
                 "Psyshock",
@@ -3529,7 +4038,7 @@
               "level": 95,
               "item": "Yache Berry",
               "ability": "Levitate",
-              "nature": null,
+              "nature": "Brave",
               "moves": [
                 "Draco Meteor",
                 "Earthquake",
@@ -3542,7 +4051,7 @@
               "level": 95,
               "item": "Red Card",
               "ability": "Weak Armor",
-              "nature": null,
+              "nature": "Quirky",
               "moves": [
                 "Frost Breath",
                 "Weather Ball",
@@ -3555,7 +4064,7 @@
               "level": 100,
               "item": "Life Orb",
               "ability": "Drought",
-              "nature": null,
+              "nature": "Quiet",
               "moves": [
                 "Fiery Dance",
                 "Bug Buzz",

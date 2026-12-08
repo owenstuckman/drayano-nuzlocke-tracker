@@ -225,7 +225,7 @@ function renderFoe(run) {
     const fid = formId(m.species, m.form) || m.id;
     const img = fid ? `<img src="${SPR}versions/generation-vii/icons/${fid}.png" onerror="this.onerror=null;this.src='${SPR}${fid}.png'">`
       : `<span class="fm-prop" title="Not a real Pokémon species">?</span>`;
-    const sub = [m.ability || (m.ability_note ? `<span title="${esc(m.ability_note)}">ability ?</span>` : ""), m.nature,
+    const sub = [m.ability_note ? `<span title="${esc(m.ability_note)}">${esc(m.ability || "ability")} ?</span>` : m.ability, m.nature,
       m.types ? m.types.join("/") : "", m.ivs != null && m.ivs !== 31 ? `${m.ivs} IVs` : ""].filter(Boolean);
     return `<div class="foe-mon${m.custom ? " prop" : ""}">
       <div class="fm-top">${img}
