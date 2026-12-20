@@ -49,7 +49,8 @@
               "moves": [
                 "Tackle",
                 "Leer"
-              ]
+              ],
+              "ivs": 0
             }
           ]
         },
@@ -66,7 +67,8 @@
               "moves": [
                 "Scratch",
                 "Leer"
-              ]
+              ],
+              "ivs": 0
             }
           ]
         },
@@ -83,7 +85,8 @@
               "moves": [
                 "Tackle",
                 "Growl"
-              ]
+              ],
+              "ivs": 0
             }
           ]
         }
@@ -110,7 +113,8 @@
                 "Razor Leaf",
                 "Cut",
                 "Growth"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Chingling",
@@ -123,7 +127,8 @@
                 "Flash",
                 "Astonish",
                 "Uproar"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Cherubi",
@@ -136,7 +141,8 @@
                 "Flash",
                 "Magical Leaf",
                 "Leech Seed"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Hoothoot",
@@ -149,7 +155,8 @@
                 "Hypnosis",
                 "Aerial Ace",
                 "Confusion"
-              ]
+              ],
+              "ivs": 24
             }
           ]
         }
@@ -177,7 +184,8 @@
                 "Roost",
                 "Quick Attack",
                 "Growl"
-              ]
+              ],
+              "ivs": 6
             },
             {
               "species": "Farfetch’d",
@@ -190,7 +198,8 @@
                 "Roost",
                 "Fury Attack",
                 "Poison Jab"
-              ]
+              ],
+              "ivs": 6
             },
             {
               "species": "Chatot",
@@ -203,7 +212,8 @@
                 "Chatter",
                 "Agility",
                 "Roost"
-              ]
+              ],
+              "ivs": 6
             },
             {
               "species": "Swablu",
@@ -216,7 +226,8 @@
                 "Mirror Move",
                 "Aerial Ace",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 6
             },
             {
               "species": "Murkrow",
@@ -229,7 +240,8 @@
                 "Aerial Ace",
                 "Roost",
                 "Feint Attack"
-              ]
+              ],
+              "ivs": 6
             },
             {
               "species": "Pidgeotto",
@@ -269,7 +281,8 @@
                 "Screech",
                 "Self-Destruct",
                 "Toxic"
-              ]
+              ],
+              "ivs": 12
             },
             {
               "species": "Zubat",
@@ -282,7 +295,8 @@
                 "Giga Drain",
                 "Supersonic",
                 "Toxic"
-              ]
+              ],
+              "ivs": 12
             },
             {
               "species": "Cacnea",
@@ -295,7 +309,8 @@
                 "Sucker Punch",
                 "Leer",
                 "Toxic"
-              ]
+              ],
+              "ivs": 12
             },
             {
               "species": "Koffing",
@@ -308,7 +323,8 @@
                 "Self-Destruct",
                 "Flamethrower",
                 "Toxic"
-              ]
+              ],
+              "ivs": 12
             }
           ]
         }
@@ -336,7 +352,8 @@
                 "Rain Dance",
                 "Confusion",
                 "Air Cutter"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Beedrill",
@@ -349,7 +366,8 @@
                 "Twineedle",
                 "Sludge Bomb",
                 "Cut"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Pinsir",
@@ -362,7 +380,8 @@
                 "Fury Cutter",
                 "Knock Off",
                 "Bind"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Yanma",
@@ -375,7 +394,8 @@
                 "Detect",
                 "Air Cutter",
                 "Ancient Power"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Heracross",
@@ -388,7 +408,8 @@
                 "Counter",
                 "Bug Bite",
                 "Rain Dance"
-              ]
+              ],
+              "ivs": 24
             },
             {
               "species": "Scyther",
@@ -544,7 +565,8 @@
                 "Pursuit",
                 "Haze",
                 "Wing Attack"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gastly",
@@ -557,7 +579,8 @@
                 "Mean Look",
                 "Curse",
                 "Ominous Wind"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Kadabra",
@@ -570,7 +593,8 @@
                 "Confusion",
                 "Confusion",
                 "Disable"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Bayleef",
@@ -583,7 +607,8 @@
                 "Grass Whistle",
                 "Nature Power",
                 "Reflect"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -687,7 +712,6 @@
       "kind": "boss",
       "level": 23,
       "location": "Goldenrod Tunnel",
-      "unverified": true,
       "teams": [
         {
           "label": "Lyra (if you play as Ethan)",
@@ -1374,78 +1398,10 @@
       ]
     },
     {
-      "name": "Executive Ariana",
-      "kind": "boss",
-      "level": 38,
-      "location": "Route 47",
-      "unverified": true,
-      "teams": [
-        {
-          "label": "",
-          "double": false,
-          "mons": [
-            {
-              "species": "Arbok",
-              "level": 37,
-              "item": null,
-              "ability": "Intimidate",
-              "nature": "Adamant",
-              "moves": [
-                "Gunk Shot",
-                "Seed Bomb",
-                "Earthquake",
-                "Crunch"
-              ]
-            },
-            {
-              "species": "Vileplume",
-              "level": 37,
-              "item": null,
-              "ability": "Chlorophyll",
-              "nature": "Relaxed",
-              "moves": [
-                "Petal Dance",
-                "Sludge Bomb",
-                "Drain Punch",
-                "Sleep Powder"
-              ]
-            },
-            {
-              "species": "Jynx",
-              "level": 37,
-              "item": null,
-              "ability": "Dry Skin",
-              "nature": "Hardy",
-              "moves": [
-                "Lovely Kiss",
-                "Blizzard",
-                "Psychic",
-                "Fake Tears"
-              ]
-            },
-            {
-              "species": "Honchkrow",
-              "level": 38,
-              "item": null,
-              "ability": "Insomnia",
-              "nature": "Careful",
-              "moves": [
-                "Brave Bird",
-                "Dark Pulse",
-                "Swagger",
-                "Icy Wind"
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
       "name": "Executive Petrel",
       "kind": "boss",
       "level": 37,
       "location": "Cliff Cave",
-      "unverified": true,
       "teams": [
         {
           "label": "",
@@ -1508,11 +1464,76 @@
       ]
     },
     {
+      "name": "Executive Ariana",
+      "kind": "boss",
+      "level": 38,
+      "location": "Route 47",
+      "teams": [
+        {
+          "label": "",
+          "double": false,
+          "mons": [
+            {
+              "species": "Arbok",
+              "level": 37,
+              "item": null,
+              "ability": "Intimidate",
+              "nature": "Adamant",
+              "moves": [
+                "Gunk Shot",
+                "Seed Bomb",
+                "Earthquake",
+                "Crunch"
+              ]
+            },
+            {
+              "species": "Vileplume",
+              "level": 37,
+              "item": null,
+              "ability": "Chlorophyll",
+              "nature": "Relaxed",
+              "moves": [
+                "Petal Dance",
+                "Sludge Bomb",
+                "Drain Punch",
+                "Sleep Powder"
+              ]
+            },
+            {
+              "species": "Jynx",
+              "level": 37,
+              "item": null,
+              "ability": "Dry Skin",
+              "nature": "Hardy",
+              "moves": [
+                "Lovely Kiss",
+                "Blizzard",
+                "Psychic",
+                "Fake Tears"
+              ]
+            },
+            {
+              "species": "Honchkrow",
+              "level": 38,
+              "item": null,
+              "ability": "Insomnia",
+              "nature": "Careful",
+              "moves": [
+                "Brave Bird",
+                "Dark Pulse",
+                "Swagger",
+                "Icy Wind"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "Executive Archer",
       "kind": "boss",
       "level": 39,
       "location": "Safari Zone Gate",
-      "unverified": true,
       "teams": [
         {
           "label": "",
@@ -2411,7 +2432,6 @@
       "kind": "boss",
       "level": 50,
       "location": "Radio Tower",
-      "unverified": true,
       "teams": [
         {
           "label": "",
@@ -3898,7 +3918,8 @@
                 "Thunder Wave",
                 "Thunderbolt",
                 "Hidden Power"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Ampharos",

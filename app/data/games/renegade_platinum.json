@@ -57,7 +57,8 @@
               "moves": [
                 "Scratch",
                 "Leer"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -74,7 +75,8 @@
               "moves": [
                 "Pound",
                 "Growl"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -91,7 +93,8 @@
               "moves": [
                 "Tackle",
                 "Withdraw"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -118,7 +121,8 @@
                 "Growl",
                 "Bubble",
                 "Water Sport"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -137,7 +141,8 @@
                 "Withdraw",
                 "Absorb",
                 "Razor Leaf"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -156,7 +161,8 @@
                 "Leer",
                 "Ember",
                 "Taunt"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -175,7 +181,8 @@
                 "Growl",
                 "Bubble",
                 "Water Sport"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -194,7 +201,8 @@
                 "Withdraw",
                 "Absorb",
                 "Razor Leaf"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -213,7 +221,8 @@
                 "Leer",
                 "Ember",
                 "Taunt"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -239,7 +248,8 @@
                 "Wing Attack",
                 "Quick Attack",
                 "Growl"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Munchlax",
@@ -252,7 +262,8 @@
                 "Tackle",
                 "Amnesia",
                 "Rock Tomb"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Chimchar",
@@ -264,7 +275,8 @@
                 "Fury Swipes",
                 "Ember",
                 "Taunt"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -282,7 +294,8 @@
                 "Wing Attack",
                 "Quick Attack",
                 "Growl"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Munchlax",
@@ -295,7 +308,8 @@
                 "Tackle",
                 "Amnesia",
                 "Rock Tomb"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Piplup",
@@ -307,7 +321,8 @@
                 "Water Pulse",
                 "Peck",
                 "Pound"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -325,7 +340,8 @@
                 "Wing Attack",
                 "Quick Attack",
                 "Growl"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Munchlax",
@@ -338,7 +354,8 @@
                 "Tackle",
                 "Amnesia",
                 "Rock Tomb"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Turtwig",
@@ -350,7 +367,8 @@
                 "Razor Leaf",
                 "Curse",
                 "Tackle"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -378,7 +396,8 @@
                 "Sandstorm",
                 "Thunder Wave",
                 "Shock Wave"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Bonsly",
@@ -391,7 +410,8 @@
                 "Brick Break",
                 "Rollout",
                 "Defense Curl"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Geodude",
@@ -404,7 +424,8 @@
                 "Rock Tomb",
                 "Fire Punch",
                 "Thunder Punch"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Onix",
@@ -417,7 +438,8 @@
                 "Rock Tomb",
                 "Bulldoze",
                 "Sandstorm"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Larvitar",
@@ -430,7 +452,8 @@
                 "Bulldoze",
                 "Bite",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Cranidos",
@@ -443,7 +466,8 @@
                 "Rock Tomb",
                 "Thunder Punch",
                 "Scary Face"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -470,7 +494,8 @@
                 "Magical Leaf",
                 "Sing",
                 "Sweet Kiss"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Piplup",
@@ -483,7 +508,8 @@
                 "Water Sport",
                 "Growl",
                 "Peck"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -502,7 +528,8 @@
                 "Magical Leaf",
                 "Sing",
                 "Sweet Kiss"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Turtwig",
@@ -515,7 +542,8 @@
                 "Curse",
                 "Withdraw",
                 "Tackle"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -534,7 +562,8 @@
                 "Magical Leaf",
                 "Sing",
                 "Sweet Kiss"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Chimchar",
@@ -547,7 +576,8 @@
                 "Taunt",
                 "Leer",
                 "Scratch"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -566,7 +596,8 @@
                 "Fire Fang",
                 "Thunder Fang",
                 "Ice Fang"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Piplup",
@@ -579,7 +610,8 @@
                 "Water Sport",
                 "Growl",
                 "Peck"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -598,7 +630,8 @@
                 "Fire Fang",
                 "Thunder Fang",
                 "Ice Fang"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Turtwig",
@@ -611,7 +644,8 @@
                 "Curse",
                 "Withdraw",
                 "Tackle"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -630,7 +664,8 @@
                 "Fire Fang",
                 "Thunder Fang",
                 "Ice Fang"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Chimchar",
@@ -643,7 +678,8 @@
                 "Taunt",
                 "Leer",
                 "Scratch"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -670,7 +706,8 @@
                 "Wing Attack",
                 "Toxic",
                 "Confuse Ray"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Bronzor",
@@ -683,7 +720,8 @@
                 "Extrasensory",
                 "Gyro Ball",
                 "Confuse Ray"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Yanma",
@@ -696,7 +734,8 @@
                 "Air Cutter",
                 "Detect",
                 "Sonic Boom"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Purugly",
@@ -709,7 +748,8 @@
                 "Hypnosis",
                 "Facade",
                 "Feint Attack"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -737,7 +777,8 @@
                 "Teeter Dance",
                 "Dazzling Gleam",
                 "Stun Spore"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Tangela",
@@ -750,7 +791,8 @@
                 "Shock Wave",
                 "Ancient Power",
                 "Stun Spore"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Cherrim",
@@ -763,7 +805,8 @@
                 "Sunny Day",
                 "Weather Ball",
                 "Morning Sun"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Grotle",
@@ -776,7 +819,8 @@
                 "Protect",
                 "Leech Seed",
                 "Bulldoze"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Breloom",
@@ -789,7 +833,8 @@
                 "Mach Punch",
                 "Thunder Punch",
                 "Spore"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Roserade",
@@ -802,7 +847,8 @@
                 "Sludge",
                 "Dazzling Gleam",
                 "Extrasensory"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -829,7 +875,8 @@
                 "Giga Drain",
                 "Leech Life",
                 "Confuse Ray"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Sableye",
@@ -842,7 +889,8 @@
                 "Shadow Claw",
                 "Knock Off",
                 "Shadow Sneak"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Tangela",
@@ -855,7 +903,8 @@
                 "Shock Wave",
                 "Leech Seed",
                 "Sleep Powder"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Skuntank",
@@ -868,7 +917,8 @@
                 "Night Slash",
                 "Focus Energy",
                 "Torment"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         }
@@ -991,7 +1041,7 @@
                 "Seed Bomb",
                 "Body Slam",
                 "Leech Seed",
-                "Sand Tomb"
+                "Bulldoze"
               ]
             }
           ]
@@ -1165,7 +1215,7 @@
                 "Seed Bomb",
                 "Body Slam",
                 "Leech Seed",
-                "Sand Tomb"
+                "Bulldoze"
               ]
             }
           ]
@@ -1251,7 +1301,8 @@
                 "Toxic",
                 "Protect",
                 "Moonlight"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Beautifly",
@@ -1264,7 +1315,8 @@
                 "Air Slash",
                 "Energy Ball",
                 "Psychic"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Venomoth",
@@ -1290,7 +1342,8 @@
                 "Bullet Punch",
                 "Iron Head",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Drapion",
@@ -1303,7 +1356,8 @@
                 "X-Scissor",
                 "Night Slash",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -1330,7 +1384,8 @@
                 "Aerial Ace",
                 "Double Team",
                 "Endeavor"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Heracross",
@@ -1343,7 +1398,8 @@
                 "Brick Break",
                 "Aerial Ace",
                 "Knock Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Snorlax",
@@ -1356,7 +1412,8 @@
                 "Yawn",
                 "Amnesia",
                 "Rock Slide"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Monferno",
@@ -1369,7 +1426,8 @@
                 "Low Kick",
                 "Grass Knot",
                 "Fake Out"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -1388,7 +1446,8 @@
                 "Aerial Ace",
                 "Double Team",
                 "Endeavor"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Heracross",
@@ -1401,7 +1460,8 @@
                 "Brick Break",
                 "Aerial Ace",
                 "Knock Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Snorlax",
@@ -1414,7 +1474,8 @@
                 "Yawn",
                 "Amnesia",
                 "Rock Slide"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Prinplup",
@@ -1427,7 +1488,8 @@
                 "Icy Wind",
                 "Grass Knot",
                 "Aerial Ace"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -1446,7 +1508,8 @@
                 "Aerial Ace",
                 "Double Team",
                 "Endeavor"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Heracross",
@@ -1459,7 +1522,8 @@
                 "Brick Break",
                 "Aerial Ace",
                 "Knock Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Snorlax",
@@ -1472,7 +1536,8 @@
                 "Yawn",
                 "Amnesia",
                 "Rock Slide"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Grotle",
@@ -1485,7 +1550,8 @@
                 "Crunch",
                 "Leech Seed",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -1513,7 +1579,8 @@
                 "Air Slash",
                 "Baton Pass",
                 "Calm Mind"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Dusclops",
@@ -1526,7 +1593,8 @@
                 "Will-O-Wisp",
                 "Protect",
                 "Pain Split"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Banette",
@@ -1539,7 +1607,8 @@
                 "Will-O-Wisp",
                 "Sucker Punch",
                 "Disable"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Spiritomb",
@@ -1552,7 +1621,8 @@
                 "Will-O-Wisp",
                 "Dark Pulse",
                 "Disable"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gengar",
@@ -1565,7 +1635,8 @@
                 "Will-O-Wisp",
                 "Sludge Bomb",
                 "Dazzling Gleam"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Mismagius",
@@ -1578,7 +1649,8 @@
                 "Power Gem",
                 "Calm Mind",
                 "Dazzling Gleam"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         }
@@ -1659,7 +1731,8 @@
                 "Zen Headbutt",
                 "Ice Punch",
                 "Fake Out"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Machamp",
@@ -1672,7 +1745,8 @@
                 "Payback",
                 "Thunder Punch",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Infernape",
@@ -1685,7 +1759,8 @@
                 "Rock Slide",
                 "Fire Punch",
                 "Mach Punch"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Toxicroak",
@@ -1698,7 +1773,8 @@
                 "Poison Jab",
                 "Ice Punch",
                 "Sucker Punch"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gallade",
@@ -1711,7 +1787,8 @@
                 "Zen Headbutt",
                 "Light Screen",
                 "Reflect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Lucario",
@@ -1724,7 +1801,8 @@
                 "Flash Cannon",
                 "Dark Pulse",
                 "Agility"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         }
@@ -2012,7 +2090,8 @@
                 "Earthquake",
                 "Recover",
                 "Ice Punch"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gyarados",
@@ -2025,7 +2104,8 @@
                 "Ice Fang",
                 "Crunch",
                 "Dragon Dance"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Poliwrath",
@@ -2038,7 +2118,8 @@
                 "Drain Punch",
                 "Ice Punch",
                 "Hypnosis"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Ludicolo",
@@ -2051,7 +2132,8 @@
                 "Ice Beam",
                 "Energy Ball",
                 "Fake Out"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Sharpedo",
@@ -2064,7 +2146,8 @@
                 "Crunch",
                 "Ice Fang",
                 "Zen Headbutt"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Floatzel",
@@ -2077,7 +2160,8 @@
                 "Crunch",
                 "Ice Punch",
                 "Aqua Jet"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -2943,7 +3027,8 @@
                 "Stealth Rock",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Magnezone",
@@ -2956,7 +3041,8 @@
                 "Flash Cannon",
                 "Signal Beam",
                 "Thunder Wave"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Steelix",
@@ -2969,7 +3055,8 @@
                 "Earthquake",
                 "Stone Edge",
                 "Explosion"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Forretress",
@@ -2982,7 +3069,8 @@
                 "Spikes",
                 "Toxic Spikes",
                 "Explosion"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Aggron",
@@ -3194,7 +3282,8 @@
                 "Earthquake",
                 "Blizzard",
                 "Ice Shard"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Weavile",
@@ -3207,7 +3296,8 @@
                 "Icicle Crash",
                 "Aerial Ace",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Glaceon",
@@ -3220,7 +3310,8 @@
                 "Shadow Ball",
                 "Earth Power",
                 "Double Team"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Walrein",
@@ -3233,7 +3324,8 @@
                 "Surf",
                 "Yawn",
                 "Aqua Ring"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Mamoswine",
@@ -3246,7 +3338,8 @@
                 "Avalanche",
                 "Stone Edge",
                 "Ice Shard"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Froslass",
@@ -3259,7 +3352,8 @@
                 "Shadow Ball",
                 "Thunderbolt",
                 "Attract"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -3323,7 +3417,8 @@
               "moves": [
                 "Stone Edge",
                 "Earthquake",
-                "Megahorn"
+                "Megahorn",
+                "Hammer Arm"
               ]
             },
             {
@@ -3426,7 +3521,7 @@
               "nature": "Timid",
               "moves": [
                 "Crunch",
-                "Icicle Crash",
+                "Ice Shard",
                 "Aerial Ace",
                 "X-Scissor"
               ]
@@ -3632,7 +3727,8 @@
                 "U-turn",
                 "Cross Poison",
                 "Zen Headbutt"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Honchkrow",
@@ -3645,7 +3741,8 @@
                 "Sucker Punch",
                 "Thunder Wave",
                 "Superpower"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Houndoom",
@@ -3658,7 +3755,8 @@
                 "Flamethrower",
                 "Sludge Bomb",
                 "Nasty Plot"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gyarados",
@@ -3671,7 +3769,8 @@
                 "Stone Edge",
                 "Ice Fang",
                 "Dragon Dance"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Magnezone",
@@ -3684,7 +3783,8 @@
                 "Flash Cannon",
                 "Signal Beam",
                 "Mirror Coat"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Weavile",
@@ -3725,7 +3825,8 @@
                 "Shadow Ball",
                 "Grass Knot",
                 "Thunder Wave"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Raichu",
@@ -3738,10 +3839,12 @@
                 "Grass Knot",
                 "Focus Blast",
                 "Surf"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Rotom",
+              "form": "Wash",
               "level": 61,
               "item": "Sitrus Berry",
               "ability": "Levitate",
@@ -3751,10 +3854,12 @@
                 "Hydro Pump",
                 "Shadow Ball",
                 "Thunder Wave"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Rotom",
+              "form": "Heat",
               "level": 61,
               "item": "White Herb",
               "ability": "Levitate",
@@ -3764,7 +3869,8 @@
                 "Overheat",
                 "Shadow Ball",
                 "Will-O-Wisp"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Luxray",
@@ -3777,7 +3883,8 @@
                 "Crunch",
                 "Ice Fang",
                 "Fire Fang"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Electivire",
@@ -3790,7 +3897,8 @@
                 "Close Combat",
                 "Ice Punch",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -4589,7 +4697,8 @@
                 "Hurricane",
                 "Giga Drain",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Scizor",
@@ -4615,7 +4724,8 @@
                 "Close Combat",
                 "Stone Edge",
                 "Night Slash"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Vespiquen",
@@ -4628,7 +4738,8 @@
                 "Defend Order",
                 "Heal Order",
                 "Hurricane"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Armaldo",
@@ -4641,7 +4752,8 @@
                 "Stone Edge",
                 "Earthquake",
                 "Aqua Tail"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Drapion",
@@ -4673,7 +4785,8 @@
                 "Sludge Bomb",
                 "Double Team",
                 "Psychic"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Scyther",
@@ -4686,7 +4799,8 @@
                 "Aerial Ace",
                 "Quick Attack",
                 "U-turn"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Pinsir",
@@ -4699,7 +4813,8 @@
                 "Close Combat",
                 "Stone Edge",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Forretress",
@@ -4725,7 +4840,8 @@
                 "Stone Edge",
                 "Earthquake",
                 "Aqua Tail"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Drapion",
@@ -4738,7 +4854,8 @@
                 "Night Slash",
                 "Aqua Tail",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -4757,7 +4874,8 @@
                 "Bug Buzz",
                 "Hurricane",
                 "Blizzard"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Beautifly",
@@ -4770,7 +4888,8 @@
                 "Hurricane",
                 "Energy Ball",
                 "Shadow Ball"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Heracross",
@@ -4783,7 +4902,8 @@
                 "Close Combat",
                 "Stone Edge",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Scizor",
@@ -4822,7 +4942,8 @@
                 "Night Slash",
                 "X-Scissor",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -4841,7 +4962,8 @@
                 "Aerial Ace",
                 "Quick Attack",
                 "U-turn"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Yanmega",
@@ -4854,7 +4976,8 @@
                 "Hurricane",
                 "Psychic",
                 "Detect"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Pinsir",
@@ -4867,7 +4990,8 @@
                 "Close Combat",
                 "Stone Edge",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Scizor",
@@ -4880,7 +5004,8 @@
                 "Iron Head",
                 "Bullet Punch",
                 "U-turn"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Flygon",
@@ -4893,7 +5018,8 @@
                 "Draco Meteor",
                 "Fire Blast",
                 "Earth Power"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Drapion",
@@ -4906,7 +5032,8 @@
                 "Night Slash",
                 "Aqua Tail",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -4933,7 +5060,8 @@
                 "Crunch",
                 "Stealth Rock",
                 "Slack Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Whiscash",
@@ -4946,7 +5074,8 @@
                 "Earthquake",
                 "Bounce",
                 "Dragon Dance"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gliscor",
@@ -4959,7 +5088,8 @@
                 "Wing Attack",
                 "Protect",
                 "Roost"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Golem",
@@ -4972,7 +5102,8 @@
                 "Stone Edge",
                 "Thunder Punch",
                 "Explosion"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Donphan",
@@ -4985,7 +5116,8 @@
                 "Play Rough",
                 "Head Smash",
                 "Superpower"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Rhyperior",
@@ -5017,7 +5149,8 @@
                 "Crunch",
                 "Stealth Rock",
                 "Slack Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Sudowoodo",
@@ -5030,7 +5163,8 @@
                 "Wood Hammer",
                 "Sucker Punch",
                 "Hammer Arm"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gliscor",
@@ -5043,7 +5177,8 @@
                 "X-Scissor",
                 "Protect",
                 "Roost"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Torterra",
@@ -5056,7 +5191,8 @@
                 "Wood Hammer",
                 "Stone Edge",
                 "Leech Seed"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Camerupt",
@@ -5069,7 +5205,8 @@
                 "Earth Power",
                 "Yawn",
                 "Explosion"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Rhyperior",
@@ -5082,7 +5219,8 @@
                 "Stone Edge",
                 "Megahorn",
                 "Thunder Punch"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -5114,7 +5252,8 @@
                 "Aqua Tail",
                 "Rest",
                 "Sleep Talk"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Dugtrio",
@@ -5127,7 +5266,8 @@
                 "Stone Edge",
                 "Night Slash",
                 "Aerial Ace"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Mamoswine",
@@ -5153,7 +5293,8 @@
                 "Psychic",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Rhyperior",
@@ -5166,7 +5307,8 @@
                 "Stone Edge",
                 "Megahorn",
                 "Fire Punch"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -5198,7 +5340,8 @@
                 "Aqua Tail",
                 "Yawn",
                 "Recover"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Mamoswine",
@@ -5211,7 +5354,8 @@
                 "Icicle Crash",
                 "Stone Edge",
                 "Ice Shard"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Dugtrio",
@@ -5224,7 +5368,8 @@
                 "Stone Edge",
                 "Night Slash",
                 "Aerial Ace"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Torterra",
@@ -5237,7 +5382,8 @@
                 "Wood Hammer",
                 "Stone Edge",
                 "Leech Seed"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Rhyperior",
@@ -5250,7 +5396,8 @@
                 "Stone Edge",
                 "Megahorn",
                 "Ice Punch"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -5277,7 +5424,8 @@
                 "Solar Beam",
                 "Moonblast",
                 "Confuse Ray"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Houndoom",
@@ -5290,7 +5438,8 @@
                 "Dark Pulse",
                 "Solar Beam",
                 "Sludge Bomb"
-              ]
+              ],
+              "ivs": 28
             },
             {
               "species": "Flareon",
@@ -5303,7 +5452,8 @@
                 "Play Rough",
                 "Wild Charge",
                 "Close Combat"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Rapidash",
@@ -5316,7 +5466,8 @@
                 "Wild Charge",
                 "Megahorn",
                 "Drill Run"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Infernape",
@@ -5342,7 +5493,8 @@
                 "Thunderbolt",
                 "Aura Sphere",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -5361,7 +5513,8 @@
                 "Wild Charge",
                 "Megahorn",
                 "Sunny Day"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Lopunny",
@@ -5374,7 +5527,8 @@
                 "Mega Kick",
                 "Blaze Kick",
                 "Sunny Day"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Drifblim",
@@ -5387,7 +5541,8 @@
                 "Hurricane",
                 "Flamethrower",
                 "Will-O-Wisp"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Steelix",
@@ -5400,7 +5555,8 @@
                 "Earthquake",
                 "Fire Fang",
                 "Crunch"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Infernape",
@@ -5426,7 +5582,8 @@
                 "Thunderbolt",
                 "Aura Sphere",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -5445,7 +5602,8 @@
                 "Solar Beam",
                 "Moonblast",
                 "Hypnosis"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Arcanine",
@@ -5458,7 +5616,8 @@
                 "Wild Charge",
                 "Crunch",
                 "Extreme Speed"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Magcargo",
@@ -5471,7 +5630,8 @@
                 "Earth Power",
                 "Power Gem",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Lopunny",
@@ -5484,7 +5644,8 @@
                 "Mega Kick",
                 "Blaze Kick",
                 "Fake Out"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Charizard",
@@ -5497,7 +5658,8 @@
                 "Dragon Pulse",
                 "Hurricane",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Magmortar",
@@ -5510,7 +5672,8 @@
                 "Thunderbolt",
                 "Aura Sphere",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         },
@@ -5529,7 +5692,8 @@
                 "Earth Power",
                 "Stealth Rock",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Houndoom",
@@ -5542,7 +5706,8 @@
                 "Dark Pulse",
                 "Solar Beam",
                 "Sludge Bomb"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Arcanine",
@@ -5555,7 +5720,8 @@
                 "Wild Charge",
                 "Crunch",
                 "Extreme Speed"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Drifblim",
@@ -5568,20 +5734,22 @@
                 "Hurricane",
                 "Flamethrower",
                 "Will-O-Wisp"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Typhlosion",
               "level": 73,
               "item": "Choice Scarf",
-              "ability": "Flash Fire",
+              "ability": "Adaptability",
               "nature": "Timid",
               "moves": [
                 "Eruption",
                 "Extrasensory",
                 "Earth Power",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Magmortar",
@@ -5594,7 +5762,8 @@
                 "Thunderbolt",
                 "Aura Sphere",
                 "Solar Beam"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
@@ -5621,7 +5790,8 @@
                 "Dazzling Gleam",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Espeon",
@@ -5647,7 +5817,8 @@
                 "Gyro Ball",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Alakazam",
@@ -5660,7 +5831,8 @@
                 "Shadow Ball",
                 "Energy Ball",
                 "Aura Sphere"
-              ]
+              ],
+              "ivs": 28
             },
             {
               "species": "Metagross",
@@ -5673,7 +5845,8 @@
                 "Meteor Mash",
                 "Earthquake",
                 "Explosion"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Gallade",
@@ -5686,7 +5859,8 @@
                 "Close Combat",
                 "Leaf Blade",
                 "Night Slash"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -5705,7 +5879,8 @@
                 "Aura Sphere",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Girafarig",
@@ -5718,7 +5893,8 @@
                 "Thunderbolt",
                 "Shadow Ball",
                 "Earthquake"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Medicham",
@@ -5731,7 +5907,8 @@
                 "High Jump Kick",
                 "Thunder Punch",
                 "Ice Punch"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Starmie",
@@ -5757,7 +5934,8 @@
                 "Giga Drain",
                 "Sleep Powder",
                 "Leech Seed"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Gallade",
@@ -5770,7 +5948,8 @@
                 "Close Combat",
                 "Leaf Blade",
                 "Night Slash"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         },
@@ -5789,7 +5968,8 @@
                 "Hypnosis",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Slowbro",
@@ -5802,7 +5982,8 @@
                 "Scald",
                 "Flamethrower",
                 "Slack Off"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gardevoir",
@@ -5815,7 +5996,8 @@
                 "Moonblast",
                 "Thunderbolt",
                 "Aura Sphere"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Jynx",
@@ -5828,7 +6010,8 @@
                 "Blizzard",
                 "Petal Dance",
                 "Fake Out"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Bronzong",
@@ -5841,7 +6024,8 @@
                 "Flash Cannon",
                 "Earthquake",
                 "Hypnosis"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Gallade",
@@ -5854,7 +6038,8 @@
                 "Close Combat",
                 "Leaf Blade",
                 "Night Slash"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         },
@@ -5873,7 +6058,8 @@
                 "Aura Sphere",
                 "Thunder Wave",
                 "Counter"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gardevoir",
@@ -5886,7 +6072,8 @@
                 "Moonblast",
                 "Thunderbolt",
                 "Aura Sphere"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Exeggutor",
@@ -5912,7 +6099,8 @@
                 "Hydro Pump",
                 "Ice Beam",
                 "Thunderbolt"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Metagross",
@@ -5925,7 +6113,8 @@
                 "Meteor Mash",
                 "Earthquake",
                 "Explosion"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Gallade",
@@ -5938,7 +6127,8 @@
                 "Close Combat",
                 "Leaf Blade",
                 "Night Slash"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         }
@@ -5965,7 +6155,8 @@
                 "Will-O-Wisp",
                 "Confuse Ray",
                 "Rest"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Roserade",
@@ -5991,7 +6182,8 @@
                 "Thunder Wave",
                 "Roost",
                 "Moonblast"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Lucario",
@@ -6017,7 +6209,8 @@
                 "Ice Beam",
                 "Recover",
                 "Hypnosis"
-              ]
+              ],
+              "ivs": 28
             },
             {
               "species": "Garchomp",
@@ -6030,7 +6223,8 @@
                 "Outrage",
                 "Stone Edge",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 29
             }
           ]
         },
@@ -6049,7 +6243,8 @@
                 "Ice Beam",
                 "Light Screen",
                 "Recover"
-              ]
+              ],
+              "ivs": 29
             },
             {
               "species": "Spiritomb",
@@ -6062,7 +6257,8 @@
                 "Shadow Ball",
                 "Psychic",
                 "Hypnosis"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Ampharos",
@@ -6075,7 +6271,8 @@
                 "Dragon Pulse",
                 "Focus Blast",
                 "Flash Cannon"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Staraptor",
@@ -6101,7 +6298,8 @@
                 "Flash Cannon",
                 "Dark Pulse",
                 "Vacuum Wave"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Garchomp",
@@ -6114,7 +6312,8 @@
                 "Outrage",
                 "Stone Edge",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -6133,7 +6332,8 @@
                 "Light Screen",
                 "Reflect",
                 "Tailwind"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Milotic",
@@ -6146,7 +6346,8 @@
                 "Ice Beam",
                 "Recover",
                 "Protect"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Spiritomb",
@@ -6159,7 +6360,8 @@
                 "Calm Mind",
                 "Rest",
                 "Sleep Talk"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Lucario",
@@ -6172,7 +6374,8 @@
                 "Meteor Mash",
                 "Bullet Punch",
                 "Stone Edge"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Glaceon",
@@ -6185,7 +6388,8 @@
                 "Earth Power",
                 "Extrasensory",
                 "Shadow Ball"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Garchomp",
@@ -6198,7 +6402,8 @@
                 "Outrage",
                 "Stone Edge",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         },
@@ -6217,7 +6422,8 @@
                 "Soft-Boiled",
                 "Reflect",
                 "Light Screen"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Roserade",
@@ -6230,7 +6436,8 @@
                 "Sludge Bomb",
                 "Shadow Ball",
                 "Dazzling Gleam"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Mismagius",
@@ -6269,7 +6476,8 @@
                 "Ice Beam",
                 "Rest",
                 "Sleep Talk"
-              ]
+              ],
+              "ivs": 30
             },
             {
               "species": "Garchomp",
@@ -6282,7 +6490,8 @@
                 "Outrage",
                 "Stone Edge",
                 "Swords Dance"
-              ]
+              ],
+              "ivs": 30
             }
           ]
         }
