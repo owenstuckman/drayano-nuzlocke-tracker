@@ -1,0 +1,228 @@
+"""Read the current party straight from a running emulator's memory (read-only).
+
+Gen 4/5 games keep their save data in RAM with the same layout as the .sav file, so we
+take the trainer block (name + TID + SID) from the save on disk, find those bytes in the
+emulator process, and read the party that sits at the same relative offset. The game
+never needs to save for this to work; boxes still only update on an in-game save.
+"""
+from __future__ import annotations
+
+import ctypes
+import struct
+import subprocess
+import sys
+import time
+from ctypes import wintypes
+
+from saveparse import G4_LAYOUTS, _pick_block, parse_pkm
+
+EMULATORS = ("melonds.exe", "desmume.exe", "desmume-vs2019-x64.exe", "nocashgba.exe", "no$gba.exe")
+
+PROCESS_QUERY_INFORMATION = 0x0400
+PROCESS_VM_READ = 0x0010
+MEM_COMMIT = 0x1000
+READABLE = {0x02, 0x04, 0x08, 0x20, 0x40, 0x80}  # RO, RW, WC, X+R, X+RW, X+WC
+CHUNK = 32 * 1024 * 1024
+
+
+class _MBI(ctypes.Structure):
+    _fields_ = [("BaseAddress", ctypes.c_void_p), ("AllocationBase", ctypes.c_void_p),
+                ("AllocationProtect", wintypes.DWORD), ("PartitionId", wintypes.WORD),
+                ("RegionSize", ctypes.c_size_t), ("State", wintypes.DWORD),
+                ("Protect", wintypes.DWORD), ("Type", wintypes.DWORD)]
+
+
+if sys.platform == "win32":
+    _k32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    _k32.OpenProcess.restype = wintypes.HANDLE
+    _k32.OpenProcess.argtypes = [wintypes.DWORD, wintypes.BOOL, wintypes.DWORD]
+    _k32.ReadProcessMemory.argtypes = [wintypes.HANDLE, ctypes.c_void_p, ctypes.c_void_p,
+                                       ctypes.c_size_t, ctypes.POINTER(ctypes.c_size_t)]
+    _k32.VirtualQueryEx.argtypes = [wintypes.HANDLE, ctypes.c_void_p, ctypes.POINTER(_MBI), ctypes.c_size_t]
+    _k32.VirtualQueryEx.restype = ctypes.c_size_t
+    _k32.CloseHandle.argtypes = [wintypes.HANDLE]
+
+
+_pids_cache = (0.0, [])
+
+
+def emulator_pids() -> list[int]:
+    global _pids_cache
+    if sys.platform != "win32":
+        return []
+    if time.time() - _pids_cache[0] < 10:
+        return _pids_cache[1]
+    try:
+        out = subprocess.run(["tasklist", "/FO", "CSV", "/NH"], capture_output=True, text=True,
+                             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0)).stdout
+    except Exception:
+        return []
+    pids = []
+    for line in out.splitlines():
+        parts = [p.strip('"') for p in line.split('","')]
+        if len(parts) > 1 and parts[0].lower() in EMULATORS:
+            try:
+                pids.append(int(parts[1]))
+            except ValueError:
+                pass
+    _pids_cache = (time.time(), pids)
+    return pids
+
+
+def save_anchor(data: bytes, gen: int):
+    """(anchor bytes, party offset and play-time offset relative to the anchor, party format)."""
+    if gen == 4:
+        for game, L in G4_LAYOUTS.items():
+            g = _pick_block(data, L["gen_off"], L["gen_size"], L["foot"], L["cnt"])
+            if g is None:
+                continue
+            a = g + L["name"]
+            return data[a:a + 0x14], L["party"] - L["name"], L["time"] - L["name"], (4, 236, 4)
+    if gen == 5:
+        a = 0x19400 + 4
+        return data[a:a + 0x14], (0x18E00 + 4) - a, 0x20, (5, 220, 4)
+    return None
+
+
+class _Proc:
+    def __init__(self, pid):
+        self.pid = pid
+        self.h = _k32.OpenProcess(PROCESS_QUERY_INFORMATION | PROCESS_VM_READ, False, pid)
+
+    def close(self):
+        if self.h:
+            _k32.CloseHandle(self.h)
+            self.h = None
+
+    def read(self, addr, size) -> bytes | None:
+        buf = ctypes.create_string_buffer(size)
+        got = ctypes.c_size_t()
+        if not _k32.ReadProcessMemory(self.h, ctypes.c_void_p(addr), buf, size, ctypes.byref(got)):
+            return None
+        return buf.raw[:got.value]
+
+    def regions(self):
+        addr, mbi = 0, _MBI()
+        while _k32.VirtualQueryEx(self.h, ctypes.c_void_p(addr), ctypes.byref(mbi), ctypes.sizeof(mbi)):
+            size = mbi.RegionSize
+            if mbi.State == MEM_COMMIT and mbi.Protect in READABLE:
+                yield mbi.BaseAddress or 0, size
+            addr = (mbi.BaseAddress or 0) + size
+            if addr >= 0x7FFFFFFFFFFF:
+                break
+
+    def find(self, needle: bytes, limit=8):
+        hits = []
+        for base, size in self.regions():
+            off = 0
+            while off < size:
+                n = min(CHUNK + len(needle), size - off)
+                data = self.read(base + off, n)
+                if data:
+                    i = data.find(needle)
+                    while i != -1:
+                        hits.append(base + off + i)
+                        if len(hits) >= limit:
+                            return hits
+                        i = data.find(needle, i + 1)
+                off += CHUNK
+        return hits
+
+
+def _parse_party(raw: bytes, gen: int, size: int, count_pad: int):
+    count = struct.unpack_from("<I", raw, 0)[0] if gen == 5 else raw[0]
+    if not 0 < count <= 6:
+        return None
+    mons = []
+    for i in range(count):
+        off = count_pad + i * size
+        m = parse_pkm(raw[off:off + size], gen, "party", slot=i)
+        if not m:
+            return None  # every slot must decrypt with a valid checksum
+        mons.append(m)
+    return mons
+
+
+def _playtime(raw: bytes) -> int:
+    h, m, sec = struct.unpack("<HBB", raw[:4])
+    return h * 3600 + m * 60 + sec
+
+
+class LiveReader:
+    """Finds the party the game is actually running, then re-reads that address each poll.
+
+    Emulators keep several copies of the save in memory (the cartridge backup, rewind
+    buffers, the copy the game loaded at boot). The game's own copy is the one whose
+    play-time clock is ticking, so that's the one we lock onto.
+    """
+
+    RESCAN_SECS = 30
+
+    def __init__(self):
+        self.cache = {}      # anchor -> (pid, anchor address)
+        self.last_scan = {}  # anchor -> time of last full scan
+
+    def read_party(self, save_bytes: bytes, gen: int, allow_scan: bool = True):
+        """Live party (list of Mon) and play time in seconds, or None."""
+        if sys.platform != "win32":
+            return None
+        a = save_anchor(save_bytes, gen)
+        if not a:
+            return None
+        anchor, d_party, d_time, fmt = a
+        cached = self.cache.get(anchor)
+        if cached:
+            got = self._read(cached[0], cached[1], d_party, d_time, fmt)
+            if got:
+                return got
+            self.cache.pop(anchor, None)
+        if not allow_scan:
+            return None
+        now = time.time()
+        if now - self.last_scan.get(anchor, 0) < self.RESCAN_SECS:
+            return None
+        self.last_scan[anchor] = now
+        return self._scan(anchor, d_party, d_time, fmt)
+
+    def _scan(self, anchor, d_party, d_time, fmt):
+        for pid in emulator_pids():
+            p = _Proc(pid)
+            if not p.h:
+                continue
+            try:
+                cands = []
+                for hit in p.find(anchor, limit=32):
+                    raw = p.read(hit + d_time, 4)
+                    if raw and len(raw) == 4 and self._party_at(p, hit, d_party, fmt):
+                        cands.append((hit, _playtime(raw)))
+                if not cands:
+                    continue
+                time.sleep(1.3)  # the running copy's clock moves at least one second
+                for hit, t0 in cands:
+                    raw = p.read(hit + d_time, 4)
+                    if raw and len(raw) == 4 and _playtime(raw) > t0:
+                        self.cache[anchor] = (pid, hit)
+                        return self._read(pid, hit, d_party, d_time, fmt)
+            finally:
+                p.close()
+        return None
+
+    @staticmethod
+    def _party_at(p, hit, d_party, fmt):
+        g, size, pad = fmt
+        span = pad + 6 * size
+        raw = p.read(hit + d_party, span)
+        return _parse_party(raw, g, size, pad) if raw and len(raw) == span else None
+
+    def _read(self, pid, hit, d_party, d_time, fmt):
+        p = _Proc(pid)
+        if not p.h:
+            return None
+        try:
+            party = self._party_at(p, hit, d_party, fmt)
+            raw = p.read(hit + d_time, 4)
+            if party is None or not raw or len(raw) != 4:
+                return None
+            return party, _playtime(raw)
+        finally:
+            p.close()

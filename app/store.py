@@ -14,6 +14,7 @@ import newrun
 
 APP_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke")
 DB_PATH = os.path.join(APP_DIR, "db.json")
+LIVE_TTL = 15  # seconds a live emulator read stays valid
 GRAVE_RE = re.compile(r"dead|grave|rip|fallen|ded\b|morgue|cemetery|heaven|faint", re.I)
 
 
@@ -31,6 +32,7 @@ class Store:
         self.path = path
         self.lock = threading.RLock()
         self.rev = 0
+        self.live = {}  # run id -> {"party": [mon dicts], "playtime": s, "time": t} read from emulator RAM
         os.makedirs(os.path.dirname(path), exist_ok=True)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
@@ -291,6 +293,25 @@ class Store:
         return p
 
     # ------------------------------------------------------------ edits
+    def set_live(self, run_id, party, playtime):
+        """Record the party read from emulator RAM; bump rev only when something visible changed."""
+        with self.lock:
+            old = self.live.get(run_id)
+            sig = [(m["key"], m["level"], m["hp"], m["max_hp"], m["species"], m["moves"], m["item"]) for m in party]
+            changed = not old or old["sig"] != sig or time.time() - old["time"] > LIVE_TTL
+            self.live[run_id] = {"party": party, "playtime": playtime, "time": time.time(), "sig": sig}
+            if changed:
+                self.rev += 1
+
+    def live_targets(self):
+        """(run id, gen, live save path) for every current run."""
+        out = []
+        for p, rec in self.db["files"].items():
+            rid = rec.get("run")
+            if rid in self.db["runs"] and os.path.exists(p) and is_live_save(p):
+                out.append((rid, self.db["runs"][rid]["gen"], p))
+        return out
+
     def set_override(self, run_id, mon_key, status):
         with self.lock:
             ov = self.db["runs"][run_id]["overrides"]
@@ -366,6 +387,20 @@ class Store:
             for m in s["mons"]:
                 mons[m["key"]] = dict(m)
         cur = {m["key"]: m for m in latest["mons"]}
+        live = self.live.get(run_id)
+        is_live = bool(live) and time.time() - live["time"] < LIVE_TTL
+        if is_live:  # party read from the running game beats the last in-game save
+            lkeys = {m["key"] for m in live["party"]}
+            cur = {}
+            for m in latest["mons"]:
+                if m["key"] in lkeys:
+                    continue
+                if m["where"] == "party":  # left the party since the last save -> must be in the PC
+                    m = dict(m, where="box", box=None, slot=None, box_name="PC (since last save)")
+                cur[m["key"]] = m
+            for m in live["party"]:
+                cur[m["key"]] = m
+                mons.setdefault(m["key"], dict(m))
         seen = run.get("seen", {})
         grave_box = int(self.db["settings"].get("grave_box", 18)) - 1
         if gen == 3:
@@ -384,7 +419,7 @@ class Store:
                 m["where"] = "gone"
             m["auto"] = auto
             m["status"] = run["overrides"].get(k, auto)
-            m["first_seen"] = seen.get(k, 0)
+            m["first_seen"] = seen.get(k, live["playtime"] if is_live else 0)
             m["loc"] = _loc_key(m, gen)
             m["is_trade"] = bool(m["ot_name"]) and m["ot_name"] != run["trainer"]
         # encounters: one primary mon per location
@@ -479,7 +514,9 @@ class Store:
             "attempt": run.get("attempt"), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
             "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
             "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
-            "badges": badges, "save_badges": latest["badges"], "playtime": latest["playtime"],
+            "badges": badges, "save_badges": latest["badges"],
+            "playtime": max(latest["playtime"], live["playtime"]) if is_live else latest["playtime"],
+            "live": is_live, "save_playtime": latest["playtime"],
             "hack_id": hack_id or "", "next_cap": next_cap,
             "started": played[0] if played else "", "last_date": dates[-1] if dates else "",
             "last_played": max(s["mtime"] for s in rs),

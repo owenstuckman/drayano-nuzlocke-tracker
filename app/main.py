@@ -11,6 +11,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import webview  # noqa: E402
 
 from store import Store  # noqa: E402
+import livemem  # noqa: E402
 
 SAVE_EXT = (".sav", ".dsv")
 FULL_RESCAN_SECS = 60
@@ -35,6 +36,9 @@ class Watcher(threading.Thread):
         self.force = False  # next scan re-reads every save, not just changed ones
         self.known_paths: list[str] = []
         self.last_full = time.time()
+        self.live = livemem.LiveReader()
+        self.live_bytes = {}  # live save path -> (mtime, bytes)
+        self.last_live = 0.0
 
     def find_saves(self):
         found = []
@@ -50,6 +54,29 @@ class Watcher(threading.Thread):
                     if fn.lower().endswith(SAVE_EXT):
                         found.append(os.path.join(dirpath, fn))
         return sorted(set(found))
+
+    def poll_live(self):
+        """Read the party from a running emulator for whichever current run it is playing."""
+        try:
+            with self.store.lock:
+                targets = self.store.live_targets()
+            todo = []
+            for rid, gen, path in targets:
+                mt = os.stat(path).st_mtime
+                if self.live_bytes.get(path, (None,))[0] != mt:
+                    with open(path, "rb") as f:
+                        self.live_bytes[path] = (mt, f.read())
+                todo.append((rid, gen, self.live_bytes[path][1]))
+            # cheap cached reads first; a memory scan only if no game is locked on yet
+            for allow_scan in (False, True):
+                for rid, gen, data in todo:
+                    got = self.live.read_party(data, gen, allow_scan=allow_scan)
+                    if got:
+                        party, playtime = got
+                        self.store.set_live(rid, [m.to_dict() for m in party], playtime)
+                        return
+        except Exception as e:
+            self.status = f"live read error: {e}"
 
     def run(self):
         while True:
@@ -89,7 +116,10 @@ class Watcher(threading.Thread):
                         self.store.ingest_many(changed)
                     for p in changed:
                         self.known[p] = os.stat(p).st_mtime
-                self.status = f"watching {len(self.known)} save files"
+                if now - self.last_live > 3:
+                    self.last_live = now
+                    self.poll_live()
+                self.status = f"watching {len(self.known)} save files" + (" · reading game live" if self.live.cache else "")
             except Exception as e:  # keep the watcher alive no matter what
                 self.status = f"error: {e}"
             self.wake.wait(2)

@@ -89,7 +89,7 @@ function render() {
 function renderSidebar() {
   const runs = state.runs.filter((r) => state.showHidden || !r.hidden);
   const card = (r) => {
-    const live = Date.now() / 1000 - r.last_played < 900;
+    const live = r.live || Date.now() / 1000 - r.last_played < 900;
     const tag = r.won && !r.active ? '<span class="won-tag">🏆 WON</span>' : !r.active ? '<span class="failed-tag">FAILED</span>'
       : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`;
     return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : r.won ? "won" : "failed"}" data-id="${r.id}">
@@ -141,7 +141,11 @@ function renderHeader(run) {
     <div class="stat"><b>${fmtTime(run.playtime)}</b><span>Played</span></div>
     <div class="stat"><b>${run.badges}</b><span class="badges">${pips}</span></div>
     ${run.next_cap ? `<div class="stat cap"><b>${run.next_cap.level}</b><span>Cap · ${esc(run.next_cap.name)}</span></div>` : ""}`;
-  $("#liveBadge").hidden = !run.active || Date.now() / 1000 - run.last_played > 900;
+  $("#liveBadge").hidden = !run.live;
+  const unsaved = run.live ? Math.max(0, run.playtime - run.save_playtime) : 0;
+  $("#liveNote").textContent = run.live
+    ? `read from the running game · last in-game save ${unsaved < 60 ? "just now" : fmtTime(unsaved) + " of play ago"}`
+    : run.active ? "from the last in-game save" : "";
 }
 
 function monCard(m, game, extra = "") {
