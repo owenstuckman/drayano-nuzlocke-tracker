@@ -54,11 +54,22 @@ const STATUS_LABEL = { team: "Team", boxed: "Boxed", dead: "Dead", gone: "Gone (
 async function refresh(force) {
   const r = await api.get_rev();
   $("#status").textContent = r.status;
+  if (!!r.docked !== !!state.docked) {  // snapped beside the emulator: compact view
+    state.docked = !!r.docked;
+    document.body.classList.toggle("mini", state.docked);
+    force = true;
+  }
+  const dockBtn = $("#btnDock");
+  dockBtn.hidden = !r.can_dock;
+  dockBtn.textContent = `Dock beside melonDS: ${r.dock ? "on" : "off"}`;
+  state.dockOn = r.dock;
   if (!force && r.rev === state.rev) return;
   const data = await api.get_runs();
   state.rev = data.rev;
   state.runs = data.runs;
   state.settings = data.settings;
+  const liveRun = state.runs.find((x) => x.live);
+  if (state.docked && liveRun) state.current = liveRun.id;  // docked: always show the game being played
   if (!state.current || !state.runs.find((x) => x.id === state.current)) {
     const vis = state.runs.filter((x) => !x.hidden);
     state.current = vis.length ? vis[0].id : null;
@@ -81,6 +92,7 @@ function render() {
   $("#run").hidden = !run;
   if (!run) return;
   renderHeader(run);
+  renderMini(run);
   renderTeam(run);
   renderCaps(run);
   renderTab(run);
@@ -388,7 +400,16 @@ function renderEncounters(run) {
 }
 
 // ------------------------------------------------------------------ events
+function renderMini(run) {
+  const nc = run.next_cap;
+  $("#miniBar .mb-title").innerHTML = `<b>${esc(run.hack)}</b>${run.attempt ? ` · Attempt ${run.attempt}` : ""}`
+    + (nc ? ` · <span class="mb-cap">cap ${nc.level} ${esc(nc.name)}</span>` : "")
+    + (run.live ? ' <span class="live">● LIVE</span>' : "");
+}
+
 function bind() {
+  $("#btnDock").addEventListener("click", async () => { await api.set_dock(!state.dockOn); refresh(true); });
+  $("#btnUndock").addEventListener("click", async () => { await api.set_dock(false); refresh(true); });
   $("#btnRefresh").addEventListener("click", async () => {
     const b = $("#btnRefresh");
     b.classList.add("spin");

@@ -130,9 +130,20 @@ class Api:
     def __init__(self, store: Store, watcher: Watcher):
         self._store = store
         self._watcher = watcher
+        self._docker = None  # desktop window only
 
     def get_rev(self):
-        return {"rev": self._store.rev, "status": self._watcher.status}
+        return {"rev": self._store.rev, "status": self._watcher.status,
+                "docked": bool(self._docker and self._docker.docked),
+                "dock": self._store.db["settings"].get("dock", True), "can_dock": self._docker is not None}
+
+    def set_dock(self, enabled):
+        with self._store.lock:
+            self._store.db["settings"]["dock"] = bool(enabled)
+            self._store.save()
+        if self._docker:
+            self._docker.wake.set()
+        return True
 
     def get_runs(self):
         return {"rev": self._store.rev, "runs": self._store.summary(),
@@ -265,6 +276,16 @@ def _set_clipboard(text: str) -> bool:
         u32.CloseClipboard()
 
 
+def _window_handle(win, docker):
+    """Hand our native window handle to the docker (read on the UI thread)."""
+    try:
+        from System import Action
+        form = win.native
+        form.Invoke(Action(lambda: setattr(docker, "hwnd", int(form.Handle.ToInt64()))))
+    except Exception:
+        pass
+
+
 def _set_window_icon(win):
     """pywebview's WinForms backend has no icon option; set it on the native Form."""
     try:
@@ -288,8 +309,14 @@ def main():
     watcher.start()
     api = Api(store, watcher)
     win = webview.create_window("Drayano Nuzlocke Tracker", UI, js_api=api,
-                                width=1360, height=880, min_size=(980, 640), background_color="#1d1d1f")
+                                width=1360, height=880, min_size=(380, 480), background_color="#1d1d1f")
     win.events.shown += lambda: _set_window_icon(win)
+    if sys.platform == "win32" and "--selftest" not in sys.argv:
+        import dock
+        docker = dock.Docker(store)
+        api._docker = docker
+        win.events.shown += lambda: _window_handle(win, docker)
+        docker.start()
     func = None
     if "--selftest" in sys.argv:  # report what the page rendered, then quit (used to verify builds)
         def func():

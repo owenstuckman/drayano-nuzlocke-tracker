@@ -269,3 +269,32 @@ a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: 
 .t-Dark { background: #624d4e !important; } .t-Steel { background: #60a1b8 !important; } .t-Fairy { background: #ef70ef !important; }
 .t-none { background: #4a4a50 !important; }
 .foe-team { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+/* ---------- docked beside the emulator: compact team view */
+#miniBar { display: none; }
+body.mini #sidebar, body.mini .run-header, body.mini #tabs, body.mini .tab, body.mini #capHint { display: none !important; }
+body.mini #main { padding: 8px; margin: 0; }
+body.mini #miniBar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 2px 4px 8px; font-size: 12px; }
+body.mini .mb-cap { color: var(--yellow); }
+body.mini .panel { padding: 10px; margin-bottom: 10px; }
+body.mini .panel-title { margin-bottom: 8px; }
+body.mini .team { grid-template-columns: 1fr; gap: 6px; }
+body.mini .mon-card.detail { display: grid; grid-template-columns: 46px minmax(0, 1fr) minmax(0, 1.05fr); column-gap: 8px; row-gap: 1px;
+  text-align: left; padding: 6px 8px; align-items: start; }
+body.mini .mon-card.detail > * { grid-column: 2; }
+body.mini .mon-card.detail .sprite { grid-column: 1; grid-row: 1 / span 3; width: 46px; height: 46px; }
+body.mini .mon-card.detail .lvl { position: static; grid-column: 1; grid-row: 4; font-size: 8px; text-align: center; }
+body.mini .mon-card.detail .shiny { grid-column: 1; grid-row: 5; position: static; }
+body.mini .mon-card.detail .moves { grid-column: 3; grid-row: 1 / span 7; margin: 0; }
+body.mini .mon-card.detail .moves li { font-size: 11px; padding: 2px 6px; }
+body.mini .mon-card.detail .spec, body.mini .mon-card.detail .loc { display: none; }
+body.mini .mon-card.detail .types { justify-content: flex-start; margin: 2px 0; }
+body.mini .mon-card.detail .stats { grid-template-columns: repeat(3, 1fr); margin: 2px 0 0; }
+body.mini .mon-card.detail .st { font-size: 10px; padding: 0 4px; }
+body.mini .mon-card.empty-slot { display: none; }
+body.mini .caps .cap-chip { min-width: 70px; padding: 4px 6px; }
+body.mini .foe-team { grid-template-columns: 1fr; }
+body.mini { grid-template-columns: 1fr !important; min-width: 0 !important; }
+body.mini #liveNote, body.mini #team ~ .title-actions { display: none; }
+body.mini .panel-title .title-actions .btn { padding: 3px 7px; font-size: 10px; }
+body.mini .foe-head { flex-direction: column; align-items: flex-start; gap: 6px; }
+body.mini .foe-actions .btn { padding: 3px 7px; font-size: 10px; }
