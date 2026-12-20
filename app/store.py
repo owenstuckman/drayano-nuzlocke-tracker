@@ -9,6 +9,7 @@ import threading
 import time
 
 from saveparse import Save, guess_hack, load_save, location_name, all_locations
+import dex
 import gamedata
 import newrun
 
@@ -44,7 +45,7 @@ class Store:
             self.db["version"] = 2
             self.save()
 
-    BATTLE_KEYS = ("item", "ability", "nature", "moves", "evs", "ivs")
+    BATTLE_KEYS = ("item", "ability", "nature", "moves", "evs", "ivs", "stats")
 
     def _backfill_battle_info(self):
         """v2 added moves/items/etc. to parsed mons; fill them into older snapshots from the saves on disk."""
@@ -373,12 +374,12 @@ class Store:
         if not rs:
             return None
         latest = rs[-1]
-        if any("moves" not in m for m in latest["mons"]) and os.path.exists(latest["paths"][0]):
+        if any("moves" not in m or (m["where"] == "party" and "stats" not in m) for m in latest["mons"])                 and os.path.exists(latest["paths"][0]):
             try:  # snapshot predates battle info: read it from the save on disk
                 fresh = {m.key: m.to_dict() for m in load_save(latest["paths"][0]).all_mons()}
                 for m in latest["mons"]:
                     if m["key"] in fresh:
-                        m.update({k: fresh[m["key"]][k] for k in self.BATTLE_KEYS})
+                        m.update({k: fresh[m["key"]].get(k) for k in self.BATTLE_KEYS})
             except Exception:
                 pass
         gen = run["gen"]
@@ -443,6 +444,7 @@ class Store:
         encounters.sort(key=lambda e: e["order"])
         # ---- per-hack data: route order, possible encounters, level caps
         hack_id = run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"])
+        dx = dex.get(hack_id, run["game"])
         gd = gamedata.get(hack_id)
         badges = run.get("badges_override")
         badges = latest["badges"] if badges is None else badges
@@ -468,7 +470,7 @@ class Store:
         if gd:
             for c in gd.get("level_caps", []):
                 c = dict(c)
-                c["teams"] = [{**t, "mons": [{**m, "id": gamedata.species_id(m.get("species", ""))}
+                c["teams"] = [{**t, "mons": [dex.annotate_foe({**m, "id": gamedata.species_id(m.get("species", ""))}, dx)
                                              for m in t.get("mons", [])]} for t in c.get("teams", [])]
                 if c.get("kind") == "gym" and c.get("badge") is not None:
                     c["state"] = "beaten" if c["badge"] <= badges else "todo"
@@ -524,6 +526,9 @@ class Store:
             "snapshots": len(rs), "files": files,
             "team": sorted([m for m in mons.values() if m["where"] == "party"], key=lambda m: m["slot"]),
         }
+        if not light:
+            for m in view["team"]:
+                dex.annotate_own(m, dx)
         if light:
             view.pop("files")
             return view

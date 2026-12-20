@@ -148,6 +148,33 @@ function renderHeader(run) {
     : run.active ? "from the last in-game save" : "";
 }
 
+// ------------------------------------------------------------------ battle details (types, stats, moves)
+const NATURE_LIST = ["Hardy", "Lonely", "Brave", "Adamant", "Naughty", "Bold", "Docile", "Relaxed", "Impish", "Lax",
+  "Timid", "Hasty", "Serious", "Jolly", "Naive", "Modest", "Mild", "Quiet", "Bashful", "Rash", "Calm", "Gentle",
+  "Sassy", "Careful", "Quirky"];
+const NAT_STAT = [1, 2, 5, 3, 4]; // nature table order Atk Def Spe SpA SpD -> index in [HP Atk Def SpA SpD Spe]
+function natureMods(nature) {
+  const n = NATURE_LIST.indexOf(nature);
+  if (n < 0 || Math.floor(n / 5) === n % 5) return {};
+  return { [NAT_STAT[Math.floor(n / 5)]]: "up", [NAT_STAT[n % 5]]: "down" };
+}
+const typeChips = (types) => (types || []).map((t) => `<span class="tchip t-${esc(t)}">${esc(t)}</span>`).join("");
+function statsGrid(stats, nature) {
+  if (!stats || stats.length !== 6) return "";
+  const mods = natureMods(nature);
+  return `<div class="stats">${["HP", "Atk", "Def", "SpA", "SpD", "Spe"].map((n, i) =>
+    `<span class="st ${mods[i] || ""}" title="${mods[i] === "up" ? "+10% from nature" : mods[i] === "down" ? "−10% from nature" : ""}"><i>${n}</i><b>${stats[i]}</b></span>`).join("")}</div>`;
+}
+const CAT_ICON = { phys: "⚔", spec: "✦", status: "◇" };
+const CAT_NAME = { phys: "Physical", spec: "Special", status: "Status" };
+function movesList(m) {
+  const info = m.move_info && m.move_info.length ? m.move_info : (m.moves || []).map((name) => ({ name }));
+  if (!info.length) return "";
+  return `<ul class="moves">${info.map((mv) => `<li class="t-${esc(mv.type || "none")}" title="${esc([mv.type, CAT_NAME[mv.cat], mv.power ? mv.power + " power" : ""].filter(Boolean).join(" · "))}">
+      <span class="mv-name">${esc(clean(mv.name))}</span>
+      <span class="mv-pow">${mv.cat ? `<i>${CAT_ICON[mv.cat] || ""}</i>` : ""}${mv.power ? mv.power : mv.cat === "status" ? "" : "—"}</span></li>`).join("")}</ul>`;
+}
+
 function monCard(m, game, extra = "") {
   const pct = m.max_hp ? Math.round((m.hp / m.max_hp) * 100) : null;
   const hpCls = pct === null ? "" : pct <= 20 ? "low" : pct <= 50 ? "mid" : "";
@@ -158,6 +185,9 @@ function monCard(m, game, extra = "") {
     <div class="spec">${esc(m.species_name)}</div>
     ${pct !== null ? `<div class="hp ${hpCls}" title="${m.hp}/${m.max_hp} HP"><i style="width:${pct}%"></i></div>` : ""}
     <div class="loc">${esc(m.loc)}</div>
+    ${extra.includes("detail") ? `<div class="types">${typeChips(m.types)}</div>
+      <div class="sub">${[m.ability, m.nature, m.item ? `<span class="fm-item">${esc(clean(m.item))}</span>` : ""].filter(Boolean).map((x) => (String(x).startsWith("<") ? x : esc(x))).join(" · ")}</div>
+      ${statsGrid(m.stats, m.nature)}${movesList(m)}` : ""}
   </div>`;
 }
 
@@ -235,12 +265,13 @@ function renderFoe(run) {
     const img = fid ? `<img src="${SPR}versions/generation-vii/icons/${fid}.png" onerror="this.onerror=null;this.src='${SPR}${fid}.png'">`
       : `<span class="fm-prop" title="Not a real Pokémon species">?</span>`;
     const sub = [m.ability_note ? `<span title="${esc(m.ability_note)}">${esc(m.ability || "ability")} ?</span>` : m.ability, m.nature,
-      m.types ? m.types.join("/") : "", m.ivs != null && m.ivs !== 31 ? `${m.ivs} IVs` : ""].filter(Boolean);
+      m.custom && m.types ? m.types.join("/") : "", m.ivs != null && m.ivs !== 31 ? `${m.ivs} IVs` : ""].filter(Boolean);
     return `<div class="foe-mon${m.custom ? " prop" : ""}">
       <div class="fm-top">${img}
         <div><div class="fm-name">${esc(fullName(m.species, m.form))}</div><div class="fm-lv">Lv${over}${m.item ? ` · <span class="fm-item">${esc(clean(m.item))}</span>` : ""}</div></div></div>
+      <div class="types">${typeChips(m.types)}</div>
       <div class="fm-sub">${sub.map((x) => (x.startsWith("<span") ? x : esc(x))).join(" · ")}</div>
-      <ul class="fm-moves">${(m.moves || []).map((mv) => `<li>${esc(clean(mv))}</li>`).join("")}</ul>
+      ${statsGrid(m.stats, m.nature)}${movesList(m)}
     </div>`;
   }).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
   $("#foe").innerHTML = `<div class="foe-head">
@@ -271,7 +302,7 @@ function toast(msg) {
 }
 
 function renderTeam(run) {
-  const cards = run.team.map((m) => monCard(m, run.game));
+  const cards = run.team.map((m) => monCard(m, run.game, "detail"));
   while (cards.length < 6) cards.push('<div class="mon-card empty-slot"></div>');
   $("#team").innerHTML = cards.join("");
 }

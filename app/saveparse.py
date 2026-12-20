@@ -181,6 +181,7 @@ class Mon:
     moves: list = field(default_factory=list)
     evs: list = field(default_factory=list)   # HP Atk Def Spe SpA SpD
     ivs: list = field(default_factory=list)   # HP Atk Def Spe SpA SpD
+    stats: list = field(default_factory=list)  # party only: MaxHP Atk Def SpA SpD Spe (as shown in game)
 
     @property
     def key(self) -> str:
@@ -232,15 +233,17 @@ def parse_pkm(raw: bytes, gen: int, where: str, box=None, slot=None, box_name=""
     met_level = d[0x84] & 0x7F
     shiny = ((tid ^ sid ^ (pid >> 16) ^ (pid & 0xFFFF)) < 8)
     level = hp = max_hp = None
-    if len(d) >= 0x92:
+    stats = []
+    if len(d) >= 0x9C:
         level = d[0x8C]
-        hp, max_hp = struct.unpack_from("<HH", d, 0x8E)
+        hp, max_hp, atk, df, spe, spa, spd = struct.unpack_from("<7H", d, 0x8E)
+        stats = [max_hp, atk, df, spa, spd, spe]
     mon = Mon(pid=pid, species=species, species_name=species_name(species), nickname=nick,
               level=level or 0, met_location=met, met_location_name=location_name(gen, met),
               egg_location=egg, met_level=met_level, met_date=met_date, ball=ball,
               ot_name=ot, tid=tid, sid=sid, gender=gender, shiny=shiny, is_egg=is_egg,
               form=form, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot,
-              box_name=box_name)
+              box_name=box_name, stats=stats)
     nature = d[0x41] if gen == 5 and d[0x41] < 25 else pid % 25
     info = _battle_info(struct.unpack_from("<H", d, 0x0A)[0], d[0x15], nature,
                         struct.unpack_from("<4H", d, 0x28), d[0x18:0x1E], ivs)
@@ -492,15 +495,17 @@ def parse_pk3(raw: bytes, where, box=None, slot=None, box_name="") -> Mon | None
     ivs = struct.unpack_from("<I", sub["M"], 4)[0]
     tid, sid = otid & 0xFFFF, otid >> 16
     level = hp = max_hp = None
+    stats = []
     if len(raw) >= 100:
         level = raw[0x54]
-        hp, max_hp = struct.unpack_from("<HH", raw, 0x56)
+        hp, max_hp, atk, df, spe, spa, spd = struct.unpack_from("<7H", raw, 0x56)
+        stats = [max_hp, atk, df, spa, spd, spe]
     m = Mon(pid=pid, species=species, species_name=species_name(species), nickname=decode_g3(raw[8:18]),
             level=level or _level_from_exp(species, exp), met_location=met_loc,
             met_location_name=location_name(3, met_loc), egg_location=0, met_level=origins & 0x7F,
             met_date="", ball=origins >> 11 & 0xF, ot_name=decode_g3(raw[0x14:0x1B]), tid=tid, sid=sid,
             gender="", shiny=(tid ^ sid ^ (pid >> 16) ^ (pid & 0xFFFF)) < 8, is_egg=bool(ivs >> 30 & 1),
-            form=0, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot, box_name=box_name)
+            form=0, hp=hp, max_hp=max_hp, where=where, box=box, slot=slot, box_name=box_name, stats=stats)
     info = _battle_info(None, None, pid % 25, struct.unpack_from("<4H", sub["A"], 0), sub["E"][:6], ivs)
     for k, v in info.items():  # Gen 3 item/ability ids use different tables; left blank
         setattr(m, k, v)

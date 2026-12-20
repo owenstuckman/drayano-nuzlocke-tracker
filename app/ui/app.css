@@ -244,3 +244,28 @@ a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: 
 .icon-btn:hover { border-color: var(--yellow); color: var(--yellow); }
 .icon-btn.spin { animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
+/* ---------- battle details: types, stats, moves */
+.types { display: flex; gap: 3px; justify-content: center; flex-wrap: wrap; margin: 5px 0 3px; min-height: 16px; }
+.foe-mon .types { justify-content: flex-start; }
+.tchip { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .3px; padding: 2px 6px; border-radius: 4px; color: #fff; text-shadow: 0 1px 0 rgba(0,0,0,.35); }
+.mon-card .sub { font-size: 10px; color: var(--muted); margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 4px 0; }
+.st { display: flex; justify-content: space-between; background: #232326; border-radius: 4px; padding: 1px 5px; font-size: 11px; }
+.st i { font-style: normal; color: var(--muted); font-size: 10px; }
+.st b { font-weight: 700; }
+.st.up i, .st.up b { color: #ff8a80; }
+.st.down i, .st.down b { color: #82b1ff; }
+.moves { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 3px; text-align: left; }
+.moves li { display: flex; justify-content: space-between; align-items: center; gap: 6px; border-radius: 5px; padding: 3px 7px;
+  font-size: 12px; font-weight: 600; color: #fff; text-shadow: 0 1px 1px rgba(0,0,0,.5); background: #4a4a50; border-left: 4px solid rgba(0,0,0,.25); }
+.mv-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mv-pow { font-size: 11px; white-space: nowrap; opacity: .95; }
+.mv-pow i { font-style: normal; margin-right: 3px; opacity: .85; }
+.t-Normal { background: #9fa19f !important; } .t-Fire { background: #e62829 !important; } .t-Water { background: #2980ef !important; }
+.t-Electric { background: #d8a800 !important; } .t-Grass { background: #3fa129 !important; } .t-Ice { background: #3dcef3 !important; }
+.t-Fighting { background: #ff8000 !important; } .t-Poison { background: #9141cb !important; } .t-Ground { background: #915121 !important; }
+.t-Flying { background: #81b9ef !important; } .t-Psychic { background: #ef4179 !important; } .t-Bug { background: #91a119 !important; }
+.t-Rock { background: #afa981 !important; } .t-Ghost { background: #704170 !important; } .t-Dragon { background: #5060e1 !important; }
+.t-Dark { background: #624d4e !important; } .t-Steel { background: #60a1b8 !important; } .t-Fairy { background: #ef70ef !important; }
+.t-none { background: #4a4a50 !important; }
+.foe-team { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
