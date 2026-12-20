@@ -13,6 +13,7 @@ import webview  # noqa: E402
 from store import Store  # noqa: E402
 
 SAVE_EXT = (".sav", ".dsv")
+FULL_RESCAN_SECS = 60
 SKIP_DIRS = {"GitHub", "node_modules", ".git", "__pycache__", "venv", ".venv", "site-packages",
              "My Music", "My Pictures", "My Videos", "WindowsPowerShell"}
 BASE = getattr(sys, "_MEIPASS", os.path.dirname(os.path.abspath(__file__)))  # PyInstaller bundle or source
@@ -31,8 +32,9 @@ class Watcher(threading.Thread):
         self.last_scan = 0.0
         self.status = "starting"
         self.wake = threading.Event()
-        self.force = False
-        self.known_paths: list[str] = []  # next scan re-reads every save, not just changed ones
+        self.force = False  # next scan re-reads every save, not just changed ones
+        self.known_paths: list[str] = []
+        self.last_full = time.time()
 
     def find_saves(self):
         found = []
@@ -53,6 +55,9 @@ class Watcher(threading.Thread):
         while True:
             try:
                 now = time.time()
+                if now - self.last_full > FULL_RESCAN_SECS:  # once a minute: re-read every save by content
+                    self.force, self.last_full = True, now
+                    self.last_scan = 0
                 if now - self.last_scan > 30 or not self.known:
                     self.status = "scanning"
                     paths = self.find_saves()
@@ -63,7 +68,7 @@ class Watcher(threading.Thread):
                     self.known_paths = paths
                     with self.store.lock:
                         self.store.ingest_many(paths, force=force)
-                        if force or moved:  # live/won state can change without any save changing
+                        if moved:  # live/won state can change without any save changing
                             self.store.rev += 1
                     for p in paths:
                         try:

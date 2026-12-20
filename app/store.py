@@ -98,6 +98,16 @@ class Store:
         rec = self.db["files"].setdefault(path, {})
         rec.update({"mtime": st.st_mtime, "size": st.st_size, "run": run_id})
 
+    def _is_restart(self, path, snap) -> bool:
+        """The live save is byte-for-byte a save from a 'start' folder, but its run already went further."""
+        if not is_live_save(path):
+            return False
+        from_start = any(os.path.basename(os.path.dirname(p)).lower().startswith(newrun.START_NAMES)
+                         for p in snap.get("paths", []) if p != path)
+        later = any(o["run"] == snap["run"] and o["playtime"] > snap["playtime"] + 60
+                    for o in self.db["snapshots"].values())
+        return from_start and later
+
     def _add_snapshot(self, path: str, mtime: float, sav: Save) -> str:
         mons = [m.to_dict() for m in sav.all_mons()]
         sig = hashlib.sha1(json.dumps([sav.run_key, sav.playtime, sorted(m["key"] for m in mons),
@@ -105,6 +115,9 @@ class Store:
                                         for m in mons]]).encode()).hexdigest()[:16]
         snaps = self.db["snapshots"]
         pin = self.db["files"].get(path, {}).get("pin")  # set by "New run" on the live save
+        if not pin and sig in snaps and self._is_restart(path, snaps[sig]):
+            pin = "new"  # start save copied in by hand: same as pressing "New run"
+            self.db["runs"].get(snaps[sig]["run"], {}).pop("attempt", None)  # its number now belongs to the new run
         if pin == "new":  # restored start save: always a fresh snapshot for a fresh run
             sig = hashlib.sha1(f"{sig}-new-{time.time()}".encode()).hexdigest()[:16]
         elif pin and sig in snaps and snaps[sig]["run"] != pin:
@@ -224,19 +237,27 @@ class Store:
                 rec = self.db["files"].get(p)
                 if not force and rec and rec.get("mtime") == st.st_mtime and rec.get("size") == st.st_size:
                     continue
+                with open(p, "rb") as fh:
+                    digest = hashlib.sha1(fh.read()).hexdigest()
+                if rec and rec.get("sha") == digest and rec.get("size") == st.st_size:
+                    if rec.get("mtime") != st.st_mtime:  # touched but identical: just note the new mtime
+                        rec["mtime"] = st.st_mtime
+                    continue
                 sav = load_save(p)
             except Exception:
                 continue
             if sav is None:
                 self._set_file(p, st, None)
+                self.db["files"][p]["sha"] = digest
                 dirty = True
                 continue
-            parsed.append((sav.playtime, p, st, sav))
+            parsed.append((sav.playtime, p, st, sav, digest))
         parsed.sort(key=lambda t: t[0])
         with self.lock:
-            for _, p, st, sav in parsed:
+            for _, p, st, sav, digest in parsed:
                 rid = self._add_snapshot(p, st.st_mtime, sav)
                 self._set_file(p, st, rid)
+                self.db["files"][p]["sha"] = digest
             if parsed or dirty:
                 self.save()
         return len(parsed)
