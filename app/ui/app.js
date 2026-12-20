@@ -90,8 +90,10 @@ function renderSidebar() {
   const runs = state.runs.filter((r) => state.showHidden || !r.hidden);
   const card = (r) => {
     const live = Date.now() / 1000 - r.last_played < 900;
-    return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : "failed"}" data-id="${r.id}">
-      <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${!r.active ? '<span class="failed-tag">FAILED</span>' : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`}</div>
+    const tag = r.won && !r.active ? '<span class="won-tag">🏆 WON</span>' : !r.active ? '<span class="failed-tag">FAILED</span>'
+      : live ? '<span class="live-dot">● LIVE</span>' : `<span class="tiny">${ago(r.last_played)}</span>`;
+    return `<div class="run-card ${r.id === state.current ? "active" : ""} ${r.active ? "" : r.won ? "won" : "failed"}" data-id="${r.id}">
+      <div class="rc-top"><span class="rc-game">${esc(r.hack)}</span>${tag}</div>
       <div class="rc-name">${r.attempt ? `<span class="attempt-tag cur">#${r.attempt}</span>` : ""}${esc(r.custom_name || (r.attempt ? "Attempt " + r.attempt : r.trainer) + " · " + fmtDate(r.started))}</div>
       <div class="rc-meta"><span>${fmtTime(r.playtime)}</span><span>${r.badges} badges</span>
         <span class="alive-n">${r.alive_count} alive</span><span class="dead-n">${r.dead_count} dead</span>${r.hidden ? "<span>hidden</span>" : ""}
@@ -99,8 +101,10 @@ function renderSidebar() {
       <div class="rc-icons">${r.team.map((m) => `<img src="${iconUrl(m)}" ${fallback(m)} title="${esc(m.nickname)}">`).join("")}</div>
     </div>`;
   };
-  const cur = runs.filter((r) => r.active), failed = runs.filter((r) => !r.active);
+  const cur = runs.filter((r) => r.active), won = runs.filter((r) => !r.active && r.won),
+    failed = runs.filter((r) => !r.active && !r.won);
   $("#runList").innerHTML = (cur.length ? `<div class="group-h">Current runs</div>` + cur.map(card).join("") : "")
+    + (won.length ? `<div class="group-h won-h">Won runs (${won.length})</div>` + won.map(card).join("") : "")
     + (failed.length ? `<div class="group-h">Failed runs (${failed.length})</div>` + failed.map(card).join("") : "")
     || '<div class="muted tiny" style="padding:10px">No runs found yet.</div>';
 }
@@ -118,7 +122,8 @@ const defaultName = (run) => run.attempt ? `${run.hack} — Attempt ${run.attemp
 
 function renderHeader(run) {
   $("#rhGame").innerHTML = `${esc(run.hack)}  ·  ${esc(run.trainer)}  ·  TID ${String(run.tid).padStart(5, "0")} `
-    + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : '<span class="run-state bad">FAILED RUN</span>')
+    + (run.active ? '<span class="run-state ok">CURRENT RUN</span>' : run.won ? "" : '<span class="run-state bad">FAILED RUN</span>')
+    + (run.won ? '<span class="run-state won">🏆 WON</span>' : "")
     + (run.attempt ? `<span class="run-state att">ATTEMPT ${run.attempt}</span>` : "");
   $("#btnNewRun").hidden = !run.active;
   const nameEl = $("#rhName");
@@ -349,6 +354,13 @@ function renderEncounters(run) {
 
 // ------------------------------------------------------------------ events
 function bind() {
+  $("#btnRefresh").addEventListener("click", async () => {
+    const b = $("#btnRefresh");
+    b.classList.add("spin");
+    await api.rescan();
+    setTimeout(() => { b.classList.remove("spin"); refresh(true); }, 1500);
+    toast("Rescanning save folders…");
+  });
   $("#runList").addEventListener("click", (ev) => {
     const card = ev.target.closest(".run-card");
     if (card) selectRun(card.dataset.id);

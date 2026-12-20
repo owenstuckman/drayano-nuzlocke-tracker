@@ -236,3 +236,11 @@ a.doc { display: inline-block; max-width: 230px; white-space: nowrap; overflow: 
 .rnote { color: #9cc6ff; font-size: 12px; cursor: help; margin-left: 4px; }
 .fm-prop { width: 40px; height: 30px; display: grid; place-items: center; font-family: var(--pixel); color: var(--muted); border: 2px dashed #555; border-radius: 6px; }
 .foe-mon.prop { border-style: dashed; }
+.won-tag { font-family: var(--pixel); font-size: 8px; color: var(--yellow); }
+.run-card.won { border-color: #6b5a1c; }
+.run-state.won { background: #4a3d12; color: var(--yellow); }
+.group-h.won-h { color: var(--yellow); }
+.icon-btn { background: none; border: 2px solid #555; border-radius: 6px; color: var(--text); cursor: pointer; font-size: 12px; line-height: 1; padding: 2px 5px; margin-left: 6px; vertical-align: middle; }
+.icon-btn:hover { border-color: var(--yellow); color: var(--yellow); }
+.icon-btn.spin { animation: spin .8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }

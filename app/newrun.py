@@ -8,6 +8,7 @@ import time
 
 OLD_NAMES = ("old",)                      # folder name contains one of these -> archive folder
 START_NAMES = ("start", "base", "fresh")  # folder name contains one of these -> start-save folder
+WIN_NAMES = ("win", "victor", "beat", "champ", "hall of fame")  # folder of finished (won) runs
 EMULATORS = ("desmume", "melonds", "no$gba", "drastic", "mgba", "visualboyadvance", "vba")
 SAVE_EXT = (".sav", ".dsv")
 
@@ -33,12 +34,24 @@ def _start_save(start_dir: str | None, live_name: str) -> str | None:
     return max(saves, key=os.path.getmtime) if saves else None
 
 
+def _subdirs(folder: str, names) -> list[str]:
+    try:
+        return [os.path.join(folder, d) for d in sorted(os.listdir(folder))
+                if os.path.isdir(os.path.join(folder, d)) and any(n in d.lower() for n in names)]
+    except OSError:
+        return []
+
+
+def is_won_path(path: str) -> bool:
+    """Save sits in a 'winners' (or similar) folder."""
+    return any(n in os.path.basename(os.path.dirname(path)).lower() for n in WIN_NAMES)
+
+
 def attempt_number(live_path: str) -> int:
-    """Current attempt = archived saves in the 'old' folder + 1."""
-    old = _subdir(os.path.dirname(live_path), OLD_NAMES)
-    if not old:
-        return 1
-    return 1 + sum(1 for f in os.listdir(old) if f.lower().endswith(SAVE_EXT))
+    """Current attempt = earlier runs' saves (the 'old' folder plus any 'winners' folder) + 1."""
+    folder = os.path.dirname(live_path)
+    dirs = _subdirs(folder, OLD_NAMES)[:1] + _subdirs(folder, WIN_NAMES)
+    return 1 + sum(1 for d in dirs for f in os.listdir(d) if f.lower().endswith(SAVE_EXT))
 
 
 def running_emulators() -> list[str]:

@@ -31,6 +31,8 @@ class Watcher(threading.Thread):
         self.last_scan = 0.0
         self.status = "starting"
         self.wake = threading.Event()
+        self.force = False
+        self.known_paths: list[str] = []  # next scan re-reads every save, not just changed ones
 
     def find_saves(self):
         found = []
@@ -56,8 +58,13 @@ class Watcher(threading.Thread):
                     paths = self.find_saves()
                     self.known = {p: self.known.get(p, 0) for p in paths}
                     self.last_scan = now
-                    if self.store.ingest_many(paths):
-                        pass
+                    force, self.force = self.force, False
+                    moved = set(paths) != set(self.known_paths)
+                    self.known_paths = paths
+                    with self.store.lock:
+                        self.store.ingest_many(paths, force=force)
+                        if force or moved:  # live/won state can change without any save changing
+                            self.store.rev += 1
                     for p in paths:
                         try:
                             self.known[p] = os.stat(p).st_mtime
@@ -183,6 +190,7 @@ class Api:
         return True
 
     def rescan(self):
+        self._watcher.force = True
         self._watcher.last_scan = 0
         self._watcher.wake.set()
         return True

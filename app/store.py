@@ -214,7 +214,7 @@ class Store:
                 del self.db["snapshots"][s["id"]]
             later |= keys
 
-    def ingest_many(self, paths) -> int:
+    def ingest_many(self, paths, force: bool = False) -> int:
         """Parse many files, then add them oldest-playtime first so runs cluster cleanly."""
         parsed, dirty = [], False
         for p in paths:
@@ -222,7 +222,7 @@ class Store:
             try:
                 st = os.stat(p)
                 rec = self.db["files"].get(p)
-                if rec and rec.get("mtime") == st.st_mtime and rec.get("size") == st.st_size:
+                if not force and rec and rec.get("mtime") == st.st_mtime and rec.get("size") == st.st_size:
                     continue
                 sav = load_save(p)
             except Exception:
@@ -319,7 +319,7 @@ class Store:
                 v = self.run_view(run["id"], light=True)
                 if v:
                     out.append(v)
-            out.sort(key=lambda r: (r["active"], r["last_played"]), reverse=True)
+            out.sort(key=lambda r: (r["active"], r["won"], r["last_played"]), reverse=True)
             return out
 
     def run_view(self, run_id, light=False):
@@ -449,9 +449,13 @@ class Store:
         live_files = [p for p in files
                       if self.db["files"].get(p, {}).get("run") == run_id and os.path.exists(p)
                       and is_live_save(p)]
+        won_files = [p for p in files if self.db["files"].get(p, {}).get("run") == run_id
+                     and os.path.exists(p) and newrun.is_won_path(p)]
+        if live_files:  # remember the attempt number so it still shows once the run is over
+            run["attempt"] = newrun.attempt_number(live_files[0])
         view = {
-            "id": run_id, "active": bool(live_files),
-            "attempt": newrun.attempt_number(live_files[0]) if live_files else None, "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
+            "id": run_id, "active": bool(live_files), "won": bool(won_files),
+            "attempt": run.get("attempt"), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
             "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
             "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
             "badges": badges, "save_badges": latest["badges"], "playtime": latest["playtime"],
