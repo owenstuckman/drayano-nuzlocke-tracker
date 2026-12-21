@@ -602,16 +602,23 @@ class Store:
         # furthest point in the story the player has been: areas with a catch, and areas they've stood
         # in for a few seconds (a single read mid-warp can name a random map, so it has to hold)
         order = {gamedata.route_loc_key(r).lower(): i for i, r in reversed(list(enumerate(gd.get("routes", []))))} if gd else {}
+        caught_at = [order.get((r.get("loc") or "").lower(), -1) for r in rows if r.get("mon")]
+        caught_max = max(caught_at, default=-1)
+        # some places sit far from their real spot in the area list (e.g. Cliff Edge Gate, between
+        # Cianwood and Route 47, is listed with the postgame): only steps a little past your catches count
+        horizon = caught_max + 6
+        if run.get("reached_area", -1) > horizon:
+            run["reached_area"] = caught_max  # undo an earlier jump
         if here:
             seen = self._here_seen.get(run_id)
             now = time.time()
+            here_o = order.get(here["loc"].lower(), -1)
             if not seen or seen[0] != here["loc"]:
                 self._here_seen[run_id] = (here["loc"], now)
-            elif now - seen[1] >= 8 and order.get(here["loc"].lower(), -1) > run.get("reached_area", -1):
-                run["reached_area"] = order[here["loc"].lower()]
+            elif now - seen[1] >= 8 and run.get("reached_area", -1) < here_o <= horizon:
+                run["reached_area"] = here_o
                 self.save()
-        caught_at = [order.get((r.get("loc") or "").lower(), -1) for r in rows if r.get("mon")]
-        reached = max([run.get("reached_area", -1), *caught_at])
+        reached = max(run.get("reached_area", -1), caught_max)
         caps, next_cap = [], None
         if gd:
             for c in gd.get("level_caps", []):

@@ -528,25 +528,28 @@ function renderNext(run) {
   $("#nextPanel").hidden = !rows.length;
   if (!rows.length) return;
   const hereRow = run.here ? rows.find((e) => e.loc === run.here.loc) : null;
-  const cur = hereRow ? hereRow.story : (run.reached ?? -1);
+  // where you are in the story: the area you're standing in, unless it's listed far from where you really are
+  const base = run.reached ?? -1;
+  const cur = hereRow && Math.abs(hereRow.story - base) <= 6 ? hereRow.story : base;
   const fresh = (e) => (e.possible || []).filter((p) => p.species.some((s) => !s.dupe));
   // still open: never caught there (or only a dupe), and something new to catch
   const open = rows.filter((e) => (e.status === "none" || e.dupe_of) && fresh(e).length);
-  const nextEnc = open.find((e) => e.story >= cur);
   const behind = open.filter((e) => e.story < cur);
   const line = (label, body) => `<div class="nx"><span class="nx-l">${label}</span><span class="nx-b">${body}</span></div>`;
   let html = "";
-  if (nextEnc) {
-    const meths = fresh(nextEnc).map((p) => p.method);
-    const n = new Set(fresh(nextEnc).flatMap((p) => p.species.filter((s) => !s.dupe).map((s) => s.name))).size;
-    const isHere = hereRow && nextEnc === hereRow;
-    html += line("Encounter", `<b class="${isHere ? "nx-here" : ""}">${esc(nextEnc.name || nextEnc.loc)}</b>${isHere ? " · you're here" : ""}${nextEnc.dupe_of ? " · catch again (dupe)" : ""}
-      <span class="muted">· ${esc([...new Set(meths)].join(", "))} · ${n} new species</span>`);
+  // the next few areas with an encounter still open, in story order
+  const ahead = open.filter((e) => e.story >= cur).slice(0, 3);
+  if (ahead.length) {
+    html += ahead.map((e, k) => {
+      const meths = [...new Set(fresh(e).map((p) => p.method))];
+      const n = new Set(fresh(e).flatMap((p) => p.species.filter((s) => !s.dupe).map((s) => s.name))).size;
+      const isHere = hereRow && e === hereRow;
+      return line(k ? "" : "Encounters", `<b class="${isHere ? "nx-here" : ""}">${esc(e.name || e.loc)}</b>${isHere ? " · you're here" : ""}${e.dupe_of ? " · catch again (dupe)" : ""}
+        <span class="muted">· ${esc(meths.join(", "))} · ${n} new</span>`);
+    }).join("");
   } else {
-    html += line("Encounter", '<span class="muted">No open areas ahead</span>');
+    html += line("Encounters", '<span class="muted">No open areas ahead</span>');
   }
-  const nc = run.next_cap;
-  if (nc) html += line("Fight", `<b>${esc(nc.name)}</b>${nc.location ? ` · ${esc(nc.location)}` : ""} <span class="muted">· cap ${nc.level}</span>`);
   const it = (run.items || []).find((a) => a.order >= cur && !(run.here && a.area === run.here.loc));
   if (it) html += line("Items", `<b>${esc(it.area)}</b> <span class="muted">· ${esc(it.items.slice(0, 3).map((i) => i.name).join(", "))}${it.items.length > 3 ? ` +${it.items.length - 3}` : ""}</span>`);
   if (behind.length) html += line("Behind you", `<span class="muted">${esc(behind.slice(0, 4).map((e) => e.name || e.loc).join(", "))}${behind.length > 4 ? ` +${behind.length - 4} more` : ""} still open</span>`);
