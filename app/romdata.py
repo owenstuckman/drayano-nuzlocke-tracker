@@ -1,0 +1,179 @@
+"""Read battle data straight from the game's ROM (.nds), so types, base stats, moves and
+trainer parties match exactly what the hack does - not what a third-party calc assumes.
+
+Only reads; never modifies the ROM. Results are cached per ROM (size + mtime).
+"""
+from __future__ import annotations
+
+import json
+import os
+import struct
+
+CACHE_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke", "romdata")
+
+G4_TYPES = ["Normal", "Fighting", "Flying", "Poison", "Ground", "Rock", "Bug", "Ghost", "Steel", "???",
+            "Fire", "Water", "Grass", "Electric", "Psychic", "Ice", "Dragon", "Dark"]
+G5_TYPES = ["Normal", "Fighting", "Flying", "Poison", "Ground", "Rock", "Bug", "Ghost", "Steel",
+            "Fire", "Water", "Grass", "Electric", "Psychic", "Ice", "Dragon", "Dark"]
+
+# game code (header 0x0C, first 3 chars) -> NARC paths
+LAYOUTS = {
+    "IPK": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2),  # HG
+    "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2),  # SS
+    "CPU": dict(gen=4, personal="poketool/personal/pl_personal.narc", moves="poketool/waza/pl_waza_tbl.narc",
+                trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=2),     # Pt
+    "ADA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
+                trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=0),     # D
+    "APA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
+                trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=0),     # P
+    "IRB": dict(gen=5, personal="a/0/1/6", moves="a/0/2/1", trdata="a/0/9/2", trpoke="a/0/9/3", pad=0),  # B
+    "IRA": dict(gen=5, personal="a/0/1/6", moves="a/0/2/1", trdata="a/0/9/2", trpoke="a/0/9/3", pad=0),  # W
+    "IRE": dict(gen=5, personal="a/0/1/6", moves="a/0/2/1", trdata="a/0/9/1", trpoke="a/0/9/2", pad=0),  # B2
+    "IRD": dict(gen=5, personal="a/0/1/6", moves="a/0/2/1", trdata="a/0/9/1", trpoke="a/0/9/2", pad=0),  # W2
+}
+
+
+class NDS:
+    def __init__(self, path):
+        self.f = open(path, "rb")
+        h = self.f.read(0x200)
+        self.code = h[0x0C:0x10].decode("ascii", "replace")
+        self.fnt_off, self.fnt_size, self.fat_off, self.fat_size = struct.unpack_from("<4I", h, 0x40)
+        self.f.seek(self.fnt_off)
+        self.fnt = self.f.read(self.fnt_size)
+        self.f.seek(self.fat_off)
+        self.fat = self.f.read(self.fat_size)
+
+    def close(self):
+        self.f.close()
+
+    def _dir(self, dir_id):
+        sub, first, _ = struct.unpack_from("<IHH", self.fnt, (dir_id & 0xFFF) * 8)
+        i, fid = sub, first
+        while True:
+            n = self.fnt[i]
+            i += 1
+            if n == 0:
+                return
+            name = self.fnt[i:i + (n & 0x7F)].decode("latin-1")
+            i += n & 0x7F
+            if n & 0x80:
+                yield name, True, struct.unpack_from("<H", self.fnt, i)[0]
+                i += 2
+            else:
+                yield name, False, fid
+                fid += 1
+
+    def file(self, path) -> bytes | None:
+        d = 0xF000
+        parts = path.split("/")
+        for k, part in enumerate(parts):
+            for name, is_dir, ident in self._dir(d):
+                if name == part:
+                    if k == len(parts) - 1 and not is_dir:
+                        start, end = struct.unpack_from("<II", self.fat, ident * 8)
+                        self.f.seek(start)
+                        return self.f.read(end - start)
+                    if is_dir:
+                        d = ident
+                        break
+            else:
+                return None
+        return None
+
+
+def narc(data: bytes) -> list[bytes]:
+    if not data or data[:4] != b"NARC":
+        return []
+    off = struct.unpack_from("<H", data, 0x0C)[0]  # header size
+    assert data[off:off + 4] == b"BTAF"
+    btaf_size, count = struct.unpack_from("<IH", data, off + 4)
+    ents = [struct.unpack_from("<II", data, off + 12 + i * 8) for i in range(count)]
+    btnf = off + btaf_size
+    gmif = btnf + struct.unpack_from("<I", data, btnf + 4)[0]
+    base = gmif + 8
+    return [data[base + s:base + e] for s, e in ents]
+
+
+def read_rom(path: str) -> dict | None:
+    """{gen, code, species: [[types], [hp,at,df,sa,sd,sp]] by index, moves: [[type, power, cat]] by id,
+    trainers: [[(species, form, level), ...]] by trainer id}"""
+    rom = NDS(path)
+    try:
+        L = LAYOUTS.get(rom.code[:3])
+        if not L:
+            return None
+        gen = L["gen"]
+        types = G4_TYPES if gen == 4 else G5_TYPES
+        species = []
+        for e in narc(rom.file(L["personal"])):
+            if len(e) < 8:
+                species.append(None)
+                continue
+            hp, at, df, sp, sa, sd, t1, t2 = e[:8]
+            tt = [types[t1] if t1 < len(types) else "???"]
+            if t2 != t1 and t2 < len(types):
+                tt.append(types[t2])
+            species.append([tt, [hp, at, df, sa, sd, sp]])
+        moves = []
+        for e in narc(rom.file(L["moves"])):
+            if len(e) < 5:
+                moves.append(None)
+                continue
+            if gen == 4:
+                cat, power, t = e[2], e[3], e[4]
+                cat = ["phys", "spec", "status"][cat] if cat < 3 else "status"
+            else:
+                t, cat, power = e[0], e[2], e[3]
+                cat = ["status", "phys", "spec"][cat] if cat < 3 else "status"
+            moves.append([types[t] if t < len(types) else "???", power, cat])
+        trainers = []
+        tdata, tpoke = narc(rom.file(L["trdata"])), narc(rom.file(L["trpoke"]))
+        for td, tp in zip(tdata, tpoke):
+            if not td:
+                trainers.append([])
+                continue
+            flags, count = td[0], td[3]
+            size = 6 + (8 if flags & 1 else 0) + (2 if flags & 2 else 0) + L["pad"]
+            if gen == 5:
+                size = 8 + (2 if flags & 2 else 0) + (8 if flags & 1 else 0)
+            party = []
+            for i in range(count):
+                m = tp[i * size:(i + 1) * size]
+                if len(m) < 6:
+                    break
+                if gen == 4:
+                    lvl, sp = struct.unpack_from("<HH", m, 2)
+                    party.append((sp & 0x3FF, sp >> 10, lvl))
+                else:
+                    lvl, sp, form = m[2], struct.unpack_from("<H", m, 4)[0], struct.unpack_from("<H", m, 6)[0]
+                    party.append((sp, form, lvl))
+            trainers.append(party)
+        return {"gen": gen, "code": rom.code, "species": species, "moves": moves, "trainers": trainers}
+    finally:
+        rom.close()
+
+
+def load(path: str) -> dict | None:
+    """read_rom with a cache keyed on the ROM's size and mtime."""
+    try:
+        st = os.stat(path)
+    except OSError:
+        return None
+    key = f"{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
+    cpath = os.path.join(CACHE_DIR, "".join(c if c.isalnum() or c in ".-_" else "_" for c in key))
+    if os.path.exists(cpath):
+        try:
+            with open(cpath, encoding="utf-8") as f:
+                return json.load(f)
+        except (OSError, ValueError):
+            pass
+    try:
+        data = read_rom(path)
+    except Exception:
+        return None
+    if data:
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        with open(cpath, "w", encoding="utf-8") as f:
+            json.dump(data, f, separators=(",", ":"))
+    return data

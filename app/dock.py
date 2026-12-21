@@ -208,8 +208,12 @@ class Docker(threading.Thread):
         for h in (me, lh):
             if not h:
                 continue
-            if front and (not self._topmost(h) or self.on_top is not True):
-                _u32.SetWindowPos(h, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+            if front:
+                if self._below(h, emu) or not self._topmost(h) or self.on_top is not True:
+                    # NOTOPMOST first: re-asserting TOPMOST on a window that already has the bit can
+                    # leave it under the game after it was tucked behind another app
+                    _u32.SetWindowPos(h, HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+                    _u32.SetWindowPos(h, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
             elif not front and self.on_top is not False:
                 _u32.SetWindowPos(h, HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
                 fg = _u32.GetForegroundWindow()
@@ -276,6 +280,18 @@ class Docker(threading.Thread):
             emu = find_emulator_window()
             if emu:
                 _u32.SetForegroundWindow(emu)
+
+    @staticmethod
+    def _below(hwnd, other):
+        """Is hwnd somewhere under `other` in the z-order?"""
+        h = _u32.GetWindow(other, 2)  # GW_HWNDNEXT: walk down from the emulator
+        for _ in range(2000):
+            if not h:
+                return False
+            if h == hwnd:
+                return True
+            h = _u32.GetWindow(h, 2)
+        return False
 
     @staticmethod
     def _topmost(hwnd):

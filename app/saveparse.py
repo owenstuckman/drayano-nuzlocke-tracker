@@ -559,6 +559,33 @@ def parse_gen3(data: bytes) -> Save | None:
                 party=party, boxes=boxes, box_names=names)
 
 
+# Gen 4 event flags (PKHeX offsets in the general block); trainer "defeated" flags start at flag 1360.
+# Scripted fights (gym leaders, rivals, admins) don't set these - badges cover gyms.
+EVENT_FLAGS = {"DP": 0xFDC, "Pt": 0xFEC, "HGSS": 0x10C4}
+TRAINER_FLAG_START = 1360
+MAX_TRAINERS = 1000
+
+
+def g4_progress_general(gen: bytes, game: str) -> dict:
+    """Badges and defeated trainer ids from a Gen 4 general block."""
+    L = G4_LAYOUTS[game]
+    badges = bin(gen[L["badges"]]).count("1")
+    if game == "HGSS":
+        badges += bin(gen[L["badges"] + 5]).count("1")  # Kanto badges
+    base = EVENT_FLAGS[game] * 8 + TRAINER_FLAG_START
+    flags = gen[base // 8:(base + MAX_TRAINERS) // 8 + 1]
+    beaten = [i for i in range(MAX_TRAINERS) if (flags[(i + base % 8) // 8] >> ((i + base % 8) % 8)) & 1]
+    return {"game": game, "badges": badges, "beaten": beaten}
+
+
+def g4_progress(data: bytes) -> dict | None:
+    for game, L in G4_LAYOUTS.items():
+        g = _pick_block(data, L["gen_off"], L["gen_size"], L["foot"], L["cnt"])
+        if g is not None:
+            return g4_progress_general(data[g:g + L["gen_size"]], game)
+    return None
+
+
 def load_save(path: str) -> Save | None:
     with open(path, "rb") as f:
         data = f.read()

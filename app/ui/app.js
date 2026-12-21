@@ -208,14 +208,33 @@ function monCard(m, game, extra = "") {
   </div>`;
 }
 
+// rival teams depend on the starter you picked: pick that variant automatically
+const STARTER_LINES = [["Chikorita", "Bayleef", "Meganium"], ["Cyndaquil", "Quilava", "Typhlosion"], ["Totodile", "Croconaw", "Feraligatr"],
+  ["Turtwig", "Grotle", "Torterra"], ["Chimchar", "Monferno", "Infernape"], ["Piplup", "Prinplup", "Empoleon"],
+  ["Snivy", "Servine", "Serperior"], ["Tepig", "Pignite", "Emboar"], ["Oshawott", "Dewott", "Samurott"]];
+function myStarter(run) {
+  const have = new Set([...(run.team || []), ...(run.box || []), ...(run.grave || []).map((e) => e.mon).filter(Boolean)]
+    .map((m) => m.species_name));
+  const line = STARTER_LINES.find((l) => l.some((n) => have.has(n)));
+  return line ? line[0] : null;
+}
+function defaultVariant(run, c) {
+  const st = myStarter(run);
+  const i = st ? (c.teams || []).findIndex((t) => (t.label || "").includes(st)) : -1;
+  return i >= 0 ? i : 0;
+}
+
 function renderCaps(run) {
   $("#capsPanel").hidden = !run.level_caps.length;
   $("#capHint").textContent = run.badges !== run.save_badges ? `(badges set manually — save says ${run.save_badges})` : "click a battle to see the team";
+  const nextIdx = run.level_caps.findIndex((c) => c.state === "next");
+  if (state.capRun === run.id && nextIdx !== state.capNextSeen) state.capSel = null;  // progressed: jump to the new next fight
+  state.capNextSeen = nextIdx;
   if (state.capRun !== run.id || state.capSel === null || state.capSel >= run.level_caps.length) {
-    const nx = run.level_caps.findIndex((c) => c.state === "next");
+    const nx = nextIdx;
     state.capSel = nx >= 0 ? nx : Math.max(0, run.level_caps.findIndex((c) => c.state === "todo"));
-    state.capVar = 0;
     state.capRun = run.id;
+    state.capVar = run.level_caps[state.capSel] ? defaultVariant(run, run.level_caps[state.capSel]) : 0;
     var scroll = true;
   }
   $("#caps").innerHTML = run.level_caps.map((c, i) => `<div class="cap-chip ${c.state} ${c.kind || ""} ${i === state.capSel ? "sel" : ""}" data-i="${i}"
@@ -274,7 +293,7 @@ function renderFoe(run) {
   const teams = c.teams || [];
   const tabs = teams.length > 1 ? `<div class="foe-vars">${teams.map((v, i) =>
     `<button class="chip-btn ${i === Math.min(state.capVar, teams.length - 1) ? "on" : ""}" data-var="${i}">${esc(v.label || "Team " + (i + 1))}</button>`).join("")}</div>` : "";
-  const beat = c.kind === "gym" && c.badge != null
+  const beat = (c.kind === "gym" && c.badge != null) || c.key
     ? `<button class="btn small ghost" id="btnBeat">${c.state === "beaten" ? "Unmark beaten" : "Mark beaten"}</button>` : "";
   const cards = t ? t.mons.map(foeMonCard).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
   $("#foe").innerHTML = `<div class="foe-head">
@@ -312,18 +331,20 @@ function trainerRange(run) {
 async function loadTrainers(run) {
   const range = trainerRange(run);
   const q = $("#trSearch").value.trim();
-  const key = JSON.stringify([run.id, run.hack, range, q]);
+  const key = JSON.stringify([run.id, run.hack, range, q, run.badges, state.trShowBeaten, state.rev]);
   if (key === state.trKey) return;  // unchanged: keep the list (and what's expanded) as it is
   state.trKey = key;
   if (!range && !q) { $("#trList").innerHTML = ""; return; }
-  const list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q);
+  let list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q);
   if (key !== state.trKey) return;  // a newer request superseded this one
   state.trainers = list;
+  const beatenN = list.filter((t) => t.beaten).length;
+  if (!q && !state.trShowBeaten) list = list.filter((t) => !t.beaten);
   $("#trTitle").textContent = q ? `Trainers matching “${q}”` : `Trainers on the way · Lv ${range[0] + 1}–${range[1]}`;
-  $("#trCount").textContent = `${list.length}${list.length >= 150 ? "+" : ""}`;
+  $("#trCount").innerHTML = `${list.length} to go${beatenN ? ` · <a href="#" id="trToggle">${state.trShowBeaten ? "hide" : "show"} ${beatenN} beaten</a>` : ""}`;
   state.trOpen = state.trOpen || new Set();
-  $("#trList").innerHTML = list.length ? list.map((t) => `<div class="tr ${state.trOpen.has(t.id) ? "open" : ""}" data-tr="${t.id}">
-      <div class="tr-row"><span class="tr-lv">${t.ace}</span>
+  $("#trList").innerHTML = list.length ? list.map((t) => `<div class="tr ${state.trOpen.has(t.id) ? "open" : ""} ${t.beaten ? "beaten" : ""}" data-tr="${t.id}">
+      <div class="tr-row"><span class="tr-lv">${t.beaten ? "✓" : t.ace}</span>
         <span class="tr-name">${esc(t.name)}${t.loc ? ` <span class="muted">· ${esc(t.loc)}</span>` : ""}${t.double ? ' <span class="tr-dbl">double</span>' : ""}</span>
         <span class="tr-icons">${t.mons.map((m) => { const id = formId(m.species, m.form) || m.id; return id ? `<img src="${SPR}versions/generation-vii/icons/${id}.png" title="${esc(m.species)} Lv${m.level}" onerror="this.style.display='none'">` : ""; }).join("")}</span></div>
       <div class="tr-body">${state.trOpen.has(t.id) ? trainerBody(t) : ""}</div></div>`).join("")
@@ -488,7 +509,7 @@ function bind() {
   $("#caps").addEventListener("click", (ev) => {
     const c = ev.target.closest(".cap-chip");
     if (!c) return;
-    state.capSel = +c.dataset.i; state.capVar = 0;
+    state.capSel = +c.dataset.i; state.capVar = defaultVariant(state.run, state.run.level_caps[state.capSel]);
     renderCaps(state.run);
   });
   const search = $("#trSearch");
@@ -503,6 +524,13 @@ function bind() {
   $("#trSearch").addEventListener("input", () => {
     clearTimeout(state.trT);
     state.trT = setTimeout(() => state.run && loadTrainers(state.run), 250);
+  });
+  $("#trCount").addEventListener("click", (ev) => {
+    if (!ev.target.closest("#trToggle")) return;
+    ev.preventDefault();
+    state.trShowBeaten = !state.trShowBeaten;
+    state.trKey = null;
+    loadTrainers(state.run);
   });
   $("#trList").addEventListener("click", (ev) => {
     const cp = ev.target.closest("[data-copytr]");
@@ -524,9 +552,14 @@ function bind() {
     if (ev.target.closest("#btnCopyFoe")) return copyText(`=== [${sdGen(run)}] ${c.name} ===\n\n` + foeTeamText(t), `${c.name}'s team`);
     if (ev.target.closest("#btnCopyBoth")) return copyText(`=== [${sdGen(run)}] My Team ===\n\n${myTeamText(run)}\n\n=== [${sdGen(run)}] ${c.name} ===\n\n${foeTeamText(t)}`, "both teams");
     if (ev.target.closest("#btnBeat")) {
-      const b = c.badge;
-      const nb = c.state === "beaten" ? b - 1 : b;
-      await api.update_run(state.current, { badges_override: nb === run.save_badges ? null : nb });
+      if (c.kind === "gym" && c.badge != null) {
+        const nb = c.state === "beaten" ? c.badge - 1 : c.badge;
+        await api.update_run(state.current, { badges_override: nb === run.save_badges ? null : nb });
+      } else {  // rivals and admins: the game keeps no flag we can read, so remember it here
+        const marked = new Set(run.caps_beaten || []);
+        c.state === "beaten" ? marked.delete(c.key) : marked.add(c.key);
+        await api.update_run(state.current, { caps_beaten: [...marked] });
+      }
       refresh(true);
     }
   });

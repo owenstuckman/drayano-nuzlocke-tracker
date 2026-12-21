@@ -8,7 +8,8 @@ import re
 import threading
 import time
 
-from saveparse import Save, guess_hack, load_save, location_name, all_locations
+import romdata
+from saveparse import Save, g4_progress, guess_hack, load_save, location_name, all_locations
 import dex
 import gamedata
 import newrun
@@ -33,7 +34,8 @@ class Store:
         self.path = path
         self.lock = threading.RLock()
         self.rev = 0
-        self.live = {}  # run id -> {"party": [mon dicts], "playtime": s, "time": t} read from emulator RAM
+        self.live = {}
+        self._prog_cache = {}  # run id -> {"party": [mon dicts], "playtime": s, "time": t} read from emulator RAM
         os.makedirs(os.path.dirname(path), exist_ok=True)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
@@ -294,14 +296,16 @@ class Store:
         return p
 
     # ------------------------------------------------------------ edits
-    def set_live(self, run_id, party, playtime, boxes=None):
+    def set_live(self, run_id, party, playtime, boxes=None, progress=None):
         """Record the party (and PC, when readable) from emulator RAM; bump rev only on visible changes."""
         with self.lock:
             old = self.live.get(run_id)
             sig = [(m["key"], m["level"], m["hp"], m["max_hp"], m["species"], m["moves"], m["item"]) for m in party]
             sig += [(m["key"], m["box"], m["slot"], m["level"], m["species"]) for m in boxes or []]
+            sig.append(json.dumps(progress, sort_keys=True))
             changed = not old or old["sig"] != sig or time.time() - old["time"] > LIVE_TTL
-            self.live[run_id] = {"party": party, "boxes": boxes, "playtime": playtime, "time": time.time(), "sig": sig}
+            self.live[run_id] = {"party": party, "boxes": boxes, "progress": progress, "playtime": playtime,
+                                 "time": time.time(), "sig": sig}
             if changed:
                 self.rev += 1
 
@@ -346,7 +350,7 @@ class Store:
     def update_run(self, run_id, **fields):
         with self.lock:
             run = self.db["runs"][run_id]
-            for k in ("name", "hack", "hidden", "hack_id", "badges_override"):
+            for k in ("name", "hack", "hidden", "hack_id", "badges_override", "caps_beaten"):
                 if k in fields:
                     run[k] = fields[k]
             self.save()
@@ -366,14 +370,60 @@ class Store:
             out.sort(key=lambda r: (r["active"], r["won"], r["last_played"]), reverse=True)
             return out
 
+    def _rom_path(self, run_id):
+        """The ROM next to this run's live save, if any."""
+        for p, rec in self.db["files"].items():
+            if rec.get("run") == run_id and is_live_save(p):
+                d = os.path.dirname(p)
+                try:
+                    roms = [f for f in os.listdir(d) if f.lower().endswith(".nds")]
+                except OSError:
+                    continue
+                if roms:
+                    stem = os.path.splitext(os.path.basename(p))[0].lower()
+                    roms.sort(key=lambda f: os.path.splitext(f)[0].lower() != stem)
+                    return os.path.join(d, roms[0])
+        return None
+
+    def _dex(self, run_id):
+        """Hack dex, corrected with the ROM's own types/stats/moves when the ROM is available."""
+        run = self.db["runs"][run_id]
+        dx = dex.get(run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"]), run["game"])
+        rp = self._rom_path(run_id)
+        if not dx or not rp:
+            return dx
+        rom = romdata.load(rp)
+        return dex.with_rom(dx, rom, f"{dx.get('source')}|{rp}|{os.path.getmtime(rp)}")
+
+    def _progress(self, run_id, latest_path=None):
+        """{badges, beaten trainer ids} from the running game, else from the newest save on disk."""
+        live = self.live.get(run_id)
+        if live and live.get("progress") and time.time() - live["time"] < LIVE_TTL:
+            return live["progress"]
+        if not latest_path or not os.path.exists(latest_path):
+            return None
+        key = (latest_path, os.path.getmtime(latest_path))
+        if self._prog_cache.get(run_id, (None,))[0] != key:
+            try:
+                with open(latest_path, "rb") as f:
+                    prog = g4_progress(f.read()[:0x80000])
+            except Exception:
+                prog = None
+            self._prog_cache[run_id] = (key, prog)
+        return self._prog_cache[run_id][1]
+
     def trainers(self, run_id, lo=0, hi=999, query=""):
         """Every trainer whose strongest mon is in (lo, hi], or matching a search, with battle details."""
         run = self.db["runs"].get(run_id)
         if not run:
             return []
-        dx = dex.get(run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"]), run["game"])
+        dx = self._dex(run_id)
         if not dx:
             return []
+        snaps = [s for s in self.db["snapshots"].values() if s["run"] == run_id]
+        latest = max(snaps, key=lambda s: (s["playtime"], s["mtime"])) if snaps else None
+        prog = self._progress(run_id, latest["paths"][0] if latest else None)
+        beaten = set(prog["beaten"]) if prog else set()
         q = (query or "").strip().lower()
         out = []
         for t in dx.get("trainers", []):
@@ -382,7 +432,7 @@ class Store:
                     continue
             elif not lo < t["ace"] <= hi:
                 continue
-            out.append({**t, "mons": [dex.annotate_foe({**m, "id": gamedata.species_id(m["species"])}, dx)
+            out.append({**t, "beaten": t["id"] in beaten, "mons": [dex.annotate_foe({**m, "id": gamedata.species_id(m["species"])}, dx)
                                       for m in t["mons"]]})
             if len(out) >= 150:
                 break
@@ -470,10 +520,13 @@ class Store:
         encounters.sort(key=lambda e: e["order"])
         # ---- per-hack data: route order, possible encounters, level caps
         hack_id = run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"])
-        dx = dex.get(hack_id, run["game"])
+        dx = self._dex(run_id)
         gd = gamedata.get(hack_id)
+        prog = self._progress(run_id, latest["paths"][0])
+        save_badges = prog["badges"] if prog else latest["badges"]  # live badges when the game is running
         badges = run.get("badges_override")
-        badges = latest["badges"] if badges is None else badges
+        badges = save_badges if badges is None else badges
+        marked = set(run.get("caps_beaten") or [])
         rows = encounters
         if gd and not light:
             by_loc = {}
@@ -500,16 +553,17 @@ class Store:
                                              for m in t.get("mons", [])]} for t in c.get("teams", [])]
                 if c.get("kind") == "gym" and c.get("badge") is not None:
                     c["state"] = "beaten" if c["badge"] <= badges else "todo"
-                else:
-                    c["state"] = "todo"
+                else:  # rivals/admins don't set trainer flags: marked by hand, or implied by a later badge
+                    c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked else "todo"
+                c["key"] = f"{c['name']}|{c['level']}"
                 caps.append(c)
             # bosses before the last beaten gym count as beaten
             last = max((i for i, c in enumerate(caps) if c["state"] == "beaten"), default=-1)
             for i, c in enumerate(caps):
                 if i < last:
                     c["state"] = "beaten"
-            # the cap that matters is the next gym (or E4/Champion once gyms are done)
-            nxt = next((c for c in caps if c["state"] == "todo" and c.get("kind") == "gym"), None)                 or next((c for c in caps if c["state"] == "todo" and c.get("kind") in ("e4", "champion")), None)
+            # the next fight is the first one not yet beaten, whatever kind it is
+            nxt = next((c for c in caps if c["state"] == "todo"), None)
             if nxt:
                 nxt["state"] = "next"
                 next_cap = {"name": nxt["name"], "level": nxt["level"], "kind": nxt.get("kind")}
@@ -542,7 +596,7 @@ class Store:
             "attempt": run.get("attempt"), "live_file": live_files[0] if live_files else "", "name": run["name"] or f"{run['hack']} · {run['trainer']}",
             "custom_name": run["name"], "hack": run["hack"], "game": run["game"], "gen": gen,
             "trainer": run["trainer"], "tid": run["tid"], "hidden": run.get("hidden", False),
-            "badges": badges, "save_badges": latest["badges"],
+            "badges": badges, "save_badges": save_badges, "caps_beaten": sorted(marked),
             "playtime": max(latest["playtime"], live["playtime"]) if is_live else latest["playtime"],
             "live": is_live, "save_playtime": latest["playtime"],
             "hack_id": hack_id or "", "next_cap": next_cap,

@@ -331,3 +331,6 @@ body.mini #miniBoxWrap { display: block; margin-top: 10px; }
 .mb-mon { position: relative; background: var(--panel-2); border: 2px solid #3a3a3e; border-radius: 6px; height: 40px; display: grid; place-items: center; }
 .mb-mon img { width: 40px; height: 30px; object-fit: contain; image-rendering: pixelated; }
 .mb-mon span { position: absolute; right: 3px; bottom: 0; font-size: 9px; color: var(--muted); }
+.tr.beaten { opacity: .5; }
+.tr.beaten .tr-lv { color: var(--green, #6c6); }
+#trCount a { color: var(--muted); }

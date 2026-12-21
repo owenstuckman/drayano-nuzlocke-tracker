@@ -83,3 +83,37 @@ def annotate_foe(mon: dict, dex) -> dict:
         mon["stats"] = calc_stats(sp[2], mon.get("level") or 1, mon.get("nature"),
                                   mon.get("ivs") if mon.get("ivs") is not None else 31)
     return mon
+
+
+_rom_cache: dict = {}
+
+
+def with_rom(dx: dict | None, rom: dict | None, key: str) -> dict | None:
+    """The hack's dex with types, base stats and move type/power/category replaced by what the
+    ROM itself says (Dynamic Calc sometimes carries modern data, e.g. Fairy types in Gen 4)."""
+    if not dx or not rom:
+        return dx
+    if key in _rom_cache:
+        return _rom_cache[key]
+    import gamedata
+    from saveparse import MOVES
+    sp, mv = rom.get("species") or [], rom.get("moves") or []
+    # sanity check the ROM read before trusting it: Bulbasaur is Grass/Poison 45/49/49 everywhere
+    if len(sp) < 494 or not sp[1] or sp[1][0] != ["Grass", "Poison"] or sp[1][1][:3] != [45, 49, 49]:
+        _rom_cache[key] = dx
+        return dx
+    poks = dict(dx["poks"])
+    for k, (name, types, base) in dx["poks"].items():
+        sid = gamedata.species_id(name)
+        if 0 < sid < len(sp) and sp[sid] and _norm(name) == _norm(gamedata.species_name(sid) if hasattr(gamedata, "species_name") else name):
+            types_rom = [t for t in sp[sid][0] if t != "???"] or types
+            poks[k] = [name, types_rom, sp[sid][1]]
+    move_ids = {_norm(n): i for i, n in enumerate(MOVES) if n}
+    moves = dict(dx["moves"])
+    for k, (name, t, power, cat) in dx["moves"].items():
+        i = move_ids.get(k)
+        if i and i < len(mv) and mv[i] and mv[i][0] != "???":
+            moves[k] = [name, mv[i][0], mv[i][1], {"phys": "Ph", "spec": "Sp", "status": "St"}[mv[i][2]]]
+    out = {**dx, "poks": poks, "moves": moves}
+    _rom_cache[key] = out
+    return out

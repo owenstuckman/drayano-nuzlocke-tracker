@@ -75,7 +75,8 @@ class Watcher(threading.Thread):
                         party, playtime = got
                         boxes = self.live.read_boxes(data, gen)
                         self.store.set_live(rid, [m.to_dict() for m in party], playtime,
-                                            None if boxes is None else [m.to_dict() for m in boxes])
+                                            None if boxes is None else [m.to_dict() for m in boxes],
+                                            self.live.read_progress(data, gen))
                         return
         except Exception as e:
             self.status = f"live read error: {e}"

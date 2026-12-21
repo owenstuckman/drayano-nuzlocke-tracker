@@ -14,7 +14,7 @@ import sys
 import time
 from ctypes import wintypes
 
-from saveparse import G4_LAYOUTS, _pick_block, decode_g4, parse_pkm
+from saveparse import G4_LAYOUTS, _pick_block, decode_g4, g4_progress_general, parse_pkm
 
 EMULATORS = ("melonds.exe", "desmume.exe", "desmume-vs2019-x64.exe", "nocashgba.exe", "no$gba.exe")
 
@@ -183,6 +183,29 @@ class LiveReader:
             return None
         self.last_scan[anchor] = now
         return self._scan(anchor, d_party, d_time, fmt)
+
+    def read_progress(self, save_bytes: bytes, gen: int):
+        """Live badges + defeated trainers (Gen 4), for a game we're already locked onto."""
+        if gen != 4:
+            return None
+        a = save_anchor(save_bytes, gen)
+        cached = a and self.cache.get(a[0])
+        if not cached:
+            return None
+        for game, L in G4_LAYOUTS.items():
+            if _pick_block(save_bytes, L["gen_off"], L["gen_size"], L["foot"], L["cnt"]) is None:
+                continue
+            p = _Proc(cached[0])
+            if not p.h:
+                return None
+            try:
+                gen_block = p.read(cached[1] - L["name"], L["gen_size"])
+            finally:
+                p.close()
+            if not gen_block or len(gen_block) != L["gen_size"]:
+                return None
+            return g4_progress_general(gen_block, game)
+        return None
 
     def read_boxes(self, save_bytes: bytes, gen: int):
         """Live PC boxes (list of Mon) for a game we're already locked onto, or None.
