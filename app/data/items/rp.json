@@ -1,0 +1,2376 @@
+{
+ "source": "Drayano, 'Item Changes' v1.3.0 (Renegade Platinum docs)",
+ "general": [],
+ "areas": [
+  {
+   "area": "Twinleaf Town",
+   "items": [
+    {
+     "name": "Bicycle",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from Mom"
+    }
+   ],
+   "at": "Twinleaf Town"
+  },
+  {
+   "area": "Sandgem Town",
+   "items": [
+    {
+     "name": "Poké Radar",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from Rowan"
+    }
+   ],
+   "at": "Sandgem Town"
+  },
+  {
+   "area": "Lake Verity",
+   "items": [
+    {
+     "name": "TM38 Fire Blast",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Lake Verity"
+  },
+  {
+   "area": "Route 204",
+   "items": [
+    {
+     "name": "Miracle Seed",
+     "kind": "item",
+     "buy": false,
+     "how": "North"
+    },
+    {
+     "name": "Sea Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM09 Bullet Seed",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, North"
+    }
+   ],
+   "at": "Route 204"
+  },
+  {
+   "area": "Jubilife City",
+   "items": [
+    {
+     "name": "Quick Claw",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Scope Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM10 Hidden Power",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM42 Facade",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Jubilife City"
+  },
+  {
+   "area": "Ravaged Path",
+   "items": [
+    {
+     "name": "Expert Belt",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Luck Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM39 Rock Tomb",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM71 Stone Edge",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Ravaged Path"
+  },
+  {
+   "area": "Route 203",
+   "items": [
+    {
+     "name": "Exp. Share",
+     "kind": "key",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Silk Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Soothe Bell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM58 Endure",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 203"
+  },
+  {
+   "area": "Oreburgh City",
+   "items": [
+    {
+     "name": "Oval Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Soul Dew",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Oreburgh City"
+  },
+  {
+   "area": "Oreburgh Gym",
+   "items": [
+    {
+     "name": "TM76 Stealth Rock",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Roark"
+    }
+   ],
+   "at": "Oreburgh City"
+  },
+  {
+   "area": "Oreburgh Gate",
+   "items": [
+    {
+     "name": "Light Clay",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM01 Focus Punch",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM31 Brick Break",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM70 Flash",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Oreburgh Gate"
+  },
+  {
+   "area": "Route 207",
+   "items": [
+    {
+     "name": "Hard Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Metal Coat",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "VS Seeker",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from Dawn/Lucas"
+    }
+   ],
+   "at": "Route 207"
+  },
+  {
+   "area": "Oreburgh Mine",
+   "items": [
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Ice Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Muscle Band",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Oreburgh Mine"
+  },
+  {
+   "area": "Valley Windworks",
+   "items": [
+    {
+     "name": "Magnet",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM24 Thunderbolt",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM34 Shock Wave",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Valley Windworks"
+  },
+  {
+   "area": "Floaroma Town",
+   "items": [
+    {
+     "name": "Deep Sea Scale",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Deep Sea Tooth",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Light Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Lucky Punch",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Metal Powder",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Quick Powder",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Stick",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thick Club",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM40 Aerial Ace",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "Gracidea",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "Sprayduck",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Floaroma Town"
+  },
+  {
+   "area": "Floaroma Meadow",
+   "items": [
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Miracle Seed",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "White Herb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Floaroma Meadow"
+  },
+  {
+   "area": "Route 205",
+   "items": [
+    {
+     "name": "Destiny Knot",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM08 Bulk Up",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, South"
+    }
+   ],
+   "at": "Route 205"
+  },
+  {
+   "area": "Eterna Forest",
+   "items": [
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Moss Rock"
+    },
+    {
+     "name": "Silver Powder",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM27 Return",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Cheryl"
+    }
+   ],
+   "at": "Eterna Forest"
+  },
+  {
+   "area": "Eterna Forest Outside",
+   "items": [
+    {
+     "name": "TM78 Captivate",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM82 Sleep Talk",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Eterna Forest"
+  },
+  {
+   "area": "Old Chateau",
+   "items": [
+    {
+     "name": "Spell Tag",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM65 Shadow Claw",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM90 Substitute",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Old Chateau"
+  },
+  {
+   "area": "Eterna City",
+   "items": [
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Gift from Bike Shop Owner"
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM28 Dig",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM46 Thief",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM54 False Swipe",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM67 Recycle",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM80 Rock Slide",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Eterna City"
+  },
+  {
+   "area": "Eterna Gym",
+   "items": [
+    {
+     "name": "TM86 Grass Knot",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Gardenia"
+    }
+   ],
+   "at": "Eterna City"
+  },
+  {
+   "area": "Eterna Galactic Building",
+   "items": [
+    {
+     "name": "Wise Glasses",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM16 Light Screen",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM33 Reflect",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "T.G. Eterna Bldg"
+  },
+  {
+   "area": "Eterna Galactic Bldg",
+   "items": [
+    {
+     "name": "TM73 Thunder Wave",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "T.G. Eterna Bldg"
+  },
+  {
+   "area": "Route 211",
+   "items": [
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "East"
+    },
+    {
+     "name": "Red Flute",
+     "kind": "item",
+     "buy": false,
+     "how": "East"
+    },
+    {
+     "name": "TM12 Taunt",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, West"
+    },
+    {
+     "name": "TM77 Psych Up",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 211"
+  },
+  {
+   "area": "Mt. Coronet",
+   "items": [
+    {
+     "name": "Adamant Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Black Flute",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Bright Powder",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Lustrous Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Route 211 entrance"
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Prism Scale",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Soft Sand",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "TM02 Dragon Claw",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM69 Rock Polish",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Mt. Coronet"
+  },
+  {
+   "area": "Route 216",
+   "items": [
+    {
+     "name": "Blue Flute",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Ice Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Mental Herb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM13 Ice Beam",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 216"
+  },
+  {
+   "area": "Route 206",
+   "items": [
+    {
+     "name": "Poison Barb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM74 Gyro Ball",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 206"
+  },
+  {
+   "area": "Wayward Cave",
+   "items": [
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Focus Band",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Grip Claw",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "King's Rock",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM32 Double Team",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM85 Dazzling Gleam",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Mira"
+    }
+   ],
+   "at": "Wayward Cave"
+  },
+  {
+   "area": "Amity Square",
+   "items": [
+    {
+     "name": "Amulet Coin",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Metronome",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM43 Secret Power",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM45 Attract",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 208"
+  },
+  {
+   "area": "Hearthome City",
+   "items": [
+    {
+     "name": "Shell Bell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Shiny Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Up-Grade",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM30 Shadow Ball",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Fantina"
+    },
+    {
+     "name": "TM44 Rest",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM55 Scald",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 208"
+  },
+  {
+   "area": "Route 208",
+   "items": [
+    {
+     "name": "TM75 Swords Dance",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM81 X-Scissor",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Aaron"
+    }
+   ],
+   "at": "Route 208"
+  },
+  {
+   "area": "Route 212",
+   "items": [
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "South) (Hidden"
+    },
+    {
+     "name": "Rose Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM06 Toxic",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, South"
+    },
+    {
+     "name": "TM11 Sunny Day",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, North"
+    },
+    {
+     "name": "TM20 Safeguard",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, North"
+    },
+    {
+     "name": "TM62 Bug Buzz",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, South"
+    },
+    {
+     "name": "TM84 Poison Jab",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, South"
+    }
+   ],
+   "at": "Route 212"
+  },
+  {
+   "area": "Lost Tower",
+   "items": [
+    {
+     "name": "Cleanse Tag",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Oval Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM61 Will-O-Wisp",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 209"
+  },
+  {
+   "area": "Route 209",
+   "items": [
+    {
+     "name": "Twisted Spoon",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM19 Giga Drain",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM47 Steel Wing",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "Good Rod",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 209"
+  },
+  {
+   "area": "Solaceon Ruins",
+   "items": [
+    {
+     "name": "Choice Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Odd Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "TM04 Calm Mind",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Solaceon Ruins"
+  },
+  {
+   "area": "Solaceon Town",
+   "items": [
+    {
+     "name": "Power Anklet",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Power Band",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Power Belt",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Power Bracer",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Power Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Power Weight",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM29 Psychic",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Lucian"
+    }
+   ],
+   "at": "Solaceon Ruins"
+  },
+  {
+   "area": "Route 210",
+   "items": [
+    {
+     "name": "Life Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "South"
+    },
+    {
+     "name": "Shiny Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "North) (Hidden"
+    },
+    {
+     "name": "Smoke Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Wave Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "North"
+    },
+    {
+     "name": "Yellow Flute",
+     "kind": "item",
+     "buy": false,
+     "how": "North"
+    },
+    {
+     "name": "TM22 Solar Beam",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM51 Roost",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC, South"
+    },
+    {
+     "name": "TM88 Hurricane",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground, North"
+    }
+   ],
+   "at": "Route 210"
+  },
+  {
+   "area": "Route 215",
+   "items": [
+    {
+     "name": "Black Glasses",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Razor Fang",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM66 Payback",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM83 Hyper Voice",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Veilstone Dept. Store",
+   "items": [
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Everstone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Ice Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Oval Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Shiny Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Sticky Barb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Veilstone Game Corner Prize",
+   "items": [
+    {
+     "name": "Deep Sea Scale",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Deep Sea Tooth",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Expert Belt",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Flame Orb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Focus Sash",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "King's Rock",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Leftovers",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Life Orb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Light Clay",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Mental Herb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Metal Coat",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Metronome",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Muscle Band",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Power Herb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Toxic Orb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "White Herb",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Wide Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Wise Glasses",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Zoom Lens",
+     "kind": "item",
+     "buy": true,
+     "how": "Buyable"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Veilstone City",
+   "items": [
+    {
+     "name": "Dragon Scale",
+     "kind": "evo",
+     "buy": false,
+     "how": "NPC in Pokémon Center"
+    },
+    {
+     "name": "Dubious Disc",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Full Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM63 Embargo",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM79 Dark Pulse",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "Coin Case",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Galactic Warehouse",
+   "items": [
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM49 Snatch",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Veilstone Gym",
+   "items": [
+    {
+     "name": "TM60 Drain Punch",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Maylene"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Game Corner",
+   "items": [
+    {
+     "name": "TM64 Explosion",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 215"
+  },
+  {
+   "area": "Route 214",
+   "items": [
+    {
+     "name": "Big Root",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Choice Band",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Heat Rock",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Razor Fang",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    }
+   ],
+   "at": "Route 214"
+  },
+  {
+   "area": "Maniac Tunnel",
+   "items": [
+    {
+     "name": "TM59 Dragon Pulse",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Maniac Tunnel"
+  },
+  {
+   "area": "Hotel Grand Lake",
+   "items": [
+    {
+     "name": "Electirizer",
+     "kind": "evo",
+     "buy": false,
+     "how": "Route 213"
+    },
+    {
+     "name": "Magmarizer",
+     "kind": "evo",
+     "buy": false,
+     "how": "Route 213"
+    }
+   ],
+   "at": "Valor Lakefront"
+  },
+  {
+   "area": "Valor Lakefront",
+   "items": [
+    {
+     "name": "Sharp Beak",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "White Flute",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM53 Energy Ball",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "Secret Potion",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from Cynthia"
+    }
+   ],
+   "at": "Valor Lakefront"
+  },
+  {
+   "area": "Route 213",
+   "items": [
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM05 Roar",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM41 Torment",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM92 Trick Room",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 213"
+  },
+  {
+   "area": "Pastoria City",
+   "items": [
+    {
+     "name": "Blue Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Green Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Macho Brace",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Mystic Water",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Pink Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Red Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Yellow Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Pastoria City"
+  },
+  {
+   "area": "Great Marsh",
+   "items": [
+    {
+     "name": "Black Sludge",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Shed Shell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM17 Protect",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM36 Sludge Bomb",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Great Marsh"
+  },
+  {
+   "area": "Celestic Town",
+   "items": [
+    {
+     "name": "Black Glasses",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Choice Specs",
+     "kind": "item",
+     "buy": false,
+     "how": "from NPC at Morning"
+    },
+    {
+     "name": "Dragon Fang",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "King's Rock",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Wise Glasses",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Celestic Town"
+  },
+  {
+   "area": "Route 220",
+   "items": [
+    {
+     "name": "Damp Rock",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 220"
+  },
+  {
+   "area": "Route 221",
+   "items": [
+    {
+     "name": "Black Belt",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Focus Sash",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Pure Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 221"
+  },
+  {
+   "area": "Fuego Ironworks",
+   "items": [
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Rock Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM35 Flamethrower",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Fuego Ironworks"
+  },
+  {
+   "area": "Route 218",
+   "items": [
+    {
+     "name": "TM03 Water Pulse",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "Old Rod",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Route 218"
+  },
+  {
+   "area": "Canalave City",
+   "items": [
+    {
+     "name": "TM48 Skill Swap",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM89 U-turn",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Canalave City"
+  },
+  {
+   "area": "Canalave Gym",
+   "items": [
+    {
+     "name": "TM91 Flash Cannon",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Byron"
+    }
+   ],
+   "at": "Canalave City"
+  },
+  {
+   "area": "Iron Island",
+   "items": [
+    {
+     "name": "Iron Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Metal Coat",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Protector",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Shiny Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Smooth Rock",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM23 Iron Tail",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Iron Island"
+  },
+  {
+   "area": "Route 217",
+   "items": [
+    {
+     "name": "Ice Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Ice Rock"
+    },
+    {
+     "name": "Icy Rock",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Spell Tag",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM07 Hail",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    },
+    {
+     "name": "TM52 Focus Blast",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Maylene"
+    }
+   ],
+   "at": "Route 217"
+  },
+  {
+   "area": "Snowpoint City",
+   "items": [
+    {
+     "name": "Dragon Scale",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Dubious Disc",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Electirizer",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Magmarizer",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Prism Scale",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Protector",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Razor Fang",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "Up-Grade",
+     "kind": "evo",
+     "buy": true,
+     "how": "Buyable"
+    },
+    {
+     "name": "TM72 Avalanche",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Candice"
+    },
+    {
+     "name": "Super Rod",
+     "kind": "key",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Acuity Lakefront"
+  },
+  {
+   "area": "Acuity Lakefront",
+   "items": [
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Acuity Lakefront"
+  },
+  {
+   "area": "Snowpoint Temple",
+   "items": [
+    {
+     "name": "Ice Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Never-Melt Ice",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Snowpoint Temple"
+  },
+  {
+   "area": "Lake Acuity",
+   "items": [
+    {
+     "name": "TM14 Blizzard",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Lake Acuity"
+  },
+  {
+   "area": "Veilstone Galactic HQ",
+   "items": [
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Lake Valor"
+  },
+  {
+   "area": "Galactic HQ",
+   "items": [
+    {
+     "name": "Toxic Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM21 Frustration",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Lake Valor"
+  },
+  {
+   "area": "Lake Valor",
+   "items": [
+    {
+     "name": "TM25 Thunder",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Lake Valor"
+  },
+  {
+   "area": "Distortion World",
+   "items": [
+    {
+     "name": "Griseous Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Distortion World"
+  },
+  {
+   "area": "Route 222",
+   "items": [
+    {
+     "name": "TM56 Fling",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 222"
+  },
+  {
+   "area": "Sunyshore City",
+   "items": [
+    {
+     "name": "Metal Coat",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM15 Hyper Beam",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    },
+    {
+     "name": "TM50 Overheat",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Flint"
+    }
+   ],
+   "at": "Sunyshore City"
+  },
+  {
+   "area": "Sunyshore Gym",
+   "items": [
+    {
+     "name": "TM57 Wild Charge",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Volkner"
+    }
+   ],
+   "at": "Sunyshore City"
+  },
+  {
+   "area": "Route 223",
+   "items": [
+    {
+     "name": "TM18 Rain Dance",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 223"
+  },
+  {
+   "area": "Victory Road",
+   "items": [
+    {
+     "name": "Dragon Scale",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Leftovers",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM68 Giga Impact",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Victory Road"
+  },
+  {
+   "area": "Route 224",
+   "items": [
+    {
+     "name": "Destiny Knot",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 224"
+  },
+  {
+   "area": "Pokémon Mansion",
+   "items": [
+    {
+     "name": "Lucky Egg",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Soothe Bell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM87 Swagger",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from NPC"
+    }
+   ],
+   "at": "Pokémon Mansion"
+  },
+  {
+   "area": "Route 225",
+   "items": [
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Lax Incense",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Leaf Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    }
+   ],
+   "at": "Route 225"
+  },
+  {
+   "area": "Fight Area",
+   "items": [
+    {
+     "name": "Scope Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 225"
+  },
+  {
+   "area": "Route 226",
+   "items": [
+    {
+     "name": "Lagging Tail",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 226"
+  },
+  {
+   "area": "Route 227",
+   "items": [
+    {
+     "name": "Charcoal",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Route 227"
+  },
+  {
+   "area": "Route 228",
+   "items": [
+    {
+     "name": "Protector",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Shed Shell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "TM37 Sandstorm",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item on ground"
+    }
+   ],
+   "at": "Route 228"
+  },
+  {
+   "area": "Route 229",
+   "items": [
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball"
+    },
+    {
+     "name": "Thunder Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    }
+   ],
+   "at": "Route 229"
+  },
+  {
+   "area": "Route 230",
+   "items": [
+    {
+     "name": "Water Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    }
+   ],
+   "at": "Route 230"
+  },
+  {
+   "area": "Stark Mountain",
+   "items": [
+    {
+     "name": "Fire Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Hidden"
+    },
+    {
+     "name": "Life Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball"
+    }
+   ],
+   "at": "Stark Mountain"
+  },
+  {
+   "area": "Veilstone City Dept. Store",
+   "items": [
+    {
+     "name": "TM26 Earthquake",
+     "kind": "tm",
+     "buy": false,
+     "how": "Gift from Bertha"
+    }
+   ],
+   "at": "Veilstone City"
+  }
+ ]
+}

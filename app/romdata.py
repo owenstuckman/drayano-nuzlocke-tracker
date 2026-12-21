@@ -22,7 +22,7 @@ LAYOUTS = {
     "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2", evo="a/0/3/4"),  # SS
     "CPU": dict(gen=4, personal="poketool/personal/pl_personal.narc", moves="poketool/waza/pl_waza_tbl.narc",
                 trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=2,
-                evo="poketool/personal/evo.narc"),                                                         # Pt
+                evo="poketool/personal/evo.narc", maps=2, events="fielddata/eventdata/zone_event.narc"),  # Pt
     "ADA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
                 trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=0),     # D
     "APA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
@@ -83,25 +83,58 @@ class NDS:
         return None
 
 
-def _map_headers(rom: NDS) -> list:
-    """HGSS map header table (24-byte records in arm9): [wild encounter bank, location id] per map id.
-    Found by its shape - day/night music ids (1000+) at +0x0C/+0x0E in hundreds of records in a row."""
+def _blz(data: bytes) -> bytes:
+    """Undo the DS 'backwards LZ' compression of an arm9 binary (returned unchanged if not compressed)."""
+    if len(data) < 8:
+        return data
+    inc = struct.unpack_from("<I", data, len(data) - 4)[0]
+    hdr = data[len(data) - 5]
+    enc = struct.unpack_from("<I", data, len(data) - 8)[0] & 0xFFFFFF
+    if inc == 0 or not 8 <= hdr <= 11 or enc > len(data):
+        return data
+    dec = len(data) - enc
+    pak = data[dec:len(data) - hdr][::-1]
+    out, i = bytearray(), 0
+    while i < len(pak):
+        flags = pak[i]
+        i += 1
+        for b in range(8):
+            if i >= len(pak):
+                break
+            if flags & (0x80 >> b):
+                v = (pak[i] << 8) | pak[i + 1]
+                i += 2
+                n, d = (v >> 12) + 3, (v & 0xFFF) + 3
+                for _ in range(n):
+                    out.append(out[-d])
+            else:
+                out.append(pak[i])
+                i += 1
+    return data[:dec] + bytes(out[::-1])
+
+
+def _map_headers(rom: NDS, kind: int = 1) -> list:
+    """Map header table (24-byte records in arm9): [wild encounter bank (0xFF none), location id,
+    event file, music] per map id. Found by its shape - day/night music ids (1000+) in hundreds of
+    records in a row: at +0x0C/+0x0E in HGSS (kind 1), +0x0A/+0x0C in Platinum (kind 2)."""
+    m1, m2 = (12, 14) if kind == 1 else (10, 12)
     h = rom.f
     h.seek(0x20)
     a9_off, _, _, a9_size = struct.unpack("<4I", h.read(16))
     h.seek(a9_off)
-    a9 = h.read(a9_size)
+    a9 = _blz(h.read(a9_size))  # retail arm9 is often stored compressed
     music = lambda o: 1000 <= struct.unpack_from("<H", a9, o)[0] <= 1400  # noqa: E731
     for base in range(0, len(a9) - 24 * 200, 4):
-        if not all(music(base + k * 24 + 12) and music(base + k * 24 + 14) for k in range(200)):
+        if not all(music(base + k * 24 + m1) and music(base + k * 24 + m2) for k in range(200)):
             continue
         out = []
         for k in range(1000):
             o = base + k * 24
-            if o + 24 > len(a9) or not (music(o + 12) and music(o + 14)):
+            if o + 24 > len(a9) or not (music(o + m1) and music(o + m2)):
                 break
-            out.append([a9[o], a9[o + 18], struct.unpack_from("<H", a9, o + 16)[0],   # wild, location, events,
-                        struct.unpack_from("<H", a9, o + 12)[0]])                        # music
+            wild = a9[o] if kind == 1 else (0xFF if struct.unpack_from("<H", a9, o + 14)[0] == 0xFFFF else 0)
+            out.append([wild, a9[o + 18], struct.unpack_from("<H", a9, o + 16)[0],   # wild, location, events,
+                        struct.unpack_from("<H", a9, o + m1)[0]])                     # music
         return out
     return []
 
@@ -230,7 +263,7 @@ def read_rom(path: str) -> dict | None:
                     lvl, sp, form = m[2], struct.unpack_from("<H", m, 4)[0], struct.unpack_from("<H", m, 6)[0]
                     party.append((sp, form, lvl))
             trainers.append(party)
-        maps = _map_headers(rom) if L.get("maps") else []
+        maps = _map_headers(rom, L["maps"]) if L.get("maps") else []
         family = _families(rom, L, len(species))
         return {"gen": gen, "code": rom.code, "species": species, "moves": moves, "trainers": trainers, "family": family,
                 "maps": maps, "trainer_maps": _trainer_maps(rom, L, maps)}
@@ -244,7 +277,7 @@ def load(path: str) -> dict | None:
         st = os.stat(path)
     except OSError:
         return None
-    key = f"v5-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
+    key = f"v7-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
     cpath = os.path.join(CACHE_DIR, "".join(c if c.isalnum() or c in ".-_" else "_" for c in key))
     if os.path.exists(cpath):
         try:

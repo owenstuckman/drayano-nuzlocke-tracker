@@ -1,0 +1,852 @@
+{
+ "source": "Drayano, 'Item & Trade Changes' (Blaze Black / Volt White docs)",
+ "general": [],
+ "areas": [
+  {
+   "area": "Nuvema Town",
+   "items": [
+    {
+     "name": "Bicycle",
+     "kind": "key",
+     "buy": false,
+     "how": "Item ball (was Xtransceiver)"
+    },
+    {
+     "name": "Gracidea",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Super Rod)"
+    },
+    {
+     "name": "TM60 Quash",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was TM10 Hidden Power)"
+    }
+   ],
+   "at": "Nuvema Town"
+  },
+  {
+   "area": "Route 2",
+   "items": [
+    {
+     "name": "Oval Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Pok� Ball)"
+    },
+    {
+     "name": "Everstone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Potion)"
+    }
+   ],
+   "at": "Route 2"
+  },
+  {
+   "area": "Striaton City",
+   "items": [
+    {
+     "name": "HM01 Cut",
+     "kind": "key",
+     "buy": false,
+     "how": "Item ball (was Oran Berries * 3)"
+    },
+    {
+     "name": "TM10 Hidden Power",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was HM01 Cut)"
+    }
+   ],
+   "at": "Striaton City"
+  },
+  {
+   "area": "Dreamyard",
+   "items": [
+    {
+     "name": "TM23 Smack Down",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Repel)"
+    },
+    {
+     "name": "TM59 Incinerate",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Poke Ball)"
+    },
+    {
+     "name": "Wide Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM75 Swords Dance)"
+    },
+    {
+     "name": "TM76 Struggle Bug",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Potion)"
+    },
+    {
+     "name": "TM88 Pluck",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Parlyz Heal)"
+    }
+   ],
+   "at": "Dreamyard"
+  },
+  {
+   "area": "Nacrene City",
+   "items": [
+    {
+     "name": "Sun Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Chesto Berry * 3)"
+    }
+   ],
+   "at": "Dreamyard"
+  },
+  {
+   "area": "Route 3",
+   "items": [
+    {
+     "name": "Super Rod",
+     "kind": "key",
+     "buy": false,
+     "how": "Item ball (was Heal Balls * 3)"
+    },
+    {
+     "name": "TM75 Swords Dance",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was HP Up)"
+    },
+    {
+     "name": "TM77 Psych Up",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Full Heal)"
+    }
+   ],
+   "at": "Route 3"
+  },
+  {
+   "area": "Pinwheel Forest",
+   "items": [
+    {
+     "name": "TM43 Flame Charge",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Great Ball)"
+    },
+    {
+     "name": "King's Rock * 2",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Miracle Seed)"
+    },
+    {
+     "name": "Prism Scale",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Parlyz Heal)"
+    },
+    {
+     "name": "TM09 Venoshock",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Super Potion)"
+    },
+    {
+     "name": "TM95 Snarl",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Antidote)"
+    },
+    {
+     "name": "Miracle Seed",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Hyper Potion)"
+    },
+    {
+     "name": "Moon Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Moon Stone)"
+    }
+   ],
+   "at": "Pinwheel Forest"
+  },
+  {
+   "area": "Castelia City",
+   "items": [
+    {
+     "name": "Exp Share * 6",
+     "kind": "key",
+     "buy": false,
+     "how": "Item ball (was Exp Share)"
+    },
+    {
+     "name": "TM04 Calm Mind",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Quick Ball * 3)"
+    },
+    {
+     "name": "TM08 Bulk Up",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Timer Ball * 3)"
+    },
+    {
+     "name": "TM48 Round",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was Lemonade)"
+    },
+    {
+     "name": "TM89 U-turn",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was TM76 Struggle Bug)"
+    },
+    {
+     "name": "Leaf Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Leaf Stone)"
+    },
+    {
+     "name": "Fire Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Fire Stone)"
+    },
+    {
+     "name": "Water Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Water Stone)"
+    }
+   ],
+   "at": "Pinwheel Forest"
+  },
+  {
+   "area": "Route 4",
+   "items": [
+    {
+     "name": "Cover Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Hyper Potion)"
+    },
+    {
+     "name": "Plume Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Great Ball)"
+    },
+    {
+     "name": "Root Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Burn Heal)"
+    },
+    {
+     "name": "Skull Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was X Accuarcy)"
+    }
+   ],
+   "at": "Route 4"
+  },
+  {
+   "area": "Desert Resort",
+   "items": [
+    {
+     "name": "Helix Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Fresh Water)"
+    },
+    {
+     "name": "Claw Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Stardust)"
+    },
+    {
+     "name": "Dome Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was BlackGlasses)"
+    },
+    {
+     "name": "Armor Fossil",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Super Potion)"
+    },
+    {
+     "name": "Fire Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Fire Stone)"
+    }
+   ],
+   "at": "Desert Resort"
+  },
+  {
+   "area": "Relic Castle",
+   "items": [
+    {
+     "name": "Old Amber",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Revive)"
+    },
+    {
+     "name": "DeepSeaTooth",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Cover Fossil)"
+    },
+    {
+     "name": "DeepSeaScale",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Plume Fossil)"
+    },
+    {
+     "name": "Choice Specs",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM04 Calm Mind)"
+    },
+    {
+     "name": "TM35 Flamethrower",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Max Potion)"
+    }
+   ],
+   "at": "Relic Castle"
+  },
+  {
+   "area": "Nimbasa City",
+   "items": [
+    {
+     "name": "Cherish Ball * 20",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was Ultra Ball * 10)"
+    },
+    {
+     "name": "HM02 Fly",
+     "kind": "key",
+     "buy": false,
+     "how": "From an NPC (was Bicycle)"
+    },
+    {
+     "name": "TM93 Wild Charge",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was TM72 Volt Switch)"
+    },
+    {
+     "name": "Shiny Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Sun Stone)"
+    },
+    {
+     "name": "ThunderStone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was X Attack)"
+    }
+   ],
+   "at": "Relic Castle"
+  },
+  {
+   "area": "Route 5",
+   "items": [
+    {
+     "name": "Up-Grade",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Zinc)"
+    },
+    {
+     "name": "TM72 Volt Switch",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Hyper Potion)"
+    },
+    {
+     "name": "BlackGlasses",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Great Ball)"
+    }
+   ],
+   "at": "Route 5"
+  },
+  {
+   "area": "Cold Storage Outside",
+   "items": [
+    {
+     "name": "Dawn Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Protein)"
+    },
+    {
+     "name": "Razor Fang",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Ether)"
+    }
+   ],
+   "at": "Cold Storage"
+  },
+  {
+   "area": "Cold Storage Inside",
+   "items": [
+    {
+     "name": "Metal Coat * 2",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Net Ball)"
+    },
+    {
+     "name": "Choice Scarf",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM01 Hone Claws)"
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Ice Heal)"
+    }
+   ],
+   "at": "Cold Storage"
+  },
+  {
+   "area": "Driftveil City",
+   "items": [
+    {
+     "name": "RageCandyBar",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was HM02 Fly)"
+    },
+    {
+     "name": "Water Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Water Stone)"
+    }
+   ],
+   "at": "Driftveil City"
+  },
+  {
+   "area": "Route 6",
+   "items": [
+    {
+     "name": "TM53 Energy Ball",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Hyper Potion)"
+    },
+    {
+     "name": "Dusk Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "From an NPC (was Shiny Stone)"
+    },
+    {
+     "name": "Leaf Stone * 6",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Leaf Stone)"
+    }
+   ],
+   "at": "Route 6"
+  },
+  {
+   "area": "Chargestone Cave",
+   "items": [
+    {
+     "name": "Lucky Egg * 6",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Lucky Egg)"
+    },
+    {
+     "name": "Life Orb",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM69 Rock Polish)"
+    },
+    {
+     "name": "Electirizer",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was ThunderStone)"
+    }
+   ],
+   "at": "Chargestone Cave"
+  },
+  {
+   "area": "Route 7",
+   "items": [
+    {
+     "name": "Magmarizer",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Ultra Ball)"
+    }
+   ],
+   "at": "Route 7"
+  },
+  {
+   "area": "Celestial Tower",
+   "items": [
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Revive)"
+    },
+    {
+     "name": "TM19 Telekenesis",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Hyper Potion)"
+    }
+   ],
+   "at": "Celestial Tower"
+  },
+  {
+   "area": "Mistralton Cave",
+   "items": [
+    {
+     "name": "Protector",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was Dusk Stone)"
+    },
+    {
+     "name": "TM69 Rock Polish",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Max Repel)"
+    }
+   ],
+   "at": "Mistralton Cave"
+  },
+  {
+   "area": "Icirrus City",
+   "items": [
+    {
+     "name": "TM13 Ice Beam",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was TM79 Frost Breath)"
+    }
+   ],
+   "at": "Icirrus City"
+  },
+  {
+   "area": "Moor of Icirrus",
+   "items": [
+    {
+     "name": "TM79 Frost Breath",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Carbos)"
+    },
+    {
+     "name": "TM34 Sludge Wave",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Ultra Ball)"
+    }
+   ],
+   "at": "Moor of Icirrus"
+  },
+  {
+   "area": "Dragonspiral Tower",
+   "items": [
+    {
+     "name": "TM29 Psychic",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Shiny Stone)"
+    }
+   ],
+   "at": "Dragonspiral Tower"
+  },
+  {
+   "area": "Tubeline Bridge",
+   "items": [
+    {
+     "name": "TM71 Stone Edge",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was TM43 Flame Charge)"
+    }
+   ],
+   "at": "Dragonspiral Tower"
+  },
+  {
+   "area": "Route 10",
+   "items": [
+    {
+     "name": "TM64 Explosion",
+     "kind": "tm",
+     "buy": false,
+     "how": "From an NPC (was Dusk Stone)"
+    },
+    {
+     "name": "TM26 Earthquake",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Dawn Stone)"
+    }
+   ],
+   "at": "Route 10"
+  },
+  {
+   "area": "Victory Road",
+   "items": [
+    {
+     "name": "Power Herb",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM93 Wild Charge)"
+    }
+   ],
+   "at": "Victory Road"
+  },
+  {
+   "area": "Route 11",
+   "items": [
+    {
+     "name": "Air Balloon",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Protector)"
+    }
+   ],
+   "at": "Route 11"
+  },
+  {
+   "area": "Route 12",
+   "items": [
+    {
+     "name": "Light Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM53 Energy Ball)"
+    }
+   ],
+   "at": "Route 12"
+  },
+  {
+   "area": "Route 13",
+   "items": [
+    {
+     "name": "Binding Band",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Electirizer)"
+    },
+    {
+     "name": "Grip Claw",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Razor Claw)"
+    },
+    {
+     "name": "Shed Shell",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Prism Scale)"
+    },
+    {
+     "name": "TM32 Double Team",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was TM29 Psychic)"
+    },
+    {
+     "name": "Metronome",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM89 U-turn)"
+    }
+   ],
+   "at": "Route 13"
+  },
+  {
+   "area": "Route 14",
+   "items": [
+    {
+     "name": "Light Clay",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Reaper Cloth)"
+    },
+    {
+     "name": "Choice Band",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM08 Bulk Up)"
+    }
+   ],
+   "at": "Route 14"
+  },
+  {
+   "area": "Route 15",
+   "items": [
+    {
+     "name": "Thick Club",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Up-Grade)"
+    },
+    {
+     "name": "Black Sludge",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM09 Venoshock)"
+    }
+   ],
+   "at": "Route 15"
+  },
+  {
+   "area": "Route 16",
+   "items": [
+    {
+     "name": "TM03 Psyshock",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Rare Candy)"
+    }
+   ],
+   "at": "Route 16"
+  },
+  {
+   "area": "Route 18",
+   "items": [
+    {
+     "name": "Zoom Lens",
+     "kind": "item",
+     "buy": false,
+     "how": "From an NPC (was TM32 Double Team)"
+    },
+    {
+     "name": "TM87 Swagger",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was TM19 Telekenesis)"
+    }
+   ],
+   "at": "Route 18"
+  },
+  {
+   "area": "Lostlorn Forest",
+   "items": [
+    {
+     "name": "TM01 Hone Claws",
+     "kind": "tm",
+     "buy": false,
+     "how": "Item ball (was Big Mushroom)"
+    }
+   ],
+   "at": "Lostlorn Forest"
+  },
+  {
+   "area": "Abundant Shrine",
+   "items": [
+    {
+     "name": "Soul Dew",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM35 Flamethrower)"
+    }
+   ],
+   "at": "Abundant Shrine"
+  },
+  {
+   "area": "Giant Chasm",
+   "items": [
+    {
+     "name": "Rare Candy * 50",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM03 Psyshock)"
+    },
+    {
+     "name": "God Stone",
+     "kind": "evo",
+     "buy": false,
+     "how": "Item ball (was TM13 Ice Beam)"
+    }
+   ],
+   "at": "Giant Chasm"
+  },
+  {
+   "area": "Challenger's Cave",
+   "items": [
+    {
+     "name": "Master Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Oval Stone)"
+    },
+    {
+     "name": "Master Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was TM71 Stone Edge)"
+    },
+    {
+     "name": "PP Max",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was PP Up)"
+    },
+    {
+     "name": "Master Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Nugget)"
+    },
+    {
+     "name": "Master Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Timer Ball)"
+    },
+    {
+     "name": "Master Ball",
+     "kind": "item",
+     "buy": false,
+     "how": "Item ball (was Protein)"
+    }
+   ],
+   "at": "Challenger's Cave"
+  }
+ ]
+}

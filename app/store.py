@@ -767,7 +767,8 @@ class Store:
                 "rows": [r for r in rows if r.get("loc") == name]}
 
 
-ITEM_FILES = {"sacred_gold": "sgss", "storm_silver": "sgss"}
+ITEM_FILES = {"sacred_gold": "sgss", "storm_silver": "sgss", "blaze_black_volt_white": "bbvw",
+              "renegade_platinum": "rp", "blaze_black2_volt_white2": "bb2", "blaze_black2_volt_white2_redux": "bb2redux"}
 _item_cache = {}
 
 

@@ -534,11 +534,12 @@ function renderNext(run) {
   const fresh = (e) => (e.possible || []).filter((p) => p.species.some((s) => !s.dupe));
   // still open: never caught there (or only a dupe), and something new to catch
   const open = rows.filter((e) => (e.status === "none" || e.dupe_of) && fresh(e).length);
-  const behind = open.filter((e) => e.story < cur);
+  const behind = open.filter((e) => e.story < cur && e !== hereRow);
   const line = (label, body) => `<div class="nx"><span class="nx-l">${label}</span><span class="nx-b">${body}</span></div>`;
   let html = "";
   // the next few areas with an encounter still open, in story order
-  const ahead = open.filter((e) => e.story >= cur).slice(0, 3);
+  const ahead = open.filter((e) => e.story >= cur && e !== hereRow).slice(0, 3);
+  if (hereRow && open.includes(hereRow)) ahead.unshift(hereRow);  // open where you're standing: top of the list
   if (ahead.length) {
     html += ahead.map((e, k) => {
       const meths = [...new Set(fresh(e).map((p) => p.method))];
