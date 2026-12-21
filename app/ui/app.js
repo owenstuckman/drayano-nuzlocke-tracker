@@ -444,7 +444,8 @@ function renderEncounters(run) {
         .sort((a, b) => (b.rate ?? -1) - (a.rate ?? -1)).map((sp) => {
           const pct = sp.rate != null ? `<span class="pct">${fmtPct(sp.rate)}</span>` : "";
           const tip = `${sp.name}${sp.rate != null ? " — " + fmtPct(sp.rate) : ""}`;
-          return sp.id ? `<span class="sp" title="${esc(tip)}"><img src="${dexIcon(sp.id)}">${pct}</span>`
+          const dtip = sp.dupe ? ` · dupe (you have ${sp.dupe})` : "";
+          return sp.id ? `<span class="sp ${sp.dupe ? "dupe" : ""}" title="${esc(tip + dtip)}"><img src="${dexIcon(sp.id)}">${pct}</span>`
                        : `<span class="sp-txt" title="${esc(tip)}">${esc(sp.name)} ${pct}</span>`;
         }).join("")}
         ${p.note ? `<span class="tiny">${esc(p.note)}</span>` : ""}${p.rates_note ? `<span class="rnote" title="${esc(p.rates_note)}">ⓘ</span>` : ""}</div>`).join("")
@@ -472,7 +473,8 @@ function renderEncounters(run) {
       title="${esc(x.nickname)} (${esc(x.species_name)}) — click to make this the encounter">`).join("");
     return `<tr class="st-${e.status}">
       <td class="idx">${i + 1}</td>
-      <td class="locname">${esc(e.name || e.loc)}${link}${m.is_trade ? ' <span class="where">TRADE</span>' : ""}</td>
+      <td class="locname">${esc(e.name || e.loc)}${link}${m.is_trade ? ' <span class="where">TRADE</span>' : ""}${e.dupe_of
+        ? `<div class="dupe-note" title="Dupes clause: same evolution line as your ${esc(e.dupe_of.species)} from ${esc(e.dupe_of.loc)}">DUPE of ${esc(e.dupe_of.species)} (${esc(e.dupe_of.loc)}) · catch again</div>` : ""}</td>
       <td><div class="pk"><img src="${spriteUrl(m, run.game)}" ${fallback(m)}><div>
         <div class="n">${esc(m.nickname)}${m.shiny ? ' <span style="color:var(--yellow)">★</span>' : ""}${where}</div>
         <div class="s">${esc(m.species_name)}${m.gender === "M" ? " ♂" : m.gender === "F" ? " ♀" : ""}</div></div></div></td>
@@ -494,11 +496,17 @@ function renderHere(run) {
   const owned = new Set([...(run.team || []), ...(run.box || []), ...(run.grave || []).map((e) => e.mon).filter(Boolean)]
     .map((m) => m.species_name));
   const rows = h.rows || [];
-  const got = rows.find((r) => r.mon);
+  const got = rows.find((r) => r.mon && !r.dupe_of);
+  const dupeGot = rows.find((r) => r.mon && r.dupe_of);
   const STATUS = { alive: "caught", dead: "died", boxed: "caught", fled: "failed", failed: "failed", missed: "failed" };
-  $("#hereNote").textContent = got ? "" : rows.some((r) => (r.possible || []).length) ? "· first encounter still available!" : "";
+  $("#hereNote").textContent = got ? "" : dupeGot ? "· dupe caught, catch again!" : rows.some((r) => (r.possible || []).length) ? "· first encounter still available!" : "";
   $("#hereNote").classList.toggle("here-open", !got && rows.some((r) => (r.possible || []).length));
   let html = "";
+  if (dupeGot) {
+    const m = dupeGot.mon, d = dupeGot.dupe_of;
+    html += `<div class="here-got dupe"><img src="${iconUrl(m)}"><span><b>${esc(m.species_name)}</b> is a dupe of your ${esc(d.species)} (${esc(d.loc)}).
+      <b>Dupes clause: catch something else here.</b></span></div>`;
+  }
   if (got) {
     const m = got.mon;
     html += `<div class="here-got"><img src="${iconUrl(m)}"><span>Your encounter: <b>${esc(m.nickname || m.species_name)}</b>
@@ -506,7 +514,7 @@ function renderHere(run) {
   }
   const methods = rows.flatMap((r) => r.possible || []);
   html += methods.length ? methods.map((p) => `<div class="here-method"><div class="hm-name">${esc(p.method)}${p.rates_note ? ` <span class="muted" title="${esc(p.rates_note)}">ⓘ</span>` : ""}</div>
-      <div class="hm-mons">${p.species.map((s) => `<span class="hm-mon ${owned.has(s.name) ? "owned" : ""}" title="${esc(s.name)}${s.rate != null ? ` · ${s.rate}%` : ""}${owned.has(s.name) ? " · already caught (dupe)" : ""}">
+      <div class="hm-mons">${p.species.map((s) => `<span class="hm-mon ${s.dupe || owned.has(s.name) ? "owned" : ""}" title="${esc(s.name)}${s.rate != null ? ` · ${s.rate}%` : ""}${s.dupe ? ` · dupe (same line as your ${esc(s.dupe)}): skip it` : owned.has(s.name) ? " · already caught (dupe)" : ""}">
         <img src="${SPR}versions/generation-vii/icons/${formId(s.name, "") || s.id}.png" onerror="this.style.visibility='hidden'">
         <span class="hm-n">${esc(s.name)}</span>${s.rate != null ? `<span class="hm-r">${s.rate}%</span>` : ""}</span>`).join("")}</div></div>`).join("")
     : `<div class="muted">${h.wild ? "No encounter data for this area yet." : "No wild Pokémon here."}</div>`;

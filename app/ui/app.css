@@ -364,3 +364,6 @@ body.col-right #itemsPanel { display: none; }
 #itCount { margin-left: auto; }
 #itemsPanel .panel-title { display: flex; align-items: baseline; gap: 8px; }
 #itemsPanel .it-toggle { font: 400 11px system-ui, sans-serif !important; letter-spacing: 0 !important; text-transform: none !important; white-space: nowrap; }
+.dupe-note { margin-top: 3px; font-size: 10px; font-weight: 700; color: #222; background: var(--yellow); border-radius: 4px; padding: 1px 6px; display: inline-block; }
+.sp.dupe { opacity: .35; filter: grayscale(1); }
+.here-got.dupe { background: rgba(255, 200, 0, .12); border-radius: 6px; padding: 4px 6px; }

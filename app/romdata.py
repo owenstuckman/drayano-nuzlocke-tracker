@@ -18,10 +18,11 @@ G5_TYPES = ["Normal", "Fighting", "Flying", "Poison", "Ground", "Rock", "Bug", "
 
 # game code (header 0x0C, first 3 chars) -> NARC paths
 LAYOUTS = {
-    "IPK": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2"),  # HG
-    "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2"),  # SS
+    "IPK": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2", evo="a/0/3/4"),  # HG
+    "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2", evo="a/0/3/4"),  # SS
     "CPU": dict(gen=4, personal="poketool/personal/pl_personal.narc", moves="poketool/waza/pl_waza_tbl.narc",
-                trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=2),     # Pt
+                trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=2,
+                evo="poketool/personal/evo.narc"),                                                         # Pt
     "ADA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
                 trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=0),     # D
     "APA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
@@ -103,6 +104,32 @@ def _map_headers(rom: NDS) -> list:
                         struct.unpack_from("<H", a9, o + 12)[0]])                        # music
         return out
     return []
+
+
+def _families(rom: NDS, L: dict, n: int) -> list:
+    """Evolution line of every species: the id of its base form (for the dupes clause)."""
+    if not L.get("evo"):
+        return []
+    try:
+        evo = narc(rom.file(L["evo"]))
+    except Exception:
+        return []
+    parent = {}
+    for sp, d in enumerate(evo[:n]):
+        for k in range(7):  # 7 slots of (method, parameter, target species)
+            if len(d) < k * 6 + 6:
+                break
+            method, _param, target = struct.unpack_from("<HHH", d, k * 6)
+            if method and 0 < target < n and target != sp:
+                parent.setdefault(target, sp)
+    out = []
+    for sp in range(n):
+        root, seen = sp, set()
+        while root in parent and root not in seen:
+            seen.add(root)
+            root = parent[root]
+        out.append(root)
+    return out
 
 
 def _trainer_maps(rom: NDS, L: dict, maps: list) -> dict:
@@ -204,7 +231,8 @@ def read_rom(path: str) -> dict | None:
                     party.append((sp, form, lvl))
             trainers.append(party)
         maps = _map_headers(rom) if L.get("maps") else []
-        return {"gen": gen, "code": rom.code, "species": species, "moves": moves, "trainers": trainers,
+        family = _families(rom, L, len(species))
+        return {"gen": gen, "code": rom.code, "species": species, "moves": moves, "trainers": trainers, "family": family,
                 "maps": maps, "trainer_maps": _trainer_maps(rom, L, maps)}
     finally:
         rom.close()
@@ -216,7 +244,7 @@ def load(path: str) -> dict | None:
         st = os.stat(path)
     except OSError:
         return None
-    key = f"v4-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
+    key = f"v5-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
     cpath = os.path.join(CACHE_DIR, "".join(c if c.isalnum() or c in ".-_" else "_" for c in key))
     if os.path.exists(cpath):
         try:

@@ -310,6 +310,16 @@ class Store:
                                  "time": time.time(), "sig": sig}
             if changed:
                 self.rev += 1
+                # remember every Pokémon seen in the running game, so one caught and released (or
+                # traded away) between saves still counts as that area's encounter
+                run = self.db["runs"].get(run_id)
+                if run is not None:
+                    seen = run.setdefault("live_mons", {})
+                    new = [m for m in [*party, *(boxes or [])] if m["key"] not in seen and not m.get("is_egg")]
+                    for m in new:
+                        seen[m["key"]] = m
+                    if new:
+                        self.save()
 
     def live_targets(self):
         """(run id, gen, live save path) for every current run."""
@@ -499,6 +509,8 @@ class Store:
         for s in rs:
             for m in s["mons"]:
                 mons[m["key"]] = dict(m)
+        for k, m in (run.get("live_mons") or {}).items():  # seen in the running game, maybe never saved
+            mons.setdefault(k, dict(m))
         cur = {m["key"]: m for m in latest["mons"]}
         live = self.live.get(run_id)
         is_live = bool(live) and time.time() - live["time"] < LIVE_TTL
@@ -584,6 +596,8 @@ class Store:
                     rows.append({"loc": key, "mon": None, "extras": [], "manual": None,
                                  "status": "none", "order": None, **info})
             rows += [e for e in encounters if e["loc"] not in used]
+        if not light:
+            self._mark_dupes(run_id, encounters, rows)
         here = self._here(run_id, prog, gen, rows) if not light else None
         # furthest point in the story the player has been: areas with a catch, and areas they've stood
         # in for a few seconds (a single read mid-warp can name a random map, so it has to hold)
@@ -694,6 +708,37 @@ class Store:
             if here:
                 here["items"] = [i for a in items["areas"] if a["area"].lower() == here["loc"].lower() for i in a["items"]]
         return view
+
+    def _family(self, run_id):
+        """species id -> id of the base of its evolution line, read from the ROM (empty if unknown)."""
+        rp = self._rom_path(run_id)
+        rom = romdata.load(rp) if rp else None
+        return (rom or {}).get("family") or []
+
+    def _mark_dupes(self, run_id, encounters, rows):
+        """Dupes clause: an encounter whose evolution line you already caught doesn't count - catch again.
+        Marks each such encounter with `dupe_of`, and each possible wild species you already have with `dupe`."""
+        fam = self._family(run_id)
+        if not fam:
+            return
+        root = lambda sp: fam[sp] if isinstance(sp, int) and 0 <= sp < len(fam) else sp
+        first = {}
+        # catch order: met date, then met level (rises through the story), then when the tracker first saw it
+        when = lambda e: (e["mon"].get("met_date") or "", e["mon"].get("met_level") or 0, e["order"])
+        for e in sorted((e for e in encounters if e.get("mon")), key=when):
+            if e["status"] == "ignored":
+                continue
+            r = root(e["mon"]["species"])
+            if r in first:
+                prev = first[r]
+                e["dupe_of"] = {"loc": prev["loc"], "species": prev["mon"]["species_name"]}
+            else:
+                first[r] = e
+        for row in rows:
+            for p in row.get("possible") or []:
+                for s in p["species"]:
+                    if s.get("id") and root(s["id"]) in first:
+                        s["dupe"] = first[root(s["id"])]["mon"]["species_name"]
 
     def _here(self, run_id, prog, gen, rows):
         """Where the player is standing right now, and that area's encounters."""
