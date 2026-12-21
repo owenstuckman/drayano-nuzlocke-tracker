@@ -336,17 +336,26 @@ async function loadTrainers(run) {
   if (key === state.trKey) return;  // unchanged: keep the list (and what's expanded) as it is
   state.trKey = key;
   if (!range && !q) { $("#trList").innerHTML = ""; return; }
-  let list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q);
+  let list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q, state.capSel);
   if (key !== state.trKey) return;  // a newer request superseded this one
   state.trainers = list;
   const beatenN = list.filter((t) => t.beaten).length;
+  const placed = list.some((t) => t.order < 9999);
   if (!q && !state.trShowBeaten) list = list.filter((t) => !t.beaten);
-  $("#trTitle").textContent = q ? `Trainers matching “${q}”` : `Trainers on the way · Lv ${range[0] + 1}–${range[1]}`;
+  const cap = run.level_caps[state.capSel];
+  $("#trTitle").textContent = q ? `Trainers matching “${q}”`
+    : placed ? `Trainers before ${cap ? cap.name : "the next fight"}` : `Trainers on the way · Lv ${range[0] + 1}–${range[1]}`;
   $("#trCount").innerHTML = `${list.length} to go${beatenN ? ` · <a href="#" id="trToggle">${state.trShowBeaten ? "hide" : "show"} ${beatenN} beaten</a>` : ""}`;
   state.trOpen = state.trOpen || new Set();
-  $("#trList").innerHTML = list.length ? list.map((t) => `<div class="tr ${state.trOpen.has(t.id) ? "open" : ""} ${t.beaten ? "beaten" : ""}" data-tr="${t.id}">
+  let lastLoc = null;
+  const head = (t) => {
+    if (!placed || q || t.loc === lastLoc) return "";
+    lastLoc = t.loc;
+    return `<div class="tr-loc">${esc(t.loc || "Unknown location")}${t.gym ? ' <span class="tr-gym">gym</span>' : ""}</div>`;
+  };
+  $("#trList").innerHTML = list.length ? list.map((t) => `${head(t)}<div class="tr ${state.trOpen.has(t.id) ? "open" : ""} ${t.beaten ? "beaten" : ""}" data-tr="${t.id}">
       <div class="tr-row"><span class="tr-lv">${t.beaten ? "✓" : t.ace}</span>
-        <span class="tr-name">${esc(t.name)}${t.loc ? ` <span class="muted">· ${esc(t.loc)}</span>` : ""}${t.double ? ' <span class="tr-dbl">double</span>' : ""}</span>
+        <span class="tr-name">${esc(t.name)}${t.loc && (!placed || q) ? ` <span class="muted">· ${esc(t.loc)}</span>` : ""}${t.double ? ' <span class="tr-dbl">double</span>' : ""}</span>
         <span class="tr-icons">${t.mons.map((m) => { const id = formId(m.species, m.form) || m.id; return id ? `<img src="${SPR}versions/generation-vii/icons/${id}.png" title="${esc(m.species)} Lv${m.level}" onerror="this.style.display='none'">` : ""; }).join("")}</span></div>
       <div class="tr-body">${state.trOpen.has(t.id) ? trainerBody(t) : ""}</div></div>`).join("")
     : `<div class="muted">No trainers ${q ? "match that search" : "in this level range"}.</div>`;

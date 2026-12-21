@@ -164,9 +164,9 @@ class Api:
             self._docker.keyboard(self._column, bool(on))
         return True
 
-    def get_trainers(self, run_id, lo=0, hi=999, query=""):
+    def get_trainers(self, run_id, lo=0, hi=999, query="", cap_index=None):
         with self._store.lock:
-            return self._store.trainers(run_id, lo, hi, query)
+            return self._store.trainers(run_id, lo, hi, query, cap_index)
 
     def new_run_plan(self, run_id):
         return self._store.new_run_plan(run_id)

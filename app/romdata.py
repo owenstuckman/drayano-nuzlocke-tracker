@@ -18,8 +18,8 @@ G5_TYPES = ["Normal", "Fighting", "Flying", "Poison", "Ground", "Rock", "Bug", "
 
 # game code (header 0x0C, first 3 chars) -> NARC paths
 LAYOUTS = {
-    "IPK": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1),  # HG
-    "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1),  # SS
+    "IPK": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2"),  # HG
+    "IPG": dict(gen=4, personal="a/0/0/2", moves="a/0/1/1", trdata="a/0/5/5", trpoke="a/0/5/6", pad=2, maps=1, events="a/0/3/2"),  # SS
     "CPU": dict(gen=4, personal="poketool/personal/pl_personal.narc", moves="poketool/waza/pl_waza_tbl.narc",
                 trdata="poketool/trainer/trdata.narc", trpoke="poketool/trainer/trpoke.narc", pad=2),     # Pt
     "ADA": dict(gen=4, personal="poketool/personal/personal.narc", moves="poketool/waza/waza_tbl.narc",
@@ -99,9 +99,41 @@ def _map_headers(rom: NDS) -> list:
             o = base + k * 24
             if o + 24 > len(a9) or not (music(o + 12) and music(o + 14)):
                 break
-            out.append([a9[o], a9[o + 18]])
+            out.append([a9[o], a9[o + 18], struct.unpack_from("<H", a9, o + 16)[0],   # wild, location, events,
+                        struct.unpack_from("<H", a9, o + 12)[0]])                        # music
         return out
     return []
+
+
+def _trainer_maps(rom: NDS, L: dict, maps: list) -> dict:
+    """{trainer id: [map ids]} from overworld NPCs whose script starts a trainer battle
+    (HGSS: scripts 3000+ are trainer id + 2999; 5000+ the partner in a double)."""
+    if not L.get("events") or not maps:
+        return {}
+    events = narc(rom.file(L["events"]))
+    out = {}
+    for map_id, (_, _, bank, *_rest) in enumerate(maps):
+        if bank >= len(events):
+            continue
+        d = events[bank]
+        try:
+            nbg = struct.unpack_from("<I", d, 0)[0]
+            o = 4 + nbg * 20
+            nobj = struct.unpack_from("<I", d, o)[0]
+            for k in range(min(nobj, 128)):
+                script = struct.unpack_from("<H", d, o + 4 + k * 32 + 10)[0]
+                if 3000 <= script < 5000:
+                    tid = script - 2999
+                elif 5000 <= script < 7000:
+                    tid = script - 4999
+                else:
+                    continue
+                maps_of = out.setdefault(str(tid), [])
+                if map_id not in maps_of:
+                    maps_of.append(map_id)
+        except struct.error:
+            continue
+    return out
 
 
 def narc(data: bytes) -> list[bytes]:
@@ -171,8 +203,9 @@ def read_rom(path: str) -> dict | None:
                     lvl, sp, form = m[2], struct.unpack_from("<H", m, 4)[0], struct.unpack_from("<H", m, 6)[0]
                     party.append((sp, form, lvl))
             trainers.append(party)
+        maps = _map_headers(rom) if L.get("maps") else []
         return {"gen": gen, "code": rom.code, "species": species, "moves": moves, "trainers": trainers,
-                "maps": _map_headers(rom) if L.get("maps") else []}
+                "maps": maps, "trainer_maps": _trainer_maps(rom, L, maps)}
     finally:
         rom.close()
 
@@ -183,7 +216,7 @@ def load(path: str) -> dict | None:
         st = os.stat(path)
     except OSError:
         return None
-    key = f"v2-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
+    key = f"v4-{os.path.basename(path)}-{st.st_size}-{int(st.st_mtime)}.json"
     cpath = os.path.join(CACHE_DIR, "".join(c if c.isalnum() or c in ".-_" else "_" for c in key))
     if os.path.exists(cpath):
         try:

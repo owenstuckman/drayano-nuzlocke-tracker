@@ -348,3 +348,5 @@ body.mini #miniBoxWrap { display: block; margin-top: 10px; }
 .hm-mon.owned { opacity: .45; }
 .hm-mon.owned .hm-n::after { content: " ✓"; }
 body.col-right #herePanel { display: none; }
+.tr-loc { font-size: 10px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin: 8px 0 2px; }
+.tr-gym { background: var(--yellow); color: #222; border-radius: 4px; padding: 0 5px; font-weight: 700; }

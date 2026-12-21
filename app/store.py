@@ -16,7 +16,8 @@ import newrun
 
 APP_DIR = os.path.join(os.path.expanduser("~"), ".drayano-nuzlocke")
 DB_PATH = os.path.join(APP_DIR, "db.json")
-LIVE_TTL = 15  # seconds a live emulator read stays valid
+LIVE_TTL = 15
+GYM_MUSIC = {1065}  # HGSS gym theme: every map that plays it is a gym  # seconds a live emulator read stays valid
 GRAVE_RE = re.compile(r"dead|grave|rip|fallen|ded\b|morgue|cemetery|heaven|faint", re.I)
 
 
@@ -412,7 +413,7 @@ class Store:
             self._prog_cache[run_id] = (key, prog)
         return self._prog_cache[run_id][1]
 
-    def trainers(self, run_id, lo=0, hi=999, query=""):
+    def trainers(self, run_id, lo=0, hi=999, query="", cap_index=None):
         """Every trainer whose strongest mon is in (lo, hi], or matching a search, with battle details."""
         run = self.db["runs"].get(run_id)
         if not run:
@@ -425,17 +426,50 @@ class Store:
         prog = self._progress(run_id, latest["paths"][0] if latest else None)
         beaten = set(prog["beaten"]) if prog else set()
         q = (query or "").strip().lower()
+        # where each trainer stands (from the ROM's map events), in story order
+        rp = self._rom_path(run_id)
+        rom = romdata.load(rp) if rp else None
+        tmaps, maps = (rom or {}).get("trainer_maps") or {}, (rom or {}).get("maps") or []
+        names = {t["id"]: t["name"] for t in dx.get("trainers", [])}
+        gym_maps = {m for tid, ms in tmaps.items() if names.get(int(tid), "").startswith("Leader") for m in ms}
+        gym_maps |= {i for i, m in enumerate(maps) if len(m) > 3 and m[3] in GYM_MUSIC}
+        gd = gamedata.get(run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"])) or {}
+        order = {}
+        for i, r in enumerate(gd.get("routes", [])):
+            order.setdefault(gamedata.route_loc_key(r).lower(), i)
+        # story window: areas after the previous fight's location, up to this fight's location
+        window, cap_level = None, None
+        caps_raw = gd.get("level_caps", [])
+        if cap_index is not None and 0 <= cap_index < len(caps_raw) and tmaps:
+            c = caps_raw[cap_index]
+            hi_o = order.get((c.get("location") or "").lower())
+            prev = [order.get((p.get("location") or "").lower()) for p in caps_raw[:cap_index]]
+            prev = [p for p in prev if p is not None]
+            if hi_o is not None:
+                lo_o = prev[-1] if prev else -1
+                window = (lo_o, hi_o) if lo_o < hi_o else (hi_o - 1, hi_o)
+                cap_level = c.get("level")
         out = []
         for t in dx.get("trainers", []):
+            ms = tmaps.get(str(t["id"])) or []
+            if ms and not t.get("loc"):
+                loc = location_name(run["gen"], maps[ms[0]][1])
+                t = {**t, "loc": loc + (" Gym" if ms[0] in gym_maps else "")}
+            t = {**t, "gym": bool(ms) and ms[0] in gym_maps,
+                 "order": order.get((t.get("loc") or "").replace(" Gym", "").lower(), 9999)}
             if q:
                 if q not in f"{t['name']} {t['loc']}".lower() and not any(q in m["species"].lower() for m in t["mons"]):
                     continue
+            elif window:
+                if not window[0] < t["order"] <= window[1] or t["ace"] > cap_level + 4 or t["name"].startswith("Leader"):
+                    continue  # outside the story window, a later revisit, or the leader (that's the cap itself)
             elif not lo < t["ace"] <= hi:
                 continue
             out.append({**t, "beaten": t["id"] in beaten, "mons": [dex.annotate_foe({**m, "id": gamedata.species_id(m["species"])}, dx)
                                       for m in t["mons"]]})
             if len(out) >= 150:
                 break
+        out.sort(key=lambda t: (t["order"], not t["gym"], t["ace"]))
         return out
 
     def run_view(self, run_id, light=False):
@@ -545,6 +579,13 @@ class Store:
                     rows.append({"loc": key, "mon": None, "extras": [], "manual": None,
                                  "status": "none", "order": None, **info})
             rows += [e for e in encounters if e["loc"] not in used]
+        here = self._here(run_id, prog, gen, rows) if not light else None
+        # furthest point in the story the player has stood (only ever moves forward)
+        order = {gamedata.route_loc_key(r).lower(): i for i, r in reversed(list(enumerate(gd.get("routes", []))))} if gd else {}
+        if here and order.get(here["loc"].lower(), -1) > run.get("reached", -1):
+            run["reached"] = order[here["loc"].lower()]
+            self.save()
+        reached = run.get("reached", -1)
         caps, next_cap = [], None
         if gd:
             for c in gd.get("level_caps", []):
@@ -553,8 +594,10 @@ class Store:
                                              for m in t.get("mons", [])]} for t in c.get("teams", [])]
                 if c.get("kind") == "gym" and c.get("badge") is not None:
                     c["state"] = "beaten" if c["badge"] <= badges else "todo"
-                else:  # rivals/admins don't set trainer flags: marked by hand, or implied by a later badge
-                    c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked else "todo"
+                else:  # rivals/admins don't set trainer flags: marked by hand, implied by a later badge,
+                    # or the player has already moved on to an area further along the story
+                    past = order.get((c.get("location") or "").lower(), 10 ** 6) < reached
+                    c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked or past else "todo"
                 c["key"] = f"{c['name']}|{c['level']}"
                 caps.append(c)
             # bosses before the last beaten gym count as beaten
@@ -624,7 +667,7 @@ class Store:
         })
         for m in view["box"]:
             dex.annotate_own(m, dx)
-        view["here"] = self._here(run_id, prog, gen, rows)
+        view["here"] = here
         return view
 
     def _here(self, run_id, prog, gen, rows):
@@ -636,7 +679,7 @@ class Store:
         maps = (rom or {}).get("maps") or []
         if not 0 <= prog["map"] < len(maps):
             return None
-        wild, loc = maps[prog["map"]]
+        wild, loc = maps[prog["map"]][:2]
         name = location_name(gen, loc)
         return {"map": prog["map"], "loc": name, "wild": wild != 0xFF,
                 "rows": [r for r in rows if r.get("loc") == name]}
