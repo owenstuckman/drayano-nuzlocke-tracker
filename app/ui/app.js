@@ -99,6 +99,7 @@ function render() {
   renderHeader(run);
   renderMini(run);
   renderHere(run);
+  renderNext(run);
   renderTeam(run);
   renderCaps(run);
   renderTab(run);
@@ -520,6 +521,36 @@ function renderHere(run) {
     : `<div class="muted">${h.wild ? "No encounter data for this area yet." : "No wild Pokémon here."}</div>`;
   if ((h.items || []).length) html += `<div class="here-method"><div class="hm-name">Items here</div>${itemRows(h.items)}</div>`;
   $("#hereBody").innerHTML = html;
+}
+
+function renderNext(run) {
+  const rows = (run.encounters || []).filter((e) => e.story != null);
+  $("#nextPanel").hidden = !rows.length;
+  if (!rows.length) return;
+  const hereRow = run.here ? rows.find((e) => e.loc === run.here.loc) : null;
+  const cur = hereRow ? hereRow.story : (run.reached ?? -1);
+  const fresh = (e) => (e.possible || []).filter((p) => p.species.some((s) => !s.dupe));
+  // still open: never caught there (or only a dupe), and something new to catch
+  const open = rows.filter((e) => (e.status === "none" || e.dupe_of) && fresh(e).length);
+  const nextEnc = open.find((e) => e.story >= cur);
+  const behind = open.filter((e) => e.story < cur);
+  const line = (label, body) => `<div class="nx"><span class="nx-l">${label}</span><span class="nx-b">${body}</span></div>`;
+  let html = "";
+  if (nextEnc) {
+    const meths = fresh(nextEnc).map((p) => p.method);
+    const n = new Set(fresh(nextEnc).flatMap((p) => p.species.filter((s) => !s.dupe).map((s) => s.name))).size;
+    const isHere = hereRow && nextEnc === hereRow;
+    html += line("Encounter", `<b class="${isHere ? "nx-here" : ""}">${esc(nextEnc.name || nextEnc.loc)}</b>${isHere ? " · you're here" : ""}${nextEnc.dupe_of ? " · catch again (dupe)" : ""}
+      <span class="muted">· ${esc([...new Set(meths)].join(", "))} · ${n} new species</span>`);
+  } else {
+    html += line("Encounter", '<span class="muted">No open areas ahead</span>');
+  }
+  const nc = run.next_cap;
+  if (nc) html += line("Fight", `<b>${esc(nc.name)}</b>${nc.location ? ` · ${esc(nc.location)}` : ""} <span class="muted">· cap ${nc.level}</span>`);
+  const it = (run.items || []).find((a) => a.order >= cur && !(run.here && a.area === run.here.loc));
+  if (it) html += line("Items", `<b>${esc(it.area)}</b> <span class="muted">· ${esc(it.items.slice(0, 3).map((i) => i.name).join(", "))}${it.items.length > 3 ? ` +${it.items.length - 3}` : ""}</span>`);
+  if (behind.length) html += line("Behind you", `<span class="muted">${esc(behind.slice(0, 4).map((e) => e.name || e.loc).join(", "))}${behind.length > 4 ? ` +${behind.length - 4} more` : ""} still open</span>`);
+  $("#nextBody").innerHTML = html;
 }
 
 const ITEM_KIND = { key: "Key", tm: "TM", evo: "Evo", item: "Item" };

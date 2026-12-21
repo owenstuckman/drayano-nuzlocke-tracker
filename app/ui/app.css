@@ -367,3 +367,8 @@ body.col-right #itemsPanel { display: none; }
 .dupe-note { margin-top: 3px; font-size: 10px; font-weight: 700; color: #222; background: var(--yellow); border-radius: 4px; padding: 1px 6px; display: inline-block; }
 .sp.dupe { opacity: .35; filter: grayscale(1); }
 .here-got.dupe { background: rgba(255, 200, 0, .12); border-radius: 6px; padding: 4px 6px; }
+.nx { display: grid; grid-template-columns: 76px 1fr; gap: 6px; font-size: 12px; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,.05); }
+.nx:last-child { border-bottom: 0; }
+.nx-l { font-size: 10px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); padding-top: 2px; }
+.nx-here { color: var(--yellow); }
+body.col-right #nextPanel { display: none; }

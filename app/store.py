@@ -584,9 +584,9 @@ class Store:
             for e in encounters:
                 by_loc.setdefault(e["loc"], []).append(e)
             rows, used = [], set()
-            for r in gd.get("routes", []):
+            for story, r in enumerate(gd.get("routes", [])):
                 key = gamedata.route_loc_key(r)
-                info = {"name": r.get("name") or key, "url": r.get("url", ""),
+                info = {"name": r.get("name") or key, "url": r.get("url", ""), "story": story,
                         "possible": gamedata.encounters_with_ids(r)}
                 if key in by_loc and key not in used:
                     used.add(key)
@@ -641,7 +641,8 @@ class Store:
             nxt = next((c for c in caps if c["state"] == "todo"), None)
             if nxt:
                 nxt["state"] = "next"
-                next_cap = {"name": nxt["name"], "level": nxt["level"], "kind": nxt.get("kind")}
+                next_cap = {"name": nxt["name"], "level": nxt["level"], "kind": nxt.get("kind"),
+                            "location": nxt.get("location"), "order": nxt.get("order")}
         alive = [e for e in encounters if e["status"] == "alive"]
         dead = [e for e in encounters if e["status"] == "dead"]
         dates = sorted(m["met_date"] for m in mons.values() if m["met_date"])
@@ -674,7 +675,7 @@ class Store:
             "badges": badges, "save_badges": save_badges, "caps_beaten": sorted(marked),
             "playtime": max(latest["playtime"], live["playtime"]) if is_live else latest["playtime"],
             "live": is_live, "save_playtime": latest["playtime"],
-            "hack_id": hack_id or "", "next_cap": next_cap,
+            "hack_id": hack_id or "", "next_cap": next_cap, "reached": reached,
             "started": played[0] if played else "", "last_date": dates[-1] if dates else "",
             "last_played": max(s["mtime"] for s in rs),
             "encounters_count": len(encounters), "alive_count": len(alive), "dead_count": len(dead),
@@ -734,11 +735,15 @@ class Store:
                 e["dupe_of"] = {"loc": prev["loc"], "species": prev["mon"]["species_name"]}
             else:
                 first[r] = e
+        owned = {r: e["mon"]["species_name"] for r, e in first.items()}
+        for e in encounters:  # extra catches (gifts, second Pokémon from an area) are yours too
+            for x in e.get("extras") or []:
+                owned.setdefault(root(x["species"]), x["species_name"])
         for row in rows:
             for p in row.get("possible") or []:
                 for s in p["species"]:
-                    if s.get("id") and root(s["id"]) in first:
-                        s["dupe"] = first[root(s["id"])]["mon"]["species_name"]
+                    if s.get("id") and root(s["id"]) in owned:
+                        s["dupe"] = owned[root(s["id"])]
 
     def _here(self, run_id, prog, gen, rows):
         """Where the player is standing right now, and that area's encounters."""
