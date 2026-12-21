@@ -32,6 +32,8 @@ if sys.platform == "win32":
     _u32.GetWindow.argtypes = [wintypes.HWND, wintypes.UINT]
     _u32.GetWindowRect.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.RECT)]
     _u32.GetWindowLongW.argtypes = [wintypes.HWND, ctypes.c_int]
+    _u32.SetWindowLongW.argtypes = [wintypes.HWND, ctypes.c_int, ctypes.c_long]
+    _u32.ShowWindow.argtypes = [wintypes.HWND, ctypes.c_int]
     _dwm.DwmGetWindowAttribute.argtypes = [wintypes.HWND, wintypes.DWORD, ctypes.c_void_p, wintypes.DWORD]
     for fn in ("IsWindowVisible", "IsIconic", "IsZoomed", "GetWindowTextLengthW", "IsWindow", "GetDpiForWindow"):
         getattr(_u32, fn).argtypes = [wintypes.HWND]
@@ -93,6 +95,7 @@ class Docker(threading.Thread):
         super().__init__(daemon=True)
         self.store = store
         self.hwnd = None       # our window, set once it's shown
+        self.left_hwnd = None  # the boss column (a second, frameless window)
         self.docked = False
         self.saved = None      # our rect before docking
         self.wake = threading.Event()
@@ -124,12 +127,14 @@ class Docker(threading.Thread):
         if not emu or _u32.IsIconic(emu):
             if self.docked and not emu:
                 self.undock()
+            self._show(self.left_hwnd, False)  # no emulator on screen: hide the boss column
             return
         if _u32.IsIconic(me):
             return  # the user minimized us; leave it
         if not self.docked:
             self.saved = _rect(me)
             self.docked = True
+            self._noactivate(me, True)
             self.store.rev += 1
         scale = (_u32.GetDpiForWindow(me) or 96) / 96
         el, et, er, eb = _frame(emu)
@@ -137,21 +142,51 @@ class Docker(threading.Thread):
         width = int(DOCK_WIDTH * scale)
         height = min(max(eb - et, int(MIN_HEIGHT * scale)), wb - wt)
         top = min(max(et, wt), wb - height)
-        if er + width <= wr:
-            left = er                      # right of the emulator
-        elif el - width >= wl:
-            left = el - width              # left of it
-        else:
-            left = wr - width              # no room (maximized/fullscreen): overlay the right edge
-        # convert visible bounds -> window rect (add our invisible border back)
-        r, f = _rect(me), _frame(me)
+        # team column: right of the emulator, or over its right edge when there's no room
+        self._place(me, min(er, wr - width), top, width, height)
+        # boss column: left of the emulator, or over its left edge
+        lh = self.left_hwnd
+        if lh and _u32.IsWindow(lh):
+            self._tool_window(lh)
+            appeared = not _u32.IsWindowVisible(lh)
+            self._show(lh, True)
+            self._noactivate(lh, True)
+            self._place(lh, max(el - width, wl), top, width, height, relayout=appeared)
+
+    def _place(self, hwnd, left, top, width, height, relayout=False):
+        # convert visible bounds -> window rect (add the invisible resize border back)
+        r, f = _rect(hwnd), _frame(hwnd)
         bl, bt, br, bb = f[0] - r[0], f[1] - r[1], r[2] - f[2], r[3] - f[3]
         target = [left - bl, top - bt, left + width + br, top + height + bb]
+        if relayout:  # resized while hidden: bump the size so the web view re-lays out to fill it
+            _u32.SetWindowPos(hwnd, HWND_TOPMOST, target[0], target[1], target[2] - target[0],
+                              target[3] - target[1] - 1, SWP_NOACTIVATE)
+            r = None
         if r != target:
-            _u32.SetWindowPos(me, HWND_TOPMOST, target[0], target[1], target[2] - target[0],
+            _u32.SetWindowPos(hwnd, HWND_TOPMOST, target[0], target[1], target[2] - target[0],
                               target[3] - target[1], SWP_NOACTIVATE)
-        elif not self._topmost(me):
-            _u32.SetWindowPos(me, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+        elif not self._topmost(hwnd):
+            _u32.SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+
+    @staticmethod
+    def _show(hwnd, visible):
+        if hwnd and _u32.IsWindow(hwnd) and bool(_u32.IsWindowVisible(hwnd)) != visible:
+            _u32.ShowWindow(hwnd, 4 if visible else 0)  # SW_SHOWNOACTIVATE / SW_HIDE
+
+    def _tool_window(self, hwnd):
+        """No taskbar button for the boss column (style only takes effect while hidden)."""
+        ex = _u32.GetWindowLongW(hwnd, -20)
+        if not ex & 0x80:  # WS_EX_TOOLWINDOW
+            _u32.ShowWindow(hwnd, 0)
+            _u32.SetWindowLongW(hwnd, -20, (ex | 0x80) & ~0x40000)  # & ~WS_EX_APPWINDOW
+
+    @staticmethod
+    def _noactivate(hwnd, on):
+        """Clicking/scrolling a docked column shouldn't pull keyboard focus away from the game."""
+        ex = _u32.GetWindowLongW(hwnd, -20)
+        new = (ex | 0x08000000) if on else (ex & ~0x08000000)  # WS_EX_NOACTIVATE
+        if new != ex:
+            _u32.SetWindowLongW(hwnd, -20, new)
 
     @staticmethod
     def _topmost(hwnd):
@@ -161,7 +196,9 @@ class Docker(threading.Thread):
         me = self.hwnd
         self.docked = False
         self.store.rev += 1
+        self._show(self.left_hwnd, False)
         if me and _u32.IsWindow(me):
+            self._noactivate(me, False)
             if self.saved:
                 l, t, r, b = self.saved
                 _u32.SetWindowPos(me, HWND_NOTOPMOST, l, t, r - l, b - t, SWP_NOACTIVATE)

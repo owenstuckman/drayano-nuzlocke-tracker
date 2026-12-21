@@ -127,15 +127,17 @@ class Watcher(threading.Thread):
 
 
 class Api:
-    def __init__(self, store: Store, watcher: Watcher):
+    def __init__(self, store: Store, watcher: Watcher, column: str = "main"):
         self._store = store
         self._watcher = watcher
         self._docker = None  # desktop window only
+        self._column = column  # "main" window, or the docked "left" boss column
 
     def get_rev(self):
         return {"rev": self._store.rev, "status": self._watcher.status,
                 "docked": bool(self._docker and self._docker.docked),
-                "dock": self._store.db["settings"].get("dock", True), "can_dock": self._docker is not None}
+                "dock": self._store.db["settings"].get("dock", True), "can_dock": self._docker is not None,
+                "column": self._column, "two_cols": bool(self._docker and self._docker.left_hwnd)}
 
     def set_dock(self, enabled):
         with self._store.lock:
@@ -276,12 +278,12 @@ def _set_clipboard(text: str) -> bool:
         u32.CloseClipboard()
 
 
-def _window_handle(win, docker):
-    """Hand our native window handle to the docker (read on the UI thread)."""
+def _window_handle(win, docker, attr="hwnd"):
+    """Hand a native window handle to the docker (read on the UI thread)."""
     try:
         from System import Action
         form = win.native
-        form.Invoke(Action(lambda: setattr(docker, "hwnd", int(form.Handle.ToInt64()))))
+        form.Invoke(Action(lambda: setattr(docker, attr, int(form.Handle.ToInt64()))))
     except Exception:
         pass
 
@@ -316,6 +318,16 @@ def main():
         docker = dock.Docker(store)
         api._docker = docker
         win.events.shown += lambda: _window_handle(win, docker)
+        # boss column on the other side of the emulator; only shown while docked
+        left_api = Api(store, watcher, column="left")
+        left_api._docker = docker
+        left = webview.create_window("Nuzlocke Tracker - next boss", UI, js_api=left_api, width=440, height=800,
+                                     x=-3000, y=0, frameless=True, easy_drag=False, min_size=(300, 400),
+                                     background_color="#1d1d1f")
+        def left_shown():
+            _set_window_icon(left)
+            _window_handle(left, docker, "left_hwnd")
+        left.events.shown += left_shown
         docker.start()
     func = None
     if "--selftest" in sys.argv:  # report what the page rendered, then quit (used to verify builds)

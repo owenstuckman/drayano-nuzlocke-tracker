@@ -298,3 +298,7 @@ body.mini #liveNote, body.mini #team ~ .title-actions { display: none; }
 body.mini .panel-title .title-actions .btn { padding: 3px 7px; font-size: 10px; }
 body.mini .foe-head { flex-direction: column; align-items: flex-start; gap: 6px; }
 body.mini .foe-actions .btn { padding: 3px 7px; font-size: 10px; }
+/* two docked columns: team on the right of the emulator, next boss on the left */
+body.col-left #teamPanel, body.col-right #capsPanel { display: none; }
+body.col-left #btnUndock { display: none; }
+body.col-left .foe-mon { padding: 6px 8px; }

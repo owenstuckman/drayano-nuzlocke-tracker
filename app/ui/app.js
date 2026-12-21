@@ -54,9 +54,14 @@ const STATUS_LABEL = { team: "Team", boxed: "Boxed", dead: "Dead", gone: "Gone (
 async function refresh(force) {
   const r = await api.get_rev();
   $("#status").textContent = r.status;
-  if (!!r.docked !== !!state.docked) {  // snapped beside the emulator: compact view
-    state.docked = !!r.docked;
+  const leftCol = r.column === "left";  // the docked boss column window
+  if (!!r.docked !== !!state.docked || leftCol !== !!state.leftCol || !!r.two_cols !== !!state.twoCols) {
+    state.docked = !!r.docked || leftCol;  // snapped beside the emulator: compact view
+    state.leftCol = leftCol;
+    state.twoCols = !!r.two_cols;
     document.body.classList.toggle("mini", state.docked);
+    document.body.classList.toggle("col-left", leftCol);
+    document.body.classList.toggle("col-right", state.docked && !leftCol && state.twoCols);
     force = true;
   }
   const dockBtn = $("#btnDock");
