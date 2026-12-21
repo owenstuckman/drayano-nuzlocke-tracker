@@ -624,7 +624,22 @@ class Store:
         })
         for m in view["box"]:
             dex.annotate_own(m, dx)
+        view["here"] = self._here(run_id, prog, gen, rows)
         return view
+
+    def _here(self, run_id, prog, gen, rows):
+        """Where the player is standing right now, and that area's encounters."""
+        if not prog or prog.get("map") is None:
+            return None
+        rp = self._rom_path(run_id)
+        rom = romdata.load(rp) if rp else None
+        maps = (rom or {}).get("maps") or []
+        if not 0 <= prog["map"] < len(maps):
+            return None
+        wild, loc = maps[prog["map"]]
+        name = location_name(gen, loc)
+        return {"map": prog["map"], "loc": name, "wild": wild != 0xFF,
+                "rows": [r for r in rows if r.get("loc") == name]}
 
 
 def is_live_save(path: str) -> bool:

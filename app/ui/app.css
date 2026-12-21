@@ -334,3 +334,17 @@ body.mini #miniBoxWrap { display: block; margin-top: 10px; }
 .tr.beaten { opacity: .5; }
 .tr.beaten .tr-lv { color: var(--green, #6c6); }
 #trCount a { color: var(--muted); }
+/* ---------- encounters where the player is right now */
+#hereNote.here-open { color: var(--green, #6c6); font-weight: 700; }
+.here-got { display: flex; align-items: center; gap: 8px; font-size: 12px; margin-bottom: 6px; }
+.here-got img { width: 40px; height: 30px; object-fit: contain; image-rendering: pixelated; }
+.here-method { margin-top: 6px; }
+.hm-name { font-size: 10px; text-transform: uppercase; letter-spacing: .5px; color: var(--muted); margin-bottom: 3px; }
+.hm-mons { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 3px; }
+.hm-mon { display: flex; align-items: center; gap: 4px; background: var(--panel-2); border: 1px solid #3a3a3e; border-radius: 6px; padding: 1px 6px 1px 2px; font-size: 11px; min-width: 0; }
+.hm-mon img { width: 32px; height: 24px; object-fit: contain; image-rendering: pixelated; flex: none; }
+.hm-n { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hm-r { color: var(--yellow); font-weight: 700; }
+.hm-mon.owned { opacity: .45; }
+.hm-mon.owned .hm-n::after { content: " ✓"; }
+body.col-right #herePanel { display: none; }

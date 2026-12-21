@@ -98,6 +98,7 @@ function render() {
   if (!run) return;
   renderHeader(run);
   renderMini(run);
+  renderHere(run);
   renderTeam(run);
   renderCaps(run);
   renderTab(run);
@@ -461,6 +462,34 @@ function renderEncounters(run) {
 }
 
 // ------------------------------------------------------------------ events
+// ------------------------------------------------------------------ encounters where the player is standing
+function renderHere(run) {
+  const h = run.here;
+  $("#herePanel").hidden = !h;
+  if (!h) return;
+  $("#hereName").textContent = h.loc;
+  const owned = new Set([...(run.team || []), ...(run.box || []), ...(run.grave || []).map((e) => e.mon).filter(Boolean)]
+    .map((m) => m.species_name));
+  const rows = h.rows || [];
+  const got = rows.find((r) => r.mon);
+  const STATUS = { alive: "caught", dead: "died", boxed: "caught", fled: "failed", failed: "failed", missed: "failed" };
+  $("#hereNote").textContent = got ? "" : rows.some((r) => (r.possible || []).length) ? "· first encounter still available!" : "";
+  $("#hereNote").classList.toggle("here-open", !got && rows.some((r) => (r.possible || []).length));
+  let html = "";
+  if (got) {
+    const m = got.mon;
+    html += `<div class="here-got"><img src="${iconUrl(m)}"><span>Your encounter: <b>${esc(m.nickname || m.species_name)}</b>
+      <span class="muted">${esc(m.species_name)} · ${esc(STATUS[got.status] || got.status || "")}</span></span></div>`;
+  }
+  const methods = rows.flatMap((r) => r.possible || []);
+  html += methods.length ? methods.map((p) => `<div class="here-method"><div class="hm-name">${esc(p.method)}${p.rates_note ? ` <span class="muted" title="${esc(p.rates_note)}">ⓘ</span>` : ""}</div>
+      <div class="hm-mons">${p.species.map((s) => `<span class="hm-mon ${owned.has(s.name) ? "owned" : ""}" title="${esc(s.name)}${s.rate != null ? ` · ${s.rate}%` : ""}${owned.has(s.name) ? " · already caught (dupe)" : ""}">
+        <img src="${SPR}versions/generation-vii/icons/${formId(s.name, "") || s.id}.png" onerror="this.style.visibility='hidden'">
+        <span class="hm-n">${esc(s.name)}</span>${s.rate != null ? `<span class="hm-r">${s.rate}%</span>` : ""}</span>`).join("")}</div></div>`).join("")
+    : `<div class="muted">${h.wild ? "No encounter data for this area yet." : "No wild Pokémon here."}</div>`;
+  $("#hereBody").innerHTML = html;
+}
+
 function renderMiniBox(run) {
   const box = (run.box || []).filter((m) => m);
   $("#miniBox").innerHTML = box.length ? box.map((m) => {

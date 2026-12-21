@@ -7,7 +7,7 @@
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=19">
+<link rel="stylesheet" href="app.css?v=20">
 </head>
 <body>
 <aside id="sidebar">
@@ -58,6 +58,10 @@
       <div id="miniBoxWrap"><div class="mbx-title">Box <span class="count" id="miniBoxCount"></span></div><div id="miniBox"></div></div>
     </section>
 
+    <section class="panel" id="herePanel" hidden>
+      <div class="panel-title">📍 <span id="hereName"></span> <span class="tiny" id="hereNote"></span></div>
+      <div id="hereBody"></div>
+    </section>
     <section class="panel" id="capsPanel">
       <div class="panel-title">Level caps <span class="tiny" id="capHint"></span></div>
       <div id="caps" class="caps"></div>
@@ -118,6 +122,6 @@
   </div>
 </div>
 <div id="toast" class="toast" hidden></div>
-<script src="app.js?v=21"></script>
+<script src="app.js?v=22"></script>
 </body>
 </html>
