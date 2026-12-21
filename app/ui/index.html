@@ -7,7 +7,7 @@
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css?v=17">
+<link rel="stylesheet" href="app.css?v=18">
 </head>
 <body>
 <aside id="sidebar">
@@ -55,12 +55,18 @@
       <div class="panel-title">Team <span id="liveBadge" class="live" hidden>● LIVE</span> <span class="tiny" id="liveNote"></span>
         <span class="title-actions"><button class="btn small" id="btnCopyTeam" title="Copy your party in Showdown format (paste into a damage calc or Showdown)">⧉ Copy my team</button></span></div>
       <div id="team" class="team"></div>
+      <div id="miniBoxWrap"><div class="mbx-title">Box <span class="count" id="miniBoxCount"></span></div><div id="miniBox"></div></div>
     </section>
 
     <section class="panel" id="capsPanel">
       <div class="panel-title">Level caps <span class="tiny" id="capHint"></span></div>
       <div id="caps" class="caps"></div>
       <div id="foe" class="foe"></div>
+      <div id="trWrap">
+        <div class="tr-head"><span class="foe-title" id="trTitle">Trainers on the way</span> <span class="count" id="trCount"></span>
+          <input id="trSearch" type="search" placeholder="Search any trainer, place or Pokémon…"></div>
+        <div id="trList"></div>
+      </div>
     </section>
 
     <nav class="tabs" id="tabs">
@@ -112,6 +118,6 @@
   </div>
 </div>
 <div id="toast" class="toast" hidden></div>
-<script src="app.js?v=16"></script>
+<script src="app.js?v=19"></script>
 </body>
 </html>

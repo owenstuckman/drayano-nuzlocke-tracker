@@ -14,7 +14,7 @@ import sys
 import time
 from ctypes import wintypes
 
-from saveparse import G4_LAYOUTS, _pick_block, parse_pkm
+from saveparse import G4_LAYOUTS, _pick_block, decode_g4, parse_pkm
 
 EMULATORS = ("melonds.exe", "desmume.exe", "desmume-vs2019-x64.exe", "nocashgba.exe", "no$gba.exe")
 
@@ -183,6 +183,46 @@ class LiveReader:
             return None
         self.last_scan[anchor] = now
         return self._scan(anchor, d_party, d_time, fmt)
+
+    def read_boxes(self, save_bytes: bytes, gen: int):
+        """Live PC boxes (list of Mon) for a game we're already locked onto, or None.
+
+        Gen 4 keeps its storage block in RAM laid out exactly like the save file, at the
+        same distance from the trainer name as in the save.
+        """
+        if gen != 4:
+            return None
+        a = save_anchor(save_bytes, gen)
+        cached = a and self.cache.get(a[0])
+        if not cached:
+            return None
+        for L in G4_LAYOUTS.values():
+            g = _pick_block(save_bytes, L["gen_off"], L["gen_size"], L["foot"], L["cnt"])
+            s = _pick_block(save_bytes, L["sto_off"], L["sto_size"], L["foot"], L["cnt"])
+            if g is None or s is None:
+                continue
+            base = cached[1] + (s - (g + L["name"]))  # storage block start in emulator memory
+            p = _Proc(cached[0])
+            if not p.h:
+                return None
+            try:
+                sto = p.read(base, L["sto_size"])
+            finally:
+                p.close()
+            if not sto or len(sto) != L["sto_size"]:
+                return None
+            names, boxes = [], []
+            for b in range(18):
+                no = L["boxnames"] + b * 0x28
+                names.append(decode_g4(sto[no:no + 0x28]) or f"Box {b + 1}")
+            for b in range(18):
+                for slot in range(30):
+                    off = L["box0"] + b * L["stride"] + slot * 136
+                    m = parse_pkm(sto[off:off + 136], 4, "box", box=b, slot=slot, box_name=names[b])
+                    if m:
+                        boxes.append(m)
+            return boxes
+        return None
 
     def _scan(self, anchor, d_party, d_time, fmt):
         for pid in emulator_pids():

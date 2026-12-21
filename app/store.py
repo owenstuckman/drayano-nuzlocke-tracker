@@ -294,13 +294,14 @@ class Store:
         return p
 
     # ------------------------------------------------------------ edits
-    def set_live(self, run_id, party, playtime):
-        """Record the party read from emulator RAM; bump rev only when something visible changed."""
+    def set_live(self, run_id, party, playtime, boxes=None):
+        """Record the party (and PC, when readable) from emulator RAM; bump rev only on visible changes."""
         with self.lock:
             old = self.live.get(run_id)
             sig = [(m["key"], m["level"], m["hp"], m["max_hp"], m["species"], m["moves"], m["item"]) for m in party]
+            sig += [(m["key"], m["box"], m["slot"], m["level"], m["species"]) for m in boxes or []]
             changed = not old or old["sig"] != sig or time.time() - old["time"] > LIVE_TTL
-            self.live[run_id] = {"party": party, "playtime": playtime, "time": time.time(), "sig": sig}
+            self.live[run_id] = {"party": party, "boxes": boxes, "playtime": playtime, "time": time.time(), "sig": sig}
             if changed:
                 self.rev += 1
 
@@ -365,6 +366,28 @@ class Store:
             out.sort(key=lambda r: (r["active"], r["won"], r["last_played"]), reverse=True)
             return out
 
+    def trainers(self, run_id, lo=0, hi=999, query=""):
+        """Every trainer whose strongest mon is in (lo, hi], or matching a search, with battle details."""
+        run = self.db["runs"].get(run_id)
+        if not run:
+            return []
+        dx = dex.get(run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"]), run["game"])
+        if not dx:
+            return []
+        q = (query or "").strip().lower()
+        out = []
+        for t in dx.get("trainers", []):
+            if q:
+                if q not in f"{t['name']} {t['loc']}".lower() and not any(q in m["species"].lower() for m in t["mons"]):
+                    continue
+            elif not lo < t["ace"] <= hi:
+                continue
+            out.append({**t, "mons": [dex.annotate_foe({**m, "id": gamedata.species_id(m["species"])}, dx)
+                                      for m in t["mons"]]})
+            if len(out) >= 150:
+                break
+        return out
+
     def run_view(self, run_id, light=False):
         run = self.db["runs"].get(run_id)
         if not run:
@@ -393,7 +416,10 @@ class Store:
         if is_live:  # party read from the running game beats the last in-game save
             lkeys = {m["key"] for m in live["party"]}
             cur = {}
-            for m in latest["mons"]:
+            for m in live.get("boxes") or []:  # PC read live too: it replaces the saved boxes outright
+                cur[m["key"]] = m
+                mons.setdefault(m["key"], dict(m))
+            for m in latest["mons"] if live.get("boxes") is None else []:
                 if m["key"] in lkeys:
                     continue
                 if m["where"] == "party":  # left the party since the last save -> must be in the PC
@@ -542,6 +568,8 @@ class Store:
             "locations": all_locations(gen),
             "box_names": latest["box_names"],
         })
+        for m in view["box"]:
+            dex.annotate_own(m, dx)
         return view
 
 

@@ -187,9 +187,9 @@ const CAT_NAME = { phys: "Physical", spec: "Special", status: "Status" };
 function movesList(m) {
   const info = m.move_info && m.move_info.length ? m.move_info : (m.moves || []).map((name) => ({ name }));
   if (!info.length) return "";
-  return `<ul class="moves">${info.map((mv) => `<li class="t-${esc(mv.type || "none")}" title="${esc([mv.type, CAT_NAME[mv.cat], mv.power ? mv.power + " power" : ""].filter(Boolean).join(" · "))}">
+  return `<ul class="moves">${info.map((mv) => `<li class="t-${esc(mv.type || "none")}" title="${esc([mv.type, CAT_NAME[mv.cat], mv.power > 1 ? mv.power + " power" : mv.power === 1 ? "variable damage" : ""].filter(Boolean).join(" · "))}">
       <span class="mv-name">${esc(clean(mv.name))}</span>
-      <span class="mv-pow">${mv.cat ? `<i>${CAT_ICON[mv.cat] || ""}</i>` : ""}${mv.power ? mv.power : mv.cat === "status" ? "" : "—"}</span></li>`).join("")}</ul>`;
+      <span class="mv-pow">${mv.cat ? `<i>${CAT_ICON[mv.cat] || ""}</i>` : ""}${mv.power > 1 ? mv.power : mv.power === 1 ? "var" : mv.cat === "status" ? "" : "—"}</span></li>`).join("")}</ul>`;
 }
 
 function monCard(m, game, extra = "") {
@@ -276,7 +276,17 @@ function renderFoe(run) {
     `<button class="chip-btn ${i === Math.min(state.capVar, teams.length - 1) ? "on" : ""}" data-var="${i}">${esc(v.label || "Team " + (i + 1))}</button>`).join("")}</div>` : "";
   const beat = c.kind === "gym" && c.badge != null
     ? `<button class="btn small ghost" id="btnBeat">${c.state === "beaten" ? "Unmark beaten" : "Mark beaten"}</button>` : "";
-  const cards = t ? t.mons.map((m) => {
+  const cards = t ? t.mons.map(foeMonCard).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
+  $("#foe").innerHTML = `<div class="foe-head">
+      <div><span class="foe-title">${esc(c.name)}</span> <span class="muted">${esc(c.location || "")} · cap ${c.level}${t && t.double ? " · double battle" : ""}</span></div>
+      <div class="foe-actions">${beat}
+        ${t ? `<button class="btn small" id="btnCopyFoe" title="Copy this team in Showdown format">⧉ Copy enemy team</button>
+        <button class="btn small" id="btnCopyBoth" title="Copy your team and this team together">⧉ Copy both</button>` : ""}</div></div>
+    ${tabs}<div class="foe-team">${cards}</div>`;
+  loadTrainers(run);
+}
+
+function foeMonCard(m) {
     const over = m.level;
     const fid = formId(m.species, m.form) || m.id;
     const img = fid ? `<img src="${SPR}versions/generation-vii/icons/${fid}.png" onerror="this.onerror=null;this.src='${SPR}${fid}.png'">`
@@ -290,13 +300,38 @@ function renderFoe(run) {
       <div class="fm-sub">${sub.map((x) => (x.startsWith("<span") ? x : esc(x))).join(" · ")}</div>
       ${statsGrid(m.stats, m.nature)}${movesList(m)}
     </div>`;
-  }).join("") : `<div class="muted">No team data for this battle yet${(run.docs || []).length ? " — see the docs links above" : ""}.</div>`;
-  $("#foe").innerHTML = `<div class="foe-head">
-      <div><span class="foe-title">${esc(c.name)}</span> <span class="muted">${esc(c.location || "")} · cap ${c.level}${t && t.double ? " · double battle" : ""}</span></div>
-      <div class="foe-actions">${beat}
-        ${t ? `<button class="btn small" id="btnCopyFoe" title="Copy this team in Showdown format">⧉ Copy enemy team</button>
-        <button class="btn small" id="btnCopyBoth" title="Copy your team and this team together">⧉ Copy both</button>` : ""}</div></div>
-    ${tabs}<div class="foe-team">${cards}</div>`;
+}
+
+// ------------------------------------------------------------------ every trainer on the way to a cap
+function trainerRange(run) {
+  const c = run.level_caps[state.capSel];
+  if (!c) return null;
+  const prev = state.capSel > 0 ? run.level_caps[state.capSel - 1].level : 0;
+  return [prev < c.level ? prev : c.level - 3, c.level];
+}
+async function loadTrainers(run) {
+  const range = trainerRange(run);
+  const q = $("#trSearch").value.trim();
+  const key = JSON.stringify([run.id, run.hack, range, q]);
+  if (key === state.trKey) return;  // unchanged: keep the list (and what's expanded) as it is
+  state.trKey = key;
+  if (!range && !q) { $("#trList").innerHTML = ""; return; }
+  const list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q);
+  if (key !== state.trKey) return;  // a newer request superseded this one
+  state.trainers = list;
+  $("#trTitle").textContent = q ? `Trainers matching “${q}”` : `Trainers on the way · Lv ${range[0] + 1}–${range[1]}`;
+  $("#trCount").textContent = `${list.length}${list.length >= 150 ? "+" : ""}`;
+  state.trOpen = state.trOpen || new Set();
+  $("#trList").innerHTML = list.length ? list.map((t) => `<div class="tr ${state.trOpen.has(t.id) ? "open" : ""}" data-tr="${t.id}">
+      <div class="tr-row"><span class="tr-lv">${t.ace}</span>
+        <span class="tr-name">${esc(t.name)}${t.loc ? ` <span class="muted">· ${esc(t.loc)}</span>` : ""}${t.double ? ' <span class="tr-dbl">double</span>' : ""}</span>
+        <span class="tr-icons">${t.mons.map((m) => { const id = formId(m.species, m.form) || m.id; return id ? `<img src="${SPR}versions/generation-vii/icons/${id}.png" title="${esc(m.species)} Lv${m.level}" onerror="this.style.display='none'">` : ""; }).join("")}</span></div>
+      <div class="tr-body">${state.trOpen.has(t.id) ? trainerBody(t) : ""}</div></div>`).join("")
+    : `<div class="muted">No trainers ${q ? "match that search" : "in this level range"}.</div>`;
+}
+function trainerBody(t) {
+  return `<div class="tr-actions"><button class="btn small" data-copytr="${t.id}">⧉ Copy team</button></div>
+    <div class="foe-team">${t.mons.map(foeMonCard).join("")}</div>`;
 }
 
 async function copyText(text, what) {
@@ -405,7 +440,18 @@ function renderEncounters(run) {
 }
 
 // ------------------------------------------------------------------ events
+function renderMiniBox(run) {
+  const box = (run.box || []).filter((m) => m);
+  $("#miniBox").innerHTML = box.length ? box.map((m) => {
+    const id = formId(m.species_name, formOf(m)) || m.species;
+    const tip = [`${m.nickname || m.species_name} Lv${m.level}`, (m.types || []).join("/"), m.ability, m.nature, m.box_name].filter(Boolean).join(" · ");
+    return `<div class="mb-mon" title="${esc(tip)}"><img src="${SPR}versions/generation-vii/icons/${id}.png" onerror="this.onerror=null;this.src='${SPR}${id}.png'"><span>${m.level}</span></div>`;
+  }).join("") : '<div class="muted">Box is empty</div>';
+  $("#miniBoxCount").textContent = box.length;
+}
+
 function renderMini(run) {
+  renderMiniBox(run);
   const nc = run.next_cap;
   $("#miniBar .mb-title").innerHTML = `<b>${esc(run.hack)}</b>${run.attempt ? ` · Attempt ${run.attempt}` : ""}`
     + (nc ? ` · <span class="mb-cap">cap ${nc.level} ${esc(nc.name)}</span>` : "")
@@ -444,6 +490,31 @@ function bind() {
     if (!c) return;
     state.capSel = +c.dataset.i; state.capVar = 0;
     renderCaps(state.run);
+  });
+  const search = $("#trSearch");
+  search.addEventListener("mousedown", () => {  // docked columns don't take focus; ask for it while typing
+    if (state.docked && api.keyboard) api.keyboard(true).then(() => search.focus());
+  });
+  search.addEventListener("blur", () => { if (state.docked && api.keyboard) api.keyboard(false); });
+  search.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape") search.value = "";
+    if (ev.key === "Enter" || ev.key === "Escape") { search.blur(); loadTrainers(state.run); }
+  });
+  $("#trSearch").addEventListener("input", () => {
+    clearTimeout(state.trT);
+    state.trT = setTimeout(() => state.run && loadTrainers(state.run), 250);
+  });
+  $("#trList").addEventListener("click", (ev) => {
+    const cp = ev.target.closest("[data-copytr]");
+    const t = cp && state.trainers.find((x) => x.id === +cp.dataset.copytr);
+    if (t) return copyText(`=== [${sdGen(state.run)}] ${t.name} ===\n\n` + foeTeamText(t), `${t.name}'s team`);
+    const row = ev.target.closest(".tr-row");
+    if (!row) return;
+    const el = row.parentElement, id = +el.dataset.tr;
+    const open = !state.trOpen.has(id);
+    open ? state.trOpen.add(id) : state.trOpen.delete(id);
+    el.classList.toggle("open", open);
+    el.querySelector(".tr-body").innerHTML = open ? trainerBody(state.trainers.find((x) => x.id === id)) : "";
   });
   $("#foe").addEventListener("click", async (ev) => {
     const run = state.run;

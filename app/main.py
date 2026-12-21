@@ -73,7 +73,9 @@ class Watcher(threading.Thread):
                     got = self.live.read_party(data, gen, allow_scan=allow_scan)
                     if got:
                         party, playtime = got
-                        self.store.set_live(rid, [m.to_dict() for m in party], playtime)
+                        boxes = self.live.read_boxes(data, gen)
+                        self.store.set_live(rid, [m.to_dict() for m in party], playtime,
+                                            None if boxes is None else [m.to_dict() for m in boxes])
                         return
         except Exception as e:
             self.status = f"live read error: {e}"
@@ -154,6 +156,16 @@ class Api:
     def get_run(self, run_id):
         with self._store.lock:
             return self._store.run_view(run_id)
+
+    def keyboard(self, on):
+        """A docked column wants (or is done with) the keyboard."""
+        if self._docker:
+            self._docker.keyboard(self._column, bool(on))
+        return True
+
+    def get_trainers(self, run_id, lo=0, hi=999, query=""):
+        with self._store.lock:
+            return self._store.trainers(run_id, lo, hi, query)
 
     def new_run_plan(self, run_id):
         return self._store.new_run_plan(run_id)

@@ -46,9 +46,39 @@ def main():
                  for k, v in data["moves"].items()}
         poks = {norm(k): [k, v.get("types", []), [v["bs"].get(s, 0) for s in STATS]]
                 for k, v in data["poks"].items() if v.get("bs")}
+        trainers = build_trainers(data.get("formatted_sets") or {})
         with open(os.path.join(OUT, dex_id + ".json"), "w", encoding="utf-8") as f:
-            json.dump({"source": fn, "moves": moves, "poks": poks}, f, ensure_ascii=False, separators=(",", ":"))
-        print(f"{dex_id}: {len(moves)} moves, {len(poks)} species")
+            json.dump({"source": fn, "moves": moves, "poks": poks, "trainers": trainers}, f,
+                      ensure_ascii=False, separators=(",", ":"))
+        print(f"{dex_id}: {len(moves)} moves, {len(poks)} species, {len(trainers)} trainers")
+
+
+def build_trainers(sets):
+    """Every trainer's party: [{id, name, loc, double, ace, mons:[...]}], sorted by ace level."""
+    by_id = {}
+    for species, entries in sets.items():
+        for key, v in entries.items():
+            tid = v.get("tr_id")
+            if tid is None:
+                continue
+            label = re.sub(r"^Lvl \d+ ", "", key).strip()
+            name, _, loc = label.partition(" - ")
+            name = re.sub(r"_[MF]", "", name).replace("_", " ").strip()
+            t = by_id.setdefault(tid, {"id": tid, "name": name, "loc": loc.strip(),
+                                       "double": "double" in (v.get("battle_type") or "").lower(), "mons": []})
+            item = v.get("item") or ""
+            ivs = v.get("ivs") or {}
+            t["mons"].append({"species": species, "form": v.get("form") or "", "level": v.get("level"),
+                              "item": "" if item in ("-", "None") else item, "ability": v.get("ability") or "",
+                              "nature": v.get("nature") or "", "moves": [m for m in v.get("moves", []) if m and m != "-"],
+                              "ivs": ivs.get("hp", 31), "_i": v.get("sub_index", 0)})
+    out = []
+    for t in by_id.values():
+        t["mons"].sort(key=lambda m: m.pop("_i"))
+        t["ace"] = max((m["level"] or 0) for m in t["mons"])
+        out.append(t)
+    out.sort(key=lambda t: (t["ace"], t["id"]))
+    return out
 
 
 if __name__ == "__main__":

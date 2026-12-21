@@ -34,10 +34,21 @@ if sys.platform == "win32":
     _u32.GetWindowLongW.argtypes = [wintypes.HWND, ctypes.c_int]
     _u32.SetWindowLongW.argtypes = [wintypes.HWND, ctypes.c_int, ctypes.c_long]
     _u32.ShowWindow.argtypes = [wintypes.HWND, ctypes.c_int]
+    _u32.SetForegroundWindow.argtypes = [wintypes.HWND]
+    _u32.GetForegroundWindow.restype = wintypes.HWND
+    _u32.GetClassNameW.argtypes = [wintypes.HWND, wintypes.LPWSTR, ctypes.c_int]
+    _u32.GetClientRect.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.RECT)]
+    _WINEVENTPROC = ctypes.WINFUNCTYPE(None, wintypes.HANDLE, wintypes.DWORD, wintypes.HWND, wintypes.LONG,
+                                       wintypes.LONG, wintypes.DWORD, wintypes.DWORD)
+    _u32.SetWinEventHook.restype = wintypes.HANDLE
+    _u32.SetWinEventHook.argtypes = [wintypes.DWORD, wintypes.DWORD, wintypes.HMODULE, _WINEVENTPROC,
+                                     wintypes.DWORD, wintypes.DWORD, wintypes.DWORD]
     _dwm.DwmGetWindowAttribute.argtypes = [wintypes.HWND, wintypes.DWORD, ctypes.c_void_p, wintypes.DWORD]
     for fn in ("IsWindowVisible", "IsIconic", "IsZoomed", "GetWindowTextLengthW", "IsWindow", "GetDpiForWindow"):
         getattr(_u32, fn).argtypes = [wintypes.HWND]
 
+NEUTRAL_CLASSES = {"Shell_TrayWnd", "Shell_SecondaryTrayWnd", "Progman", "WorkerW", "MultitaskingViewFrame",
+                   "XamlExplorerHostIslandWindow", "TopLevelWindowForOverflowXamlIsland", "ForegroundStaging"}
 HWND_TOPMOST, HWND_NOTOPMOST = wintypes.HWND(-1), wintypes.HWND(-2)
 SWP_NOACTIVATE = 0x0010
 SWP_NOMOVE_NOSIZE = 0x0001 | 0x0002
@@ -99,6 +110,8 @@ class Docker(threading.Thread):
         self.docked = False
         self.saved = None      # our rect before docking
         self.wake = threading.Event()
+        self.emu = None
+        self.on_top = None     # are the columns currently above everything?
 
     @property
     def enabled(self):
@@ -111,6 +124,7 @@ class Docker(threading.Thread):
             _u32.SetThreadDpiAwarenessContext(ctypes.c_void_p(-4))
         except Exception:
             pass
+        threading.Thread(target=self._hook_events, daemon=True).start()
         while True:
             try:
                 self.step()
@@ -119,11 +133,42 @@ class Docker(threading.Thread):
             self.wake.wait(0.4)
             self.wake.clear()
 
+    def _hook_events(self):
+        """React instantly when the foreground app changes or the emulator moves."""
+        def on_event(_hook, event, hwnd, id_object, _child, _thread, _time):
+            if event == 3 or (id_object == 0 and hwnd and hwnd == self.emu):
+                self.wake.set()
+        self._proc = _WINEVENTPROC(on_event)  # keep a reference alive
+        _u32.SetWinEventHook(3, 3, None, self._proc, 0, 0, 0)            # EVENT_SYSTEM_FOREGROUND
+        _u32.SetWinEventHook(0x800B, 0x800B, None, self._proc, 0, 0, 0)  # EVENT_OBJECT_LOCATIONCHANGE
+        msg = wintypes.MSG()
+        while _u32.GetMessageW(ctypes.byref(msg), None, 0, 0) > 0:
+            _u32.TranslateMessage(ctypes.byref(msg))
+            _u32.DispatchMessageW(ctypes.byref(msg))
+
+    def _game_in_front(self, emu):
+        """True while the emulator (or one of our columns) is the active app; None if unclear."""
+        fg = _u32.GetForegroundWindow()
+        if not fg:
+            return None
+        if fg in (self.hwnd, self.left_hwnd, emu):
+            return True
+        pid = wintypes.DWORD()
+        _u32.GetWindowThreadProcessId(fg, ctypes.byref(pid))
+        if pid.value in livemem.emulator_pids():
+            return True  # melonDS's own dialogs count as melonDS
+        cls = ctypes.create_unicode_buffer(64)
+        _u32.GetClassNameW(fg, cls, 64)
+        if cls.value in NEUTRAL_CLASSES:
+            return None  # taskbar, desktop, alt-tab: keep whatever we were doing
+        return False
+
     def step(self):
         me = self.hwnd
         if not me or not _u32.IsWindow(me):
             return
         emu = find_emulator_window() if self.enabled else None
+        self.emu = emu
         if not emu or _u32.IsIconic(emu):
             if self.docked and not emu:
                 self.undock()
@@ -134,6 +179,7 @@ class Docker(threading.Thread):
         if not self.docked:
             self.saved = _rect(me)
             self.docked = True
+            self.on_top = None
             self._noactivate(me, True)
             self.store.rev += 1
         scale = (_u32.GetDpiForWindow(me) or 96) / 96
@@ -142,31 +188,61 @@ class Docker(threading.Thread):
         width = int(DOCK_WIDTH * scale)
         height = min(max(eb - et, int(MIN_HEIGHT * scale)), wb - wt)
         top = min(max(et, wt), wb - height)
-        # team column: right of the emulator, or over its right edge when there's no room
-        self._place(me, min(er, wr - width), top, width, height)
-        # boss column: left of the emulator, or over its left edge
-        lh = self.left_hwnd
-        if lh and _u32.IsWindow(lh):
+        lh = self.left_hwnd if self.left_hwnd and _u32.IsWindow(self.left_hwnd) else None
+        if er + width <= wr and el - width >= wl:   # room on both sides: sit outside the emulator
+            right_x, left_x, w = er, el - width, width
+        else:  # overlay the black bars beside the DS screens, filling them
+            w = self._bar_width(emu, scale) or width
+            right_x, left_x = min(er, wr) - w, max(el, wl)
+        self._place(me, right_x, top, w, height)
+        if lh:
             self._tool_window(lh)
             appeared = not _u32.IsWindowVisible(lh)
             self._show(lh, True)
             self._noactivate(lh, True)
-            self._place(lh, max(el - width, wl), top, width, height, relayout=appeared)
+            self._place(lh, left_x, top, w, height, relayout=appeared)
+        # stay above the game only while it's the app in front; otherwise drop behind whatever is
+        front = self._game_in_front(emu)
+        if front is None:
+            front = self.on_top if self.on_top is not None else True
+        for h in (me, lh):
+            if not h:
+                continue
+            if front and (not self._topmost(h) or self.on_top is not True):
+                _u32.SetWindowPos(h, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+            elif not front and self.on_top is not False:
+                _u32.SetWindowPos(h, HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+                fg = _u32.GetForegroundWindow()
+                if fg:  # tuck in right behind the app the user switched to
+                    _u32.SetWindowPos(h, fg, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+        self.on_top = front
+
+    @staticmethod
+    def _bar_width(emu, scale):
+        """Width of the black bar beside the DS screens (melonDS's vertical layout), or None."""
+        r = wintypes.RECT()
+        if not _u32.GetClientRect(emu, ctypes.byref(r)) or r.bottom <= 0:
+            return None
+        menu = int(24 * scale)  # melonDS's menu bar sits inside the client area
+        screens = (r.bottom - menu) * 256 / 384  # two 256x192 screens stacked, aspect kept
+        bar = int((r.right - screens) / 2) - int(6 * scale)
+        if bar < int(300 * scale):
+            return None  # wide/horizontal layout: no usable bar, fall back to the fixed width
+        return min(bar, int(900 * scale))
 
     def _place(self, hwnd, left, top, width, height, relayout=False):
         # convert visible bounds -> window rect (add the invisible resize border back)
         r, f = _rect(hwnd), _frame(hwnd)
         bl, bt, br, bb = f[0] - r[0], f[1] - r[1], r[2] - f[2], r[3] - f[3]
         target = [left - bl, top - bt, left + width + br, top + height + bb]
+        flags = SWP_NOACTIVATE | 0x0004  # SWP_NOZORDER: z-order is handled in step()
         if relayout:  # resized while hidden: bump the size so the web view re-lays out to fill it
-            _u32.SetWindowPos(hwnd, HWND_TOPMOST, target[0], target[1], target[2] - target[0],
-                              target[3] - target[1] - 1, SWP_NOACTIVATE)
+            _u32.SetWindowPos(hwnd, None, target[0], target[1], target[2] - target[0],
+                              target[3] - target[1] - 1, flags)
             r = None
         if r != target:
-            _u32.SetWindowPos(hwnd, HWND_TOPMOST, target[0], target[1], target[2] - target[0],
-                              target[3] - target[1], SWP_NOACTIVATE)
-        elif not self._topmost(hwnd):
-            _u32.SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+            _u32.SetWindowPos(hwnd, None, target[0], target[1], target[2] - target[0],
+                              target[3] - target[1], flags)
 
     @staticmethod
     def _show(hwnd, visible):
@@ -187,6 +263,19 @@ class Docker(threading.Thread):
         new = (ex | 0x08000000) if on else (ex & ~0x08000000)  # WS_EX_NOACTIVATE
         if new != ex:
             _u32.SetWindowLongW(hwnd, -20, new)
+
+    def keyboard(self, column, on):
+        """Let a docked column take the keyboard (to type a search), then hand it back to the game."""
+        hwnd = self.left_hwnd if column == "left" else self.hwnd
+        if not (self.docked and hwnd and _u32.IsWindow(hwnd)):
+            return
+        self._noactivate(hwnd, not on)
+        if on:
+            _u32.SetForegroundWindow(hwnd)
+        else:
+            emu = find_emulator_window()
+            if emu:
+                _u32.SetForegroundWindow(emu)
 
     @staticmethod
     def _topmost(hwnd):
