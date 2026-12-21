@@ -304,6 +304,7 @@ function renderFoe(run) {
         <button class="btn small" id="btnCopyBoth" title="Copy your team and this team together">⧉ Copy both</button>` : ""}</div></div>
     ${tabs}<div class="foe-team">${cards}</div>`;
   loadTrainers(run);
+  renderItems(run);
 }
 
 function foeMonCard(m) {
@@ -496,7 +497,38 @@ function renderHere(run) {
         <img src="${SPR}versions/generation-vii/icons/${formId(s.name, "") || s.id}.png" onerror="this.style.visibility='hidden'">
         <span class="hm-n">${esc(s.name)}</span>${s.rate != null ? `<span class="hm-r">${s.rate}%</span>` : ""}</span>`).join("")}</div></div>`).join("")
     : `<div class="muted">${h.wild ? "No encounter data for this area yet." : "No wild Pokémon here."}</div>`;
+  if ((h.items || []).length) html += `<div class="here-method"><div class="hm-name">Items here</div>${itemRows(h.items)}</div>`;
   $("#hereBody").innerHTML = html;
+}
+
+const ITEM_KIND = { key: "Key", tm: "TM", evo: "Evo", item: "Item" };
+function itemRows(items) {
+  return items.map((i) => `<div class="it it-${i.kind}"><span class="it-kind">${ITEM_KIND[i.kind] || ""}</span>
+    <span class="it-name">${esc(i.name)}${i.buy ? ' <span class="it-buy">buy</span>' : ""}</span><span class="it-how">${esc(i.how)}</span></div>`).join("");
+}
+function renderItems(run) {
+  const areas = run.items || [];
+  $("#itemsPanel").hidden = !areas.length;
+  if (!areas.length) return;
+  // the selected fight's stretch of the story: after the previous fight's area, up to this one's
+  const caps = run.level_caps || [];
+  const sel = state.capSel ?? -1;
+  const capOrder = (i) => { for (let k = i; k >= 0; k--) if (caps[k] && caps[k].order != null) return caps[k].order; return -1; };
+  const hi = sel >= 0 ? capOrder(sel) : -1;
+  let lo = -1;
+  for (let k = sel - 1; k >= 0; k--) { const o = capOrder(k); if (o < hi) { lo = o; break; } }
+  const showAll = state.itShowAll;
+  // show all: places still ahead first, the ones already visited at the end
+  const list = showAll ? [...areas.filter((a) => !a.passed), ...areas.filter((a) => a.passed)]
+    : areas.filter((a) => a.order > lo && a.order <= hi);
+  const cap = caps[sel];
+  $("#itTitle").textContent = showAll ? "All important items" : `Items before ${cap ? cap.name : "the next fight"}`;
+  $("#itCount").innerHTML = `<a href="#" id="itToggle" class="it-toggle">${showAll ? "only this stretch" : "show all areas"}</a>`;
+  $("#itList").innerHTML = (list.length ? list.map((a) => `<div class="it-area ${showAll && a.passed ? "passed" : ""}">
+      <div class="tr-loc">${esc(a.area)}${showAll && a.passed ? " · been here" : ""}</div>${itemRows(a.items)}</div>`).join("")
+    : '<div class="muted">No important items in this stretch.</div>')
+    + (showAll && (run.items_general || []).length ? `<div class="it-area"><div class="tr-loc">Anywhere</div>${itemRows(run.items_general)}</div>` : "");
+  $("#itToggle").onclick = (e) => { e.preventDefault(); state.itShowAll = !state.itShowAll; renderItems(run); };
 }
 
 function renderMiniBox(run) {

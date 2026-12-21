@@ -1,0 +1,811 @@
+{
+ "source": "Drayano, 'Important Item Locations' (Sacred Gold & Storm Silver docs); HMs and story key items from vanilla HGSS",
+ "general": [
+  {
+   "name": "Covenant Orb",
+   "kind": "evo",
+   "how": "Received after finishing any in-game trade",
+   "buy": false
+  }
+ ],
+ "areas": [
+  {
+   "area": "New Bark Town",
+   "at": "New Bark Town",
+   "items": [
+    {
+     "name": "Bicycle",
+     "kind": "key",
+     "how": "From Mom at the start of the game",
+     "buy": false
+    },
+    {
+     "name": "GB Sounds",
+     "kind": "key",
+     "how": "From Mom at the start of the game",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Cherrygrove City",
+   "at": "Cherrygrove City",
+   "items": [
+    {
+     "name": "Old Rod",
+     "kind": "key",
+     "how": "From the Guide Gent",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Mr. Pokémon (Egg)",
+   "at": "Mr. Pokémon (Egg)",
+   "items": [
+    {
+     "name": "Lucky Egg",
+     "kind": "item",
+     "how": "Mr. Pokémon, in exchange for the Red Scale (after Lake of Rage)",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Violet City",
+   "at": "Violet City",
+   "items": [
+    {
+     "name": "Exp. Share",
+     "kind": "key",
+     "how": "Scientist in the Pokémon Center",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Sprout Tower",
+   "at": "Sprout Tower",
+   "items": [
+    {
+     "name": "Evolution item",
+     "kind": "evo",
+     "how": "From the head sage (Elder Li): Aubade Orb / Chilled Ore / Serenade Orb / Woodland Ore / Fire, Thunder or Water Stone",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 32",
+   "at": "Route 32",
+   "items": [
+    {
+     "name": "TM03 Water Pulse",
+     "kind": "tm",
+     "how": "Fisherman in the Route 32 Pokémon Center",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Ruins of Alph",
+   "at": "Ruins of Alph",
+   "items": [
+    {
+     "name": "TM29 Psychic",
+     "kind": "tm",
+     "how": "Item at the bottom-right of the Ruins",
+     "buy": false
+    },
+    {
+     "name": "TM10 Hidden Power",
+     "kind": "tm",
+     "how": "Reward for catching 7 different Unown",
+     "buy": false
+    },
+    {
+     "name": "Up-Grade",
+     "kind": "evo",
+     "how": "Reward for catching 14 Unown",
+     "buy": false
+    },
+    {
+     "name": "Lucky Egg",
+     "kind": "item",
+     "how": "Reward for catching 21 Unown",
+     "buy": false
+    },
+    {
+     "name": "TM80 Rock Slide",
+     "kind": "tm",
+     "how": "Behind the 'LIGHT' door (later)",
+     "buy": false
+    },
+    {
+     "name": "Serenade Orb",
+     "kind": "evo",
+     "how": "Item ball behind the 'LIGHT' wall (later)",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Azalea Town",
+   "at": "Azalea Town",
+   "items": [
+    {
+     "name": "TM34 Shock Wave",
+     "kind": "tm",
+     "how": "Man in the Pokémon Center",
+     "buy": false
+    },
+    {
+     "name": "TM46 Thief",
+     "kind": "tm",
+     "how": "From a man in town",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Ilex Forest",
+   "at": "Ilex Forest",
+   "items": [
+    {
+     "name": "HM01 Cut",
+     "kind": "key",
+     "how": "Return the Farfetch'd to the charcoal maker's apprentice",
+     "buy": false
+    },
+    {
+     "name": "TM81 X-Scissor",
+     "kind": "tm",
+     "how": "From a Bug Catcher",
+     "buy": false
+    },
+    {
+     "name": "TM86 Grass Knot",
+     "kind": "tm",
+     "how": "From Gardenia",
+     "buy": false
+    },
+    {
+     "name": "Woodland Ore",
+     "kind": "evo",
+     "how": "Item ball",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 34",
+   "at": "Route 34",
+   "items": [
+    {
+     "name": "TM40 Aerial Ace",
+     "kind": "tm",
+     "how": "On the route",
+     "buy": false
+    },
+    {
+     "name": "Oval Stone",
+     "kind": "evo",
+     "how": "Item ball",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Goldenrod City",
+   "at": "Goldenrod City",
+   "items": [
+    {
+     "name": "Squirtbottle",
+     "kind": "key",
+     "how": "Flower shop, after beating Whitney (needed for the Sudowoodo on Route 36)",
+     "buy": false
+    },
+    {
+     "name": "Coin Case",
+     "kind": "key",
+     "how": "Goldenrod Underground (needed for the Game Corner)",
+     "buy": false
+    },
+    {
+     "name": "TM13 Ice Beam",
+     "kind": "tm",
+     "how": "Game Corner prize, 4,000 coins",
+     "buy": false
+    },
+    {
+     "name": "TM24 Thunderbolt",
+     "kind": "tm",
+     "how": "Game Corner prize, 4,000 coins",
+     "buy": false
+    },
+    {
+     "name": "TM35 Flamethrower",
+     "kind": "tm",
+     "how": "Game Corner prize, 4,000 coins",
+     "buy": false
+    },
+    {
+     "name": "TM02 Dragon Claw",
+     "kind": "tm",
+     "how": "Radio Tower lottery only",
+     "buy": false
+    },
+    {
+     "name": "TM04 Calm Mind",
+     "kind": "tm",
+     "how": "Man in the Pokémon Center",
+     "buy": false
+    },
+    {
+     "name": "TM08 Bulk Up",
+     "kind": "tm",
+     "how": "Man in the Pokémon Center",
+     "buy": false
+    },
+    {
+     "name": "Fossils",
+     "kind": "item",
+     "how": "One of each free from the Archaeological Center (old Bike Shop); revive them here too",
+     "buy": false
+    },
+    {
+     "name": "Thick Club / Light Ball / Stick",
+     "kind": "item",
+     "how": "Woman in the Magnet Train station: show her the matching Pokémon",
+     "buy": false
+    },
+    {
+     "name": "TM28 Dig, TM51 Roost, TM55 Brine, TM86 Grass Knot",
+     "kind": "tm",
+     "how": "Dept. Store",
+     "buy": true
+    },
+    {
+     "name": "Fire / Leaf / Thunder / Water Stone",
+     "kind": "evo",
+     "how": "Dept. Store",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Route 35",
+   "at": "Route 35",
+   "items": [
+    {
+     "name": "Dawn Stone",
+     "kind": "evo",
+     "how": "Item ball",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 36",
+   "at": "Route 36",
+   "items": [
+    {
+     "name": "HM06 Rock Smash",
+     "kind": "key",
+     "how": "From a man on the route (after the Sudowoodo)",
+     "buy": false
+    },
+    {
+     "name": "TM31 Brick Break",
+     "kind": "tm",
+     "how": "From a man on the route",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Ecruteak City",
+   "at": "Ecruteak City",
+   "items": [
+    {
+     "name": "HM03 Surf",
+     "kind": "key",
+     "how": "Dance Theater, after beating the Kimono Girls",
+     "buy": false
+    },
+    {
+     "name": "TM61 Will-O-Wisp",
+     "kind": "tm",
+     "how": "From Fantina in the Mart",
+     "buy": false
+    },
+    {
+     "name": "TM92 Trick Room",
+     "kind": "tm",
+     "how": "From a clown",
+     "buy": false
+    },
+    {
+     "name": "TM65 Shadow Claw",
+     "kind": "tm",
+     "how": "In the city",
+     "buy": false
+    },
+    {
+     "name": "TM35 Flamethrower",
+     "kind": "tm",
+     "how": "On Bellchime Trail",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Burned Tower",
+   "at": "Burned Tower",
+   "items": [
+    {
+     "name": "TM50 Overheat",
+     "kind": "tm",
+     "how": "Basement",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 38",
+   "at": "Route 38",
+   "items": [
+    {
+     "name": "TM62 Silver Wind",
+     "kind": "tm",
+     "how": "On the route",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 39",
+   "at": "Route 39",
+   "items": [
+    {
+     "name": "TM19 Giga Drain",
+     "kind": "tm",
+     "how": "Item ball",
+     "buy": false
+    },
+    {
+     "name": "TM53 Energy Ball",
+     "kind": "tm",
+     "how": "Gift from a girl",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Olivine City",
+   "at": "Olivine City",
+   "items": [
+    {
+     "name": "Good Rod",
+     "kind": "key",
+     "how": "Fisherman in the diner",
+     "buy": false
+    },
+    {
+     "name": "HM04 Strength",
+     "kind": "key",
+     "how": "Sailor in the diner",
+     "buy": false
+    },
+    {
+     "name": "TM24 Thunderbolt",
+     "kind": "tm",
+     "how": "Small shore right of the Lighthouse",
+     "buy": false
+    },
+    {
+     "name": "TM47 Steel Wing",
+     "kind": "tm",
+     "how": "Item ball in the Lighthouse",
+     "buy": false
+    },
+    {
+     "name": "TM73 Thunder Wave",
+     "kind": "tm",
+     "how": "From Volkner in the Lighthouse",
+     "buy": false
+    },
+    {
+     "name": "Metal Coat",
+     "kind": "evo",
+     "how": "Man in a house",
+     "buy": false
+    },
+    {
+     "name": "Sun Stone",
+     "kind": "evo",
+     "how": "Man in town, once a day (daytime)",
+     "buy": false
+    },
+    {
+     "name": "Moon Stone",
+     "kind": "evo",
+     "how": "Man in town, once a day (night)",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 40",
+   "at": "Route 40",
+   "items": [
+    {
+     "name": "TM63 Embargo",
+     "kind": "tm",
+     "how": "On the route",
+     "buy": false
+    },
+    {
+     "name": "Shiny Stone",
+     "kind": "evo",
+     "how": "Battle Frontier entrance (open after Jasmine's badge)",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Cianwood City",
+   "at": "Cianwood City",
+   "items": [
+    {
+     "name": "SecretPotion",
+     "kind": "key",
+     "how": "Pharmacy (needed to cure Jasmine's Ampharos)",
+     "buy": false
+    },
+    {
+     "name": "HM02 Fly",
+     "kind": "key",
+     "how": "From Chuck's wife after beating Chuck",
+     "buy": false
+    },
+    {
+     "name": "Razor Claw",
+     "kind": "evo",
+     "how": "Man in a house",
+     "buy": false
+    },
+    {
+     "name": "Razor Fang",
+     "kind": "evo",
+     "how": "Man in a house",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 47",
+   "at": "Route 47",
+   "items": [
+    {
+     "name": "TM84 Poison Jab",
+     "kind": "tm",
+     "how": "Automatically after battling Ariana",
+     "buy": false
+    },
+    {
+     "name": "DeepSeaScale",
+     "kind": "evo",
+     "how": "Hidden on the beach, near the Embedded Tower entrance",
+     "buy": false
+    },
+    {
+     "name": "DeepSeaTooth",
+     "kind": "evo",
+     "how": "Hidden on the beach, near the Cliff Cave exit",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Cliff Cave",
+   "at": "Cliff Cave",
+   "items": [
+    {
+     "name": "TM06 Toxic",
+     "kind": "tm",
+     "how": "Automatically after beating Petrel",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Safari Zone",
+   "at": "Safari Zone",
+   "items": [
+    {
+     "name": "Up-Grade",
+     "kind": "evo",
+     "how": "Man in the Safari Zone Pokémon Center, after the Rocket invasion",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 42",
+   "at": "Route 42",
+   "items": [
+    {
+     "name": "Aubade Orb",
+     "kind": "evo",
+     "how": "Item ball",
+     "buy": false
+    },
+    {
+     "name": "Voltaic Ore",
+     "kind": "evo",
+     "how": "By the apricorn trees",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Mt. Mortar",
+   "at": "Mt. Mortar",
+   "items": [
+    {
+     "name": "TM76 Stealth Rock",
+     "kind": "tm",
+     "how": "On the ground in the middle entrance",
+     "buy": false
+    },
+    {
+     "name": "Dusk Stone",
+     "kind": "evo",
+     "how": "Second room",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Mahogany Town",
+   "at": "Lake of Rage",
+   "items": [
+    {
+     "name": "King's Rock",
+     "kind": "evo",
+     "how": "Man in the Pokémon Center",
+     "buy": false
+    },
+    {
+     "name": "TM07 Hail, TM11 Sunny Day, TM18 Rain Dance, TM37 Sandstorm, TM48 Skill Swap",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Team Rocket HQ",
+   "at": "Team Rocket HQ",
+   "items": [
+    {
+     "name": "HM05 Whirlpool",
+     "kind": "key",
+     "how": "From Lance after clearing the hideout",
+     "buy": false
+    },
+    {
+     "name": "Dubious Disc",
+     "kind": "evo",
+     "how": "In the hideout",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Route 44",
+   "at": "Route 44",
+   "items": [
+    {
+     "name": "Electirizer",
+     "kind": "evo",
+     "how": "On the route",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Ice Path",
+   "at": "Ice Path",
+   "items": [
+    {
+     "name": "HM07 Waterfall",
+     "kind": "key",
+     "how": "In the cave",
+     "buy": false
+    },
+    {
+     "name": "TM13 Ice Beam",
+     "kind": "tm",
+     "how": "In the cave",
+     "buy": false
+    },
+    {
+     "name": "Chilled Ore",
+     "kind": "evo",
+     "how": "Item ball",
+     "buy": false
+    },
+    {
+     "name": "Magmarizer",
+     "kind": "evo",
+     "how": "Top floor",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Blackthorn City",
+   "at": "Blackthorn City",
+   "items": [
+    {
+     "name": "Super Rod",
+     "kind": "key",
+     "how": "From a Fisherman",
+     "buy": false
+    },
+    {
+     "name": "Dragon Scale",
+     "kind": "evo",
+     "how": "Gift in the Pokémon Center",
+     "buy": false
+    },
+    {
+     "name": "Reaper Cloth",
+     "kind": "evo",
+     "how": "Dark Cave, entering from the Blackthorn side",
+     "buy": false
+    },
+    {
+     "name": "Dawn / Dusk / Shiny Stone",
+     "kind": "evo",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Route 27",
+   "at": "Route 27",
+   "items": [
+    {
+     "name": "Voltaic Ore",
+     "kind": "evo",
+     "how": "Past the whirlpool",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Victory Road",
+   "at": "Victory Road",
+   "items": [
+    {
+     "name": "Protector",
+     "kind": "evo",
+     "how": "First room",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Indigo Plateau",
+   "at": "Victory Road",
+   "items": [
+    {
+     "name": "TM71 Stone Edge",
+     "kind": "tm",
+     "how": "From a man",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Vermilion City",
+   "at": "Vermilion City",
+   "items": [
+    {
+     "name": "TM45 Attract",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Saffron City",
+   "at": "Saffron City",
+   "items": [
+    {
+     "name": "TM01 Focus Punch",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Celadon City",
+   "at": "Celadon City",
+   "items": [
+    {
+     "name": "TM26 Earthquake, TM53 Energy Ball, TM71 Stone Edge, TM81 X-Scissor",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Lavender Town",
+   "at": "Route 8",
+   "items": [
+    {
+     "name": "TM30 Shadow Ball",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Route 10",
+   "at": "Route 10",
+   "items": [
+    {
+     "name": "TM70 Flash",
+     "kind": "tm",
+     "how": "Free gift in the Route 10 Pokémon Center",
+     "buy": false
+    }
+   ]
+  },
+  {
+   "area": "Cerulean City",
+   "at": "Cerulean City",
+   "items": [
+    {
+     "name": "TM59 Dragon Pulse",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Pewter City",
+   "at": "Route 3",
+   "items": [
+    {
+     "name": "TM23 Iron Tail",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  },
+  {
+   "area": "Viridian City",
+   "at": "Viridian City",
+   "items": [
+    {
+     "name": "TM89 U-turn",
+     "kind": "tm",
+     "how": "Shop",
+     "buy": true
+    }
+   ]
+  }
+ ]
+}

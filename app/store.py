@@ -599,6 +599,7 @@ class Store:
                     past = order.get((c.get("location") or "").lower(), 10 ** 6) < reached
                     c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked or past else "todo"
                 c["key"] = f"{c['name']}|{c['level']}"
+                c["order"] = order.get((c.get("location") or "").lower())
                 caps.append(c)
             # bosses before the last beaten gym count as beaten
             last = max((i for i, c in enumerate(caps) if c["state"] == "beaten"), default=-1)
@@ -668,6 +669,13 @@ class Store:
         for m in view["box"]:
             dex.annotate_own(m, dx)
         view["here"] = here
+        items = _items(view.get("hack_id") or run.get("hack_id") or gamedata.HACK_IDS.get(run["hack"]))
+        if items:
+            view["items"] = [{**a, "order": order.get(a["at"].lower(), 10 ** 6),
+                              "passed": order.get(a["at"].lower(), 10 ** 6) < reached} for a in items["areas"]]
+            view["items_general"] = items.get("general", [])
+            if here:
+                here["items"] = [i for a in items["areas"] if a["area"].lower() == here["loc"].lower() for i in a["items"]]
         return view
 
     def _here(self, run_id, prog, gen, rows):
@@ -683,6 +691,25 @@ class Store:
         name = location_name(gen, loc)
         return {"map": prog["map"], "loc": name, "wild": wild != 0xFF,
                 "rows": [r for r in rows if r.get("loc") == name]}
+
+
+ITEM_FILES = {"sacred_gold": "sgss", "storm_silver": "sgss"}
+_item_cache = {}
+
+
+def _items(hack_id):
+    """Where to pick up the important items (TMs, evolution items, HMs/key items) for a hack."""
+    name = ITEM_FILES.get(hack_id or "")
+    if not name:
+        return None
+    if name not in _item_cache:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "items", name + ".json")
+        try:
+            with open(path, encoding="utf-8") as f:
+                _item_cache[name] = json.load(f)
+        except OSError:
+            _item_cache[name] = None
+    return _item_cache[name]
 
 
 def is_live_save(path: str) -> bool:
