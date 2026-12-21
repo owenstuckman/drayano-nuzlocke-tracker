@@ -333,20 +333,33 @@ function trainerRange(run) {
 async function loadTrainers(run) {
   const range = trainerRange(run);
   const q = $("#trSearch").value.trim();
-  const key = JSON.stringify([run.id, run.hack, range, q, run.badges, state.trShowBeaten, state.rev]);
+  const where = run.here ? run.here.loc : null;
+  if (where !== state.trHereSeen) { state.trHereSeen = where; state.trWindow = false; }  // walked somewhere new
+  const hereLoc = !q && !state.trWindow ? where : null;
+  const key = JSON.stringify([run.id, run.hack, range, q, run.badges, state.trShowBeaten, state.rev, hereLoc, state.trWindow]);
   if (key === state.trKey) return;  // unchanged: keep the list (and what's expanded) as it is
   state.trKey = key;
-  if (!range && !q) { $("#trList").innerHTML = ""; return; }
-  let list = await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q, state.capSel);
+  if (!range && !q && !hereLoc) { $("#trList").innerHTML = ""; return; }
+  // the fights where the player is standing, while any are left; otherwise the road to the next fight
+  let list = null, hereMode = false;
+  if (hereLoc) {
+    const nc = run.next_cap;  // skip trainers that only show up on a later visit (e.g. the Radio Tower)
+    const l = (await api.get_trainers(run.id, 0, 999, "", null, hereLoc)).filter((t) => !nc || t.ace <= nc.level + 5);
+    if (l.some((t) => !t.beaten)) { list = l; hereMode = true; }
+  }
+  if (!list) list = range || q ? await api.get_trainers(run.id, range ? range[0] : 0, range ? range[1] : 999, q, state.capSel) : [];
   if (key !== state.trKey) return;  // a newer request superseded this one
   state.trainers = list;
   const beatenN = list.filter((t) => t.beaten).length;
   const placed = list.some((t) => t.order < 9999);
   if (!q && !state.trShowBeaten) list = list.filter((t) => !t.beaten);
   const cap = run.level_caps[state.capSel];
-  $("#trTitle").textContent = q ? `Trainers matching “${q}”`
+  $("#trTitle").textContent = q ? `Trainers matching “${q}”` : hereMode ? `Trainers here · ${hereLoc}`
     : placed ? `Trainers before ${cap ? cap.name : "the next fight"}` : `Trainers on the way · Lv ${range[0] + 1}–${range[1]}`;
-  $("#trCount").innerHTML = `${list.length} to go${beatenN ? ` · <a href="#" id="trToggle">${state.trShowBeaten ? "hide" : "show"} ${beatenN} beaten</a>` : ""}`;
+  const modeLink = q ? "" : hereMode ? ` · <a href="#" class="tr-mode" data-w="1">all before ${esc(cap ? cap.name : "next fight")}</a>`
+    : state.trWindow && where ? ` · <a href="#" class="tr-mode" data-w="0">trainers here</a>` : "";
+  $("#trCount").innerHTML = `${list.length} to go${beatenN ? ` · <a href="#" id="trToggle">${state.trShowBeaten ? "hide" : "show"} ${beatenN} beaten</a>` : ""}${modeLink}`;
+  document.querySelectorAll(".tr-mode").forEach((a) => a.onclick = (e) => { e.preventDefault(); state.trWindow = a.dataset.w === "1"; loadTrainers(state.run); });
   state.trOpen = state.trOpen || new Set();
   let lastLoc = null;
   const head = (t) => {
@@ -579,6 +592,7 @@ function bind() {
   $("#caps").addEventListener("click", (ev) => {
     const c = ev.target.closest(".cap-chip");
     if (!c) return;
+    state.trWindow = true;  // picked a fight: show the road to it
     state.capSel = +c.dataset.i; state.capVar = defaultVariant(state.run, state.run.level_caps[state.capSel]);
     renderCaps(state.run);
   });

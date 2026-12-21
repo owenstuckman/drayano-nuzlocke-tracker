@@ -37,6 +37,7 @@ class Store:
         self.rev = 0
         self.live = {}
         self._prog_cache = {}  # run id -> {"party": [mon dicts], "playtime": s, "time": t} read from emulator RAM
+        self._here_seen = {}  # run id -> (area, since when) for the area the player is standing in
         os.makedirs(os.path.dirname(path), exist_ok=True)
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
@@ -413,7 +414,7 @@ class Store:
             self._prog_cache[run_id] = (key, prog)
         return self._prog_cache[run_id][1]
 
-    def trainers(self, run_id, lo=0, hi=999, query="", cap_index=None):
+    def trainers(self, run_id, lo=0, hi=999, query="", cap_index=None, loc=None):
         """Every trainer whose strongest mon is in (lo, hi], or matching a search, with battle details."""
         run = self.db["runs"].get(run_id)
         if not run:
@@ -426,6 +427,7 @@ class Store:
         prog = self._progress(run_id, latest["paths"][0] if latest else None)
         beaten = set(prog["beaten"]) if prog else set()
         q = (query or "").strip().lower()
+        want = (loc or "").strip().lower()
         # where each trainer stands (from the ROM's map events), in story order
         rp = self._rom_path(run_id)
         rom = romdata.load(rp) if rp else None
@@ -457,7 +459,10 @@ class Store:
                 t = {**t, "loc": loc + (" Gym" if ms[0] in gym_maps else "")}
             t = {**t, "gym": bool(ms) and ms[0] in gym_maps,
                  "order": order.get((t.get("loc") or "").replace(" Gym", "").lower(), 9999)}
-            if q:
+            if want:
+                if (t.get("loc") or "").replace(" Gym", "").lower() != want:
+                    continue
+            elif q:
                 if q not in f"{t['name']} {t['loc']}".lower() and not any(q in m["species"].lower() for m in t["mons"]):
                     continue
             elif window:
@@ -580,12 +585,19 @@ class Store:
                                  "status": "none", "order": None, **info})
             rows += [e for e in encounters if e["loc"] not in used]
         here = self._here(run_id, prog, gen, rows) if not light else None
-        # furthest point in the story the player has stood (only ever moves forward)
+        # furthest point in the story the player has been: areas with a catch, and areas they've stood
+        # in for a few seconds (a single read mid-warp can name a random map, so it has to hold)
         order = {gamedata.route_loc_key(r).lower(): i for i, r in reversed(list(enumerate(gd.get("routes", []))))} if gd else {}
-        if here and order.get(here["loc"].lower(), -1) > run.get("reached", -1):
-            run["reached"] = order[here["loc"].lower()]
-            self.save()
-        reached = run.get("reached", -1)
+        if here:
+            seen = self._here_seen.get(run_id)
+            now = time.time()
+            if not seen or seen[0] != here["loc"]:
+                self._here_seen[run_id] = (here["loc"], now)
+            elif now - seen[1] >= 8 and order.get(here["loc"].lower(), -1) > run.get("reached_area", -1):
+                run["reached_area"] = order[here["loc"].lower()]
+                self.save()
+        caught_at = [order.get((r.get("loc") or "").lower(), -1) for r in rows if r.get("mon")]
+        reached = max([run.get("reached_area", -1), *caught_at])
         caps, next_cap = [], None
         if gd:
             for c in gd.get("level_caps", []):
@@ -594,17 +606,22 @@ class Store:
                                              for m in t.get("mons", [])]} for t in c.get("teams", [])]
                 if c.get("kind") == "gym" and c.get("badge") is not None:
                     c["state"] = "beaten" if c["badge"] <= badges else "todo"
-                else:  # rivals/admins don't set trainer flags: marked by hand, implied by a later badge,
-                    # or the player has already moved on to an area further along the story
-                    past = order.get((c.get("location") or "").lower(), 10 ** 6) < reached
-                    c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked or past else "todo"
+                else:  # rivals/admins don't set trainer flags: marked by hand, or worked out below
+                    c["state"] = "beaten" if f"{c['name']}|{c['level']}" in marked else "todo"
                 c["key"] = f"{c['name']}|{c['level']}"
                 c["order"] = order.get((c.get("location") or "").lower())
+                if c["order"] is None and caps:
+                    c["order"] = caps[-1]["order"]  # e.g. Lyra/Ethan in the Goldenrod Tunnel: Goldenrod
                 caps.append(c)
-            # bosses before the last beaten gym count as beaten
-            last = max((i for i, c in enumerate(caps) if c["state"] == "beaten"), default=-1)
+            # bosses before the last gym whose badge you have count as beaten
+            last = max((i for i, c in enumerate(caps) if c.get("kind") == "gym" and c["state"] == "beaten"), default=-1)
+            gate = next((i for i, c in enumerate(caps) if c.get("kind") == "gym" and c["state"] == "todo"), len(caps))
             for i, c in enumerate(caps):
                 if i < last:
+                    c["state"] = "beaten"
+                # a rival/boss before the next gym is behind you once you're two areas past where it happens
+                # (not later ones: the list isn't strictly in map order, e.g. the Kimono Girls come after Pryce)
+                elif i < gate and c["state"] == "todo" and c["order"] is not None and c["order"] < reached - 1:
                     c["state"] = "beaten"
             # the next fight is the first one not yet beaten, whatever kind it is
             nxt = next((c for c in caps if c["state"] == "todo"), None)

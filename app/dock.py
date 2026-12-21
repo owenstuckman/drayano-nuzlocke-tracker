@@ -112,6 +112,7 @@ class Docker(threading.Thread):
         self.wake = threading.Event()
         self.emu = None
         self.on_top = None     # are the columns currently above everything?
+        self.placed = set()    # columns moved beside the emulator at least once (first move needs a relayout)
 
     @property
     def enabled(self):
@@ -192,13 +193,15 @@ class Docker(threading.Thread):
             w = self._bar_width(emu, scale) or width
             right_x, left_x = min(er, wr) - w, max(el, wl)
         self._tool_window(me)
-        appeared = not _u32.IsWindowVisible(me)
+        appeared = not _u32.IsWindowVisible(me) or me not in self.placed
+        self.placed.add(me)
         self._show(me, True)
         self._noactivate(me, True)
         self._place(me, right_x, top, w, height, relayout=appeared)
         if lh:
             self._tool_window(lh)
-            appeared = not _u32.IsWindowVisible(lh)
+            appeared = not _u32.IsWindowVisible(lh) or lh not in self.placed
+            self.placed.add(lh)
             self._show(lh, True)
             self._noactivate(lh, True)
             self._place(lh, left_x, top, w, height, relayout=appeared)
