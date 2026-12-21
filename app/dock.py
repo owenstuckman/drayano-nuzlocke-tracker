@@ -105,7 +105,7 @@ class Docker(threading.Thread):
     def __init__(self, store):
         super().__init__(daemon=True)
         self.store = store
-        self.hwnd = None       # our window, set once it's shown
+        self.hwnd = None       # the team column (a frameless window; the main tracker window stays free)
         self.left_hwnd = None  # the boss column (a second, frameless window)
         self.docked = False
         self.saved = None      # our rect before docking
@@ -172,15 +172,12 @@ class Docker(threading.Thread):
         if not emu or _u32.IsIconic(emu):
             if self.docked and not emu:
                 self.undock()
-            self._show(self.left_hwnd, False)  # no emulator on screen: hide the boss column
+            self._show(self.left_hwnd, False)  # no emulator on screen: hide both columns
+            self._show(me, False)
             return
-        if _u32.IsIconic(me):
-            return  # the user minimized us; leave it
         if not self.docked:
-            self.saved = _rect(me)
             self.docked = True
             self.on_top = None
-            self._noactivate(me, True)
             self.store.rev += 1
         scale = (_u32.GetDpiForWindow(me) or 96) / 96
         el, et, er, eb = _frame(emu)
@@ -194,7 +191,11 @@ class Docker(threading.Thread):
         else:  # overlay the black bars beside the DS screens, filling them
             w = self._bar_width(emu, scale) or width
             right_x, left_x = min(er, wr) - w, max(el, wl)
-        self._place(me, right_x, top, w, height)
+        self._tool_window(me)
+        appeared = not _u32.IsWindowVisible(me)
+        self._show(me, True)
+        self._noactivate(me, True)
+        self._place(me, right_x, top, w, height, relayout=appeared)
         if lh:
             self._tool_window(lh)
             appeared = not _u32.IsWindowVisible(lh)
@@ -302,10 +303,4 @@ class Docker(threading.Thread):
         self.docked = False
         self.store.rev += 1
         self._show(self.left_hwnd, False)
-        if me and _u32.IsWindow(me):
-            self._noactivate(me, False)
-            if self.saved:
-                l, t, r, b = self.saved
-                _u32.SetWindowPos(me, HWND_NOTOPMOST, l, t, r - l, b - t, SWP_NOACTIVATE)
-            else:
-                _u32.SetWindowPos(me, HWND_NOTOPMOST, 0, 0, 0, 0, SWP_NOACTIVATE | SWP_NOMOVE_NOSIZE)
+        self._show(me, False)

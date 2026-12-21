@@ -56,7 +56,7 @@ async function refresh(force) {
   $("#status").textContent = r.status;
   const leftCol = r.column === "left";  // the docked boss column window
   if (!!r.docked !== !!state.docked || leftCol !== !!state.leftCol || !!r.two_cols !== !!state.twoCols) {
-    state.docked = !!r.docked || leftCol;  // snapped beside the emulator: compact view
+    state.docked = !!r.docked || (r.column || "main") !== "main";  // a column beside the emulator: compact view
     state.leftCol = leftCol;
     state.twoCols = !!r.two_cols;
     document.body.classList.toggle("mini", state.docked);

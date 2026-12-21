@@ -134,11 +134,11 @@ class Api:
         self._store = store
         self._watcher = watcher
         self._docker = None  # desktop window only
-        self._column = column  # "main" window, or the docked "left" boss column
+        self._column = column  # "main" window, or a docked column: "left" (next boss) / "right" (team)
 
     def get_rev(self):
         return {"rev": self._store.rev, "status": self._watcher.status,
-                "docked": bool(self._docker and self._docker.docked),
+                "docked": bool(self._column != "main" and self._docker and self._docker.docked),
                 "dock": self._store.db["settings"].get("dock", True), "can_dock": self._docker is not None,
                 "column": self._column, "two_cols": bool(self._docker and self._docker.left_hwnd)}
 
@@ -330,8 +330,16 @@ def main():
         import dock
         docker = dock.Docker(store)
         api._docker = docker
-        win.events.shown += lambda: _window_handle(win, docker)
-        # boss column on the other side of the emulator; only shown while docked
+        # the main window stays a normal full tracker; two frameless columns sit beside the emulator
+        right_api = Api(store, watcher, column="right")
+        right_api._docker = docker
+        right = webview.create_window("Nuzlocke Tracker - team", UI, js_api=right_api, width=440, height=800,
+                                      x=-3000, y=0, frameless=True, easy_drag=False, min_size=(300, 400),
+                                      background_color="#1d1d1f")
+        def right_shown():
+            _set_window_icon(right)
+            _window_handle(right, docker, "hwnd")
+        right.events.shown += right_shown
         left_api = Api(store, watcher, column="left")
         left_api._docker = docker
         left = webview.create_window("Nuzlocke Tracker - next boss", UI, js_api=left_api, width=440, height=800,
