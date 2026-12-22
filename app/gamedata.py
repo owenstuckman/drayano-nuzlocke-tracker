@@ -24,6 +24,7 @@ HACK_IDS = {"Sacred Gold": "sacred_gold", "Storm Silver": "storm_silver",
 
 _cache: dict[str, dict] = {}
 _mtime = 0.0
+_extra: dict = {}
 
 
 def species_id(name: str) -> int:
@@ -59,6 +60,18 @@ def get(game_id: str | None) -> dict | None:
 
 def route_loc_key(r: dict) -> str:
     return r.get("loc") or r.get("name")
+
+
+def safari_encounters(layout=None) -> list[dict]:
+    """HGSS Safari Zone encounters for the areas in this save's layout (all 12 if unknown), grass first."""
+    if "safari" not in _extra:
+        with open(os.path.join(DATA_DIR, "safari_hgss.json"), encoding="utf-8") as f:
+            _extra["safari"] = json.load(f)["areas"]
+    areas = _extra["safari"]
+    picked = [areas[i] for i in dict.fromkeys(layout)] if layout else areas
+    found = [{**e, "method": f"{e['method']} ({a['area']})"} for a in picked for e in a["encounters"]]
+    found.sort(key=lambda e: not e["method"].startswith("Grass"))
+    return encounters_with_ids({"encounters": found})
 
 
 def encounters_with_ids(r: dict) -> list[dict]:

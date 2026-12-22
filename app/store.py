@@ -588,6 +588,8 @@ class Store:
                 key = gamedata.route_loc_key(r)
                 info = {"name": r.get("name") or key, "url": r.get("url", ""), "story": story,
                         "possible": gamedata.encounters_with_ids(r)}
+                if key == "Safari Zone" and run["game"] == "HGSS" and not info["possible"]:
+                    info["possible"] = gamedata.safari_encounters((prog or {}).get("safari"))
                 if key in by_loc and key not in used:
                     used.add(key)
                     for e in by_loc[key]:

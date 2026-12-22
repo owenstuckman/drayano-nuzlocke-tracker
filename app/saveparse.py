@@ -565,6 +565,7 @@ EVENT_FLAGS = {"DP": 0xFDC, "Pt": 0xFEC, "HGSS": 0x10C4}
 TRAINER_FLAG_START = 1360
 MAP_ID = {"DP": 0x1238, "Pt": 0x1280, "HGSS": 0x1234}  # player's current map header id
 MAX_TRAINERS = 1000
+SAFARI_LAYOUT = 0xC13C  # HGSS: 6 areas of (area id, block count, 30 blocks x 4 bytes)
 
 
 def g4_progress_general(gen: bytes, game: str) -> dict:
@@ -576,8 +577,12 @@ def g4_progress_general(gen: bytes, game: str) -> dict:
     base = EVENT_FLAGS[game] * 8 + TRAINER_FLAG_START
     flags = gen[base // 8:(base + MAX_TRAINERS) // 8 + 1]
     beaten = [i for i in range(MAX_TRAINERS) if (flags[(i + base % 8) // 8] >> ((i + base % 8) % 8)) & 1]
-    return {"game": game, "badges": badges, "beaten": beaten,
-            "map": struct.unpack_from("<H", gen, MAP_ID[game])[0]}
+    out = {"game": game, "badges": badges, "beaten": beaten,
+           "map": struct.unpack_from("<H", gen, MAP_ID[game])[0]}
+    if game == "HGSS":  # the six areas laid out in this save's Safari Zone (all zero until it's set up)
+        areas = [gen[SAFARI_LAYOUT + i * 122] for i in range(6)]
+        out["safari"] = areas if len(set(areas)) > 1 and max(areas) < 12 else None
+    return out
 
 
 def g4_progress(data: bytes) -> dict | None:

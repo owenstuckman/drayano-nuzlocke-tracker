@@ -542,7 +542,7 @@ function renderNext(run) {
   if (hereRow && open.includes(hereRow)) ahead.unshift(hereRow);  // open where you're standing: top of the list
   if (ahead.length) {
     html += ahead.map((e, k) => {
-      const meths = [...new Set(fresh(e).map((p) => p.method))];
+      const meths = [...new Set(fresh(e).map((p) => p.method.replace(/ \(.*\)$/, "")))];
       const n = new Set(fresh(e).flatMap((p) => p.species.filter((s) => !s.dupe).map((s) => s.name))).size;
       const isHere = hereRow && e === hereRow;
       return line(k ? "" : "Encounters", `<b class="${isHere ? "nx-here" : ""}">${esc(e.name || e.loc)}</b>${isHere ? " · you're here" : ""}${e.dupe_of ? " · catch again (dupe)" : ""}

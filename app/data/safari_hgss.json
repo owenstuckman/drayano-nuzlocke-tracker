@@ -1,0 +1,578 @@
+{
+ "areas": [
+  {
+   "area": "Plains",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Rattata",
+      "Abra",
+      "Girafarig",
+      "Smeargle",
+      "Raticate",
+      "Stantler"
+     ],
+     "rates": [
+      30,
+      30,
+      30,
+      10,
+      30,
+      20
+     ],
+     "rates_note": "Rattata: 30% morning, 30% day; Girafarig: 30% morning, 30% day, 20% night; Smeargle: 10% morning, 10% day; Raticate: 30% night; Stantler: 20% night"
+    }
+   ]
+  },
+  {
+   "area": "Meadow",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Jigglypuff",
+      "Hoppip",
+      "Skiploom",
+      "Sunkern",
+      "Marill",
+      "Wooper",
+      "Clefairy"
+     ],
+     "rates": [
+      50,
+      40,
+      10,
+      30,
+      30,
+      30,
+      10
+     ],
+     "rates_note": "Jigglypuff: 50% morning, 30% day, 30% night; Hoppip: 40% morning, 30% day; Skiploom: 10% morning, 10% day; Sunkern: 30% day; Marill: 30% night; Wooper: 30% night; Clefairy: 10% night"
+    },
+    {
+     "method": "Surf",
+     "species": [
+      "Magikarp",
+      "Wooper",
+      "Marill"
+     ],
+     "rates": [
+      50,
+      30,
+      20
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Old Rod",
+     "species": [
+      "Magikarp",
+      "Poliwag"
+     ],
+     "rates": [
+      60,
+      40
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Good Rod",
+     "species": [
+      "Magikarp",
+      "Poliwag",
+      "Poliwhirl"
+     ],
+     "rates": [
+      40,
+      40,
+      20
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Super Rod",
+     "species": [
+      "Poliwag",
+      "Poliwhirl"
+     ],
+     "rates": [
+      40,
+      60
+     ],
+     "rates_note": ""
+    }
+   ]
+  },
+  {
+   "area": "Savannah",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Nidoran♀",
+      "Nidoran♂",
+      "Tauros",
+      "Rhyhorn",
+      "Nidorina",
+      "Nidorino",
+      "Zubat",
+      "Golbat"
+     ],
+     "rates": [
+      30,
+      30,
+      30,
+      10,
+      30,
+      30,
+      30,
+      10
+     ],
+     "rates_note": "Nidoran♀: 30% morning, 30% day; Nidoran♂: 30% morning, 30% day; Tauros: 30% morning, 30% day; Rhyhorn: 10% morning, 10% day; Nidorina: 30% night; Nidorino: 30% night; Zubat: 30% night; Golbat: 10% night"
+    }
+   ]
+  },
+  {
+   "area": "Peak",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Geodude",
+      "Magnemite",
+      "Graveler",
+      "Magneton",
+      "Magmar",
+      "Wobbuffet"
+     ],
+     "rates": [
+      40,
+      20,
+      20,
+      20,
+      10,
+      20
+     ],
+     "rates_note": "Graveler: 20% morning, 20% day; Magneton: 10% morning, 10% day, 20% night; Magmar: 10% morning, 10% day; Wobbuffet: 20% night"
+    }
+   ]
+  },
+  {
+   "area": "Rocky Beach",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Doduo",
+      "Slowpoke",
+      "Krabby",
+      "Slowbro",
+      "Zubat"
+     ],
+     "rates": [
+      30,
+      30,
+      30,
+      10,
+      30
+     ],
+     "rates_note": "Doduo: 30% morning, 30% day; Zubat: 30% night"
+    },
+    {
+     "method": "Surf",
+     "species": [
+      "Magikarp",
+      "Poliwag",
+      "Poliwhirl",
+      "Lapras"
+     ],
+     "rates": [
+      30,
+      30,
+      20,
+      20
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Old Rod",
+     "species": [
+      "Magikarp",
+      "Goldeen",
+      "Krabby"
+     ],
+     "rates": [
+      40,
+      30,
+      30
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Good Rod",
+     "species": [
+      "Magikarp",
+      "Goldeen",
+      "Krabby"
+     ],
+     "rates": [
+      30,
+      30,
+      40
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Super Rod",
+     "species": [
+      "Goldeen",
+      "Seaking",
+      "Kingler"
+     ],
+     "rates": [
+      40,
+      40,
+      20
+     ],
+     "rates_note": ""
+    }
+   ]
+  },
+  {
+   "area": "Wetland",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Spearow",
+      "Sentret",
+      "Farfetch’d",
+      "Ditto",
+      "Wooper",
+      "Psyduck",
+      "Quagsire",
+      "Golduck"
+     ],
+     "rates": [
+      30,
+      30,
+      30,
+      10,
+      40,
+      20,
+      20,
+      20
+     ],
+     "rates_note": "Spearow: 30% morning, 30% day; Sentret: 30% morning, 30% day; Farfetch’d: 30% morning, 30% day; Ditto: 10% morning, 10% day; Wooper: 40% night; Psyduck: 20% night; Quagsire: 20% night; Golduck: 20% night"
+    },
+    {
+     "method": "Surf",
+     "species": [
+      "Poliwag",
+      "Wooper",
+      "Psyduck",
+      "Quagsire"
+     ],
+     "rates": [
+      30,
+      30,
+      20,
+      20
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Old Rod",
+     "species": [
+      "Magikarp",
+      "Poliwag"
+     ],
+     "rates": [
+      60,
+      40
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Good Rod",
+     "species": [
+      "Poliwag",
+      "Poliwhirl"
+     ],
+     "rates": [
+      70,
+      30
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Super Rod",
+     "species": [
+      "Poliwag",
+      "Poliwhirl"
+     ],
+     "rates": [
+      50,
+      50
+     ],
+     "rates_note": ""
+    }
+   ]
+  },
+  {
+   "area": "Forest",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Bellsprout",
+      "Pidgey",
+      "Mr. Mime",
+      "Misdreavus",
+      "Gastly",
+      "Haunter"
+     ],
+     "rates": [
+      40,
+      30,
+      20,
+      30,
+      20,
+      20
+     ],
+     "rates_note": "Bellsprout: 40% morning, 40% day, 30% night; Pidgey: 30% morning, 30% day; Mr. Mime: 20% morning, 20% day; Misdreavus: 10% morning, 10% day, 30% night; Gastly: 20% night; Haunter: 20% night"
+    }
+   ]
+  },
+  {
+   "area": "Swamp",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Sentret",
+      "Jigglypuff",
+      "Paras",
+      "Murkrow",
+      "Drowzee",
+      "Hypno"
+     ],
+     "rates": [
+      30,
+      30,
+      30,
+      30,
+      20,
+      20
+     ],
+     "rates_note": "Jigglypuff: 30% morning, 30% day; Paras: 30% morning, 30% day; Murkrow: 10% morning, 10% day, 30% night; Drowzee: 20% night; Hypno: 20% night"
+    },
+    {
+     "method": "Surf",
+     "species": [
+      "Magikarp",
+      "Goldeen"
+     ],
+     "rates": [
+      60,
+      40
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Old Rod",
+     "species": [
+      "Magikarp"
+     ],
+     "rates": [
+      100
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Good Rod",
+     "species": [
+      "Magikarp",
+      "Goldeen",
+      "Seaking"
+     ],
+     "rates": [
+      40,
+      40,
+      20
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Super Rod",
+     "species": [
+      "Goldeen",
+      "Seaking",
+      "Dratini"
+     ],
+     "rates": [
+      40,
+      40,
+      20
+     ],
+     "rates_note": ""
+    }
+   ]
+  },
+  {
+   "area": "Marshland",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Ekans",
+      "Koffing",
+      "Weezing",
+      "Arbok",
+      "Grimer",
+      "Wooper",
+      "Oddish",
+      "Gloom"
+     ],
+     "rates": [
+      20,
+      30,
+      30,
+      10,
+      10,
+      30,
+      20,
+      20
+     ],
+     "rates_note": "Ekans: 20% morning, 20% day; Weezing: 30% morning, 30% day; Arbok: 10% morning, 10% day; Grimer: 10% morning, 10% day; Wooper: 30% night; Oddish: 20% night; Gloom: 20% night"
+    },
+    {
+     "method": "Surf",
+     "species": [
+      "Poliwag",
+      "Wooper",
+      "Grimer"
+     ],
+     "rates": [
+      40,
+      30,
+      30
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Old Rod",
+     "species": [
+      "Magikarp",
+      "Poliwag"
+     ],
+     "rates": [
+      60,
+      40
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Good Rod",
+     "species": [
+      "Magikarp",
+      "Poliwhirl"
+     ],
+     "rates": [
+      40,
+      60
+     ],
+     "rates_note": ""
+    },
+    {
+     "method": "Super Rod",
+     "species": [
+      "Poliwhirl",
+      "Gyarados"
+     ],
+     "rates": [
+      80,
+      20
+     ],
+     "rates_note": ""
+    }
+   ]
+  },
+  {
+   "area": "Wasteland",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Kangaskhan",
+      "Onix",
+      "Magnemite",
+      "Machop",
+      "Machoke",
+      "Fearow"
+     ],
+     "rates": [
+      20,
+      40,
+      30,
+      20,
+      10,
+      30
+     ],
+     "rates_note": "Kangaskhan: 20% morning, 20% day; Onix: 20% morning, 30% day, 40% night; Machop: 20% morning, 20% day; Machoke: 10% morning; Fearow: 30% night"
+    }
+   ]
+  },
+  {
+   "area": "Mountain",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Raticate",
+      "Lickitung",
+      "Rattata",
+      "Magneton",
+      "Larvitar",
+      "Zubat",
+      "Golbat"
+     ],
+     "rates": [
+      30,
+      30,
+      20,
+      10,
+      10,
+      40,
+      30
+     ],
+     "rates_note": "Raticate: 30% morning, 30% day; Lickitung: 30% morning, 30% day; Larvitar: 10% morning, 10% day; Zubat: 40% night; Golbat: 30% night"
+    }
+   ]
+  },
+  {
+   "area": "Desert",
+   "encounters": [
+    {
+     "method": "Grass",
+     "species": [
+      "Sandshrew",
+      "Sandslash",
+      "Cubone",
+      "Marowak",
+      "Fearow"
+     ],
+     "rates": [
+      40,
+      30,
+      20,
+      10,
+      30
+     ],
+     "rates_note": "Cubone: 20% morning, 20% day; Marowak: 10% morning, 10% day; Fearow: 30% night"
+    }
+   ]
+  }
+ ]
+}
