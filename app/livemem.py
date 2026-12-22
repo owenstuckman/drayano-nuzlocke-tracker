@@ -157,10 +157,13 @@ class LiveReader:
     """
 
     RESCAN_SECS = 30
+    STALE_SECS = 10
 
     def __init__(self):
         self.cache = {}      # anchor -> (pid, anchor address)
         self.last_scan = {}  # anchor -> time of last full scan
+        self.last_party = {}  # anchor -> last party that read cleanly
+        self.ticked = {}     # anchor -> (play time, when it last changed)
 
     def read_party(self, save_bytes: bytes, gen: int, allow_scan: bool = True):
         """Live party (list of Mon) and play time in seconds, or None."""
@@ -170,12 +173,20 @@ class LiveReader:
         if not a:
             return None
         anchor, d_party, d_time, fmt = a
-        cached = self.cache.get(anchor)
-        if cached:
-            got = self._read(cached[0], cached[1], d_party, d_time, fmt)
+        if anchor in self.cache:
+            got = self._read(anchor, d_party, d_time, fmt)
             if got:
+                # clock stopped: paused, or the game was reset / a state loaded and now runs from
+                # another copy. Look for a ticking one, and stay put if there isn't any.
+                now = time.time()
+                if (now - self.ticked[anchor][1] > self.STALE_SECS
+                        and now - self.last_scan.get(anchor, 0) >= self.RESCAN_SECS):
+                    self.last_scan[anchor] = now
+                    got = self._scan(anchor, d_party, d_time, fmt) or got
                 return got
             self.cache.pop(anchor, None)
+            self.last_party.pop(anchor, None)
+            self.last_scan.pop(anchor, None)  # it moved: look again straight away
         if not allow_scan:
             return None
         now = time.time()
@@ -248,44 +259,71 @@ class LiveReader:
         return None
 
     def _scan(self, anchor, d_party, d_time, fmt):
+        """Lock onto the copy whose clock is ticking. Keeps the current lock if nothing better turns up."""
         for pid in emulator_pids():
             p = _Proc(pid)
             if not p.h:
                 continue
             try:
-                cands = []
-                for hit in p.find(anchor, limit=32):
-                    raw = p.read(hit + d_time, 4)
-                    if raw and len(raw) == 4 and self._party_at(p, hit, d_party, fmt):
-                        cands.append((hit, _playtime(raw)))
-                if not cands:
+                t0 = {hit: self._clock(p, hit, d_time) for hit in p.find(anchor, limit=32)}
+                if not t0:
                     continue
                 time.sleep(1.3)  # the running copy's clock moves at least one second
-                for hit, t0 in cands:
-                    raw = p.read(hit + d_time, 4)
-                    if raw and len(raw) == 4 and _playtime(raw) > t0:
+                for hit, before in t0.items():
+                    now = self._clock(p, hit, d_time)
+                    if before is None or now is None or now <= before:
+                        continue
+                    party = self._party_at(p, hit, d_party, fmt, wait=2.0)
+                    if party:
                         self.cache[anchor] = (pid, hit)
-                        return self._read(pid, hit, d_party, d_time, fmt)
+                        self.last_party[anchor] = party
+                        self.ticked[anchor] = (now, time.time())
+                        return party, now
             finally:
                 p.close()
         return None
 
     @staticmethod
-    def _party_at(p, hit, d_party, fmt):
+    def _clock(p, hit, d_time):
+        raw = p.read(hit + d_time, 4)
+        return _playtime(raw) if raw and len(raw) == 4 else None
+
+    @staticmethod
+    def _party_at(p, hit, d_party, fmt, wait=0.0):
+        """The party at this copy, retrying for up to `wait` seconds.
+
+        The game decrypts party members in place whenever it looks at them (many times a second in
+        some areas), and a read that lands in the middle fails its checksum.
+        """
         g, size, pad = fmt
         span = pad + 6 * size
-        raw = p.read(hit + d_party, span)
-        return _parse_party(raw, g, size, pad) if raw and len(raw) == span else None
+        end = time.time() + wait
+        while True:
+            raw = p.read(hit + d_party, span)
+            if not raw or len(raw) != span:
+                return None
+            party = _parse_party(raw, g, size, pad)
+            if party or time.time() >= end:
+                return party
+            time.sleep(0.02)
 
-    def _read(self, pid, hit, d_party, d_time, fmt):
+    def _read(self, anchor, d_party, d_time, fmt):
+        """Read the copy we're locked onto; None only if the save is no longer there."""
+        pid, hit = self.cache[anchor]
         p = _Proc(pid)
         if not p.h:
             return None
         try:
-            party = self._party_at(p, hit, d_party, fmt)
-            raw = p.read(hit + d_time, 4)
-            if party is None or not raw or len(raw) != 4:
+            clock = self._clock(p, hit, d_time)
+            if clock is None or p.read(hit, len(anchor)) != anchor:
                 return None
-            return party, _playtime(raw)
+            # still the right save: if the party is busy just now, go with the last good one
+            party = self._party_at(p, hit, d_party, fmt, wait=0.4) or self.last_party.get(anchor)
         finally:
             p.close()
+        if not party:
+            return None
+        self.last_party[anchor] = party
+        if self.ticked.get(anchor, (None,))[0] != clock:
+            self.ticked[anchor] = (clock, time.time())
+        return party, clock
