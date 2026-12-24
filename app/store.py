@@ -604,8 +604,13 @@ class Store:
         # furthest point in the story the player has been: areas with a catch, and areas they've stood
         # in for a few seconds (a single read mid-warp can name a random map, so it has to hold)
         order = {gamedata.route_loc_key(r).lower(): i for i, r in reversed(list(enumerate(gd.get("routes", []))))} if gd else {}
-        caught_at = [order.get((r.get("loc") or "").lower(), -1) for r in rows if r.get("mon")]
-        caught_max = max(caught_at, default=-1)
+        caught_at = [order.get((r.get("loc") or "").lower(), -1) for r in rows
+                     if r.get("mon") and not (r.get("loc") or "").endswith("(Egg)")]
+        caught_max = -1
+        for o in sorted(caught_at):
+            if o - caught_max > 15 and caught_max >= 0:
+                break  # listed far from where it really is (gifts, Cliff Edge Gate...): not story progress
+            caught_max = o
         # some places sit far from their real spot in the area list (e.g. Cliff Edge Gate, between
         # Cianwood and Route 47, is listed with the postgame): only steps a little past your catches count
         horizon = caught_max + 6
